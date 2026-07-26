@@ -1,0 +1,26 @@
+import PageHero from "@/components/ui/PageHero";
+import FeatureGrid from "@/components/ui/FeatureGrid";
+import { advisorPages } from "@/data/advisor";
+
+export const metadata = {
+  title: "Real Estate Advisor",
+  description: advisorPages.index.description,
+};
+
+export default function AdvisorPage() {
+  return (
+    <>
+      <PageHero
+        title={advisorPages.index.title}
+        description={advisorPages.index.description}
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: "Advisor", href: "/advisor" },
+        ]}
+      />
+      <section className="container-main py-12 lg:py-16">
+        <FeatureGrid features={advisorPages.index.features} columns={2} />
+      </section>
+    </>
+  );
+}

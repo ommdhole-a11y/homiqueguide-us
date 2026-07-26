@@ -1,0 +1,44 @@
+import { notFound } from "next/navigation";
+import PageHero from "@/components/ui/PageHero";
+import CalculatorWidget from "@/components/calculators/CalculatorWidget";
+import {
+  getCalculatorBySlug,
+  getAllCalculatorSlugs,
+} from "@/data/calculators";
+
+export function generateStaticParams() {
+  return getAllCalculatorSlugs();
+}
+
+export function generateMetadata({ params }) {
+  const calc = getCalculatorBySlug(params.slug);
+  if (!calc) return {};
+  return {
+    title: calc.name,
+    description: calc.description,
+  };
+}
+
+export default function CalculatorDetailPage({ params }) {
+  const calc = getCalculatorBySlug(params.slug);
+  if (!calc) notFound();
+
+  return (
+    <>
+      <PageHero
+        title={calc.name}
+        description={calc.description}
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: "Calculators", href: "/calculators" },
+          { label: calc.name, href: `/calculators/${calc.slug}` },
+        ]}
+      />
+      <section className="container-main py-12 lg:py-16">
+        <div className="mx-auto max-w-3xl">
+          <CalculatorWidget slug={params.slug} />
+        </div>
+      </section>
+    </>
+  );
+}

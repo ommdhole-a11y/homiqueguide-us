@@ -1,0 +1,72 @@
+import PageHero from "@/components/ui/PageHero";
+import { siteConfig } from "@/data/site";
+
+export const metadata = {
+  title: "About Us",
+  description: `Learn about ${siteConfig.name} and our mission to help Americans navigate real estate.`,
+};
+
+const values = [
+  {
+    title: "Trust & Transparency",
+    description:
+      "We provide honest, data-driven guidance without hidden agendas or sales pressure.",
+  },
+  {
+    title: "Expert Knowledge",
+    description:
+      "Our team combines deep real estate expertise with local market knowledge across the US.",
+  },
+  {
+    title: "Accessibility",
+    description:
+      "Complex real estate topics explained in clear, actionable language for everyone.",
+  },
+  {
+    title: "Community Focus",
+    description:
+      "We help Americans find not just houses, but communities where they can thrive.",
+  },
+];
+
+export default function AboutUsPage() {
+  return (
+    <>
+      <PageHero
+        title="About HomiqueGuide USA"
+        description="We're on a mission to make US real estate accessible, understandable, and empowering for everyone."
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: "About Us", href: "/about-us" },
+        ]}
+      />
+      <section className="container-main py-12 lg:py-16">
+        <div className="mx-auto max-w-3xl">
+          <h2 className="text-2xl font-semibold text-heading">Our Story</h2>
+          <p className="mt-4 leading-relaxed text-body">
+            HomiqueGuide was founded with a simple belief: everyone deserves access to
+            clear, reliable real estate information. Whether you&apos;re a first-time
+            homebuyer in Austin, a seller in Miami, or an investor exploring Nashville,
+            we provide the tools and guidance you need to make confident decisions.
+          </p>
+          <p className="mt-4 leading-relaxed text-body">
+            Our platform covers the full spectrum of US real estate — from detailed city
+            guides and financial calculators to expert advisor content and market
+            insights. We serve homebuyers, sellers, renters, and investors across all
+            50 states.
+          </p>
+
+          <h2 className="mt-12 text-2xl font-semibold text-heading">Our Values</h2>
+          <div className="mt-6 grid gap-6 sm:grid-cols-2">
+            {values.map((value) => (
+              <div key={value.title} className="card">
+                <h3 className="font-semibold text-heading">{value.title}</h3>
+                <p className="mt-2 text-sm text-muted">{value.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
