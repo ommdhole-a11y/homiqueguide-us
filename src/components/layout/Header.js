@@ -15,17 +15,10 @@ export default function Header() {
     <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur-sm">
       <div className="container-main">
         <div className="flex h-16 items-center justify-between lg:h-18">
-          <Link href="/" className="flex items-center gap-2">
-            <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary text-sm font-bold text-white">
-              HG
-            </div>
-            <div className="hidden sm:block">
-              <span className="font-serif text-lg font-semibold text-heading">
-                HomiqueGuide
-              </span>
-              <span className="ml-1.5 text-xs font-medium text-muted">USA</span>
-            </div>
-          </Link>
+          <Link href="/" className="flex shrink-0 items-center gap-2" aria-label="Homique USA home">
+          <img src="/logo.svg" alt="Homique" width="148" height="48" className="h-10 w-auto sm:h-11" />
+          <span className="rounded-md bg-primary-light px-1.5 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-primary">USA</span>
+        </Link>
 
           <nav className="hidden items-center gap-1 xl:flex">
             {mainNav.map((item) =>

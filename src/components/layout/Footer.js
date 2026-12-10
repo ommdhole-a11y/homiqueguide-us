@@ -10,13 +10,9 @@ export default function Footer() {
       <div className="container-main py-12 lg:py-16">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-5">
           <div className="lg:col-span-2">
-            <Link href="/" className="flex items-center gap-2">
-              <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary text-sm font-bold text-white">
-                HG
-              </div>
-              <span className="font-serif text-lg font-semibold text-heading">
-                HomiqueGuide USA
-              </span>
+            <Link href="/" className="inline-flex items-center gap-2" aria-label="Homique USA home">
+              <img src="/logo.svg" alt="Homique" width="172" height="56" className="h-12 w-auto" loading="lazy" />
+              <span className="rounded-md bg-primary-light px-1.5 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-primary">USA</span>
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted">
               {siteConfig.description}
