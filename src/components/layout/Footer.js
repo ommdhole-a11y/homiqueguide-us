@@ -1,4 +1,5 @@
 import Link from "next/link";
+import RegionLinks from "./RegionLinks";
 import { Mail, Phone, MapPin } from "lucide-react";
 import { footerNav } from "@/data/navigation";
 import { siteConfig } from "@/data/site";
@@ -93,6 +94,8 @@ export default function Footer() {
             </ul>
           </div>
         </div>
+
+        <RegionLinks />
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-slate-200 pt-8 sm:flex-row">
           <p className="text-sm text-muted">
