@@ -14,7 +14,7 @@ export function generateStaticParams() {
 export function generateMetadata({ params }) {
   const post = findPost(params.category, params.slug);
   if (!post) return {};
-  return pageMeta(`/blog/${post.category}/${post.slug}`, { title: post.title, description: post.excerpt, type: "article", openGraph: { publishedTime: post.date, ...(post.author ? { authors: [post.author] } : {}) } });
+  return pageMeta(`/blog/${post.category}/${post.slug}`, { title: post.metaTitle || post.title, absoluteTitle: Boolean(post.metaTitle), description: post.metaDescription || post.excerpt, type: "article", openGraph: { publishedTime: post.date, modifiedTime: post.updated || post.date, ...(post.author ? { authors: [post.author] } : {}) } });
 }
 
 export default function BlogPostPage({ params }) {
@@ -25,7 +25,7 @@ export default function BlogPostPage({ params }) {
 
   return (
     <div className="w-full overflow-x-clip bg-white">
-      <JsonLd data={[faqLd(post.faqs), articleLd(post, { path: `/blog/${post.category}/${post.slug}`, section: categoryName(post.category) }), breadcrumbLd([["Blog", "/blog"], [categoryName(post.category), `/blog/${post.category}`], [post.title, `/blog/${post.category}/${post.slug}`]])]} />
+      <JsonLd data={[faqLd(post.faqs), articleLd({ ...post, updatedAt: post.updated }, { path: `/blog/${post.category}/${post.slug}`, section: categoryName(post.category) }), breadcrumbLd([["Blog", "/blog"], [categoryName(post.category), `/blog/${post.category}`], [post.title, `/blog/${post.category}/${post.slug}`]])]} />
       <header className="relative isolate overflow-hidden px-4 pb-24 pt-6 sm:px-6">
         <div className="absolute inset-0 -z-10 bg-gradient-to-br from-primary-light via-white to-secondary-light" />
         <div className="mx-auto max-w-6xl">
@@ -53,7 +53,7 @@ export default function BlogPostPage({ params }) {
               <p className="mt-4 text-base leading-7 text-body sm:text-lg">{post.excerpt}</p>
               <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 border-b border-slate-100 pb-6 text-sm text-muted">
                 {post.author && <span className="flex items-center gap-1.5"><UserRound className="h-4 w-4 text-primary" /> {post.author}</span>}
-                <span className="flex items-center gap-1.5"><CalendarDays className="h-4 w-4 text-primary" /> <time dateTime={post.date}>{formatDate(post.date)}</time></span>
+                <span className="flex items-center gap-1.5"><CalendarDays className="h-4 w-4 text-primary" /> {post.updated && post.updated !== post.date ? <>Updated <time dateTime={post.updated}>{formatDate(post.updated)}</time></> : <time dateTime={post.date}>{formatDate(post.date)}</time>}</span>
                 <span className="flex items-center gap-1.5"><Clock className="h-4 w-4 text-primary" /> {readTime(post)}</span>
               </div>
             </div>
