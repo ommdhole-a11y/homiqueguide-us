@@ -1,3 +1,5 @@
+import { blogSite } from "@/data/blogSite";
+
 // News & Insights: dated news stories written in the admin panel (News &
 // Insights section), served by /api/public/:region/news. Kept separate from
 // the blog, which holds evergreen guides.
@@ -9,19 +11,12 @@ export const NEWS = {
   timeZone: "America/New_York",
   heroLead: "US housing news",
   heroHighlight: "that moves your money",
-  heroText:
-    "Fed decisions, mortgage rates, home sales and loan limits, reported from the source and explained in plain English so you know what they mean for your payment, rent or next move.",
-  snapshot: [
-    { label: "Fed funds rate", value: "4.00–4.25%", change: "+0.25 pts", trend: "up", note: "Federal Reserve, Dec 9, 2026", icon: "Landmark" },
-    { label: "30-year fixed mortgage", value: "7.23%", change: "+1.01 pts a year", trend: "up", note: "Freddie Mac, Dec 10, 2026", icon: "Percent" },
-    { label: "Median existing-home price", value: "$409,400", change: "−0.1% a year", trend: "down", note: "NAR, November 2026", icon: "Building2" },
-    { label: "2027 conforming loan limit", value: "$855,400", change: "+2.72%", trend: "up", note: "FHFA, Nov 24, 2026", icon: "BadgeCheck" },
-  ],
+  heroShort: "Fed decisions, mortgage rates, home sales and loan limits, from the source and in plain English.",
   explainers: [
-    { title: "Mortgage rates explained", href: "/blog/mortgages/mortgage-rates-explained" },
-    { title: "First-time homebuyer guide", href: "/blog/home-buying/first-time-homebuyer-guide-2026" },
-    { title: "US housing market outlook", href: "/blog/property-market/us-housing-market-outlook-2026" },
-    { title: "Renters' rights by state", href: "/blog/renting/renters-rights-by-state" },
+    { title: "Mortgage rates explained", href: "/blog/mortgages/mortgage-rates-explained", topic: "rates" },
+    { title: "First-time homebuyer guide", href: "/blog/home-buying/first-time-homebuyer-guide-2026", topic: "guides" },
+    { title: "US housing market outlook", href: "/blog/property-market/us-housing-market-outlook-2026", topic: "market" },
+    { title: "Renters' rights by state", href: "/blog/renting/renters-rights-by-state", topic: "rentals" },
   ],
   tools: [
     { title: "Mortgage calculator", href: "/calculators/mortgage" },
@@ -30,6 +25,14 @@ export const NEWS = {
   ],
   email: "contact@homiqueguide.com",
 };
+
+// Blog explainers for the sidebar, with a topic illustration as the picture.
+export async function explainerCards() {
+  return NEWS.explainers.map((e) => {
+    const p = blogSite.posts.find((x) => `/blog/${x.category}/${x.slug}` === e.href);
+    return { ...e, image: `/news/${e.topic}.svg`, excerpt: p?.excerpt || "" };
+  });
+}
 
 // ---- Shared below this line (same on the India, UK and US sites) ----
 
