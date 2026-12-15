@@ -2,6 +2,7 @@
 // per section. Built from the same data the pages use, so new guides, cities
 // and calculators appear by themselves. Mirrors homiqueguide-in/src/lib/sitemaps.js.
 import { SITE_URL } from "@/lib/site";
+import { getNewsList } from "@/lib/news";
 import { blogSite } from "@/data/blogSite";
 import { calculators } from "@/data/calculators";
 import { advisorPages } from "@/data/advisor";
@@ -59,20 +60,21 @@ export const SECTIONS = {
       .filter((c) => posts().some((p) => p.category === c.slug))
       .map((c) => ({ path: `/blog/${c.slug}`, lastmod: day(posts().filter((p) => p.category === c.slug).map((p) => p.updatedAt || p.date).sort().pop()), changefreq: "weekly", priority: 0.5 })),
   cities: () => cities.map((c) => ({ path: `${CITIES_PATH}/${c.slug}`, changefreq: "monthly", priority: 0.7 })),
+  news: async () => (await getNewsList()).map((n) => ({ path: `/news-insights/${n.slug}`, lastmod: day(n.updatedAt || n.date), changefreq: "weekly", priority: 0.6 })),
 };
 
 const xmlResponse = (xml) => new Response(xml, { headers: { "Content-Type": "application/xml; charset=utf-8", "Cache-Control": "public, max-age=600" } });
 
-export function sectionResponse(name) {
+export async function sectionResponse(name) {
   const seen = new Set();
-  const unique = SECTIONS[name]().filter((u) => !seen.has(u.path) && seen.add(u.path));
+  const unique = (await SECTIONS[name]()).filter((u) => !seen.has(u.path) && seen.add(u.path));
   return xmlResponse(['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">', ...unique.map(entry), "</urlset>"].join("\n"));
 }
 
-export function indexResponse() {
+export async function indexResponse() {
   const parts = [];
   for (const name of Object.keys(SECTIONS)) {
-    const urls = SECTIONS[name]();
+    const urls = await SECTIONS[name]();
     if (!urls.length) continue;
     const last = urls.map((u) => u.lastmod).filter(Boolean).sort().pop();
     parts.push(["  <sitemap>", `    <loc>${SITE_URL}/sitemap-${name}.xml</loc>`, last && `    <lastmod>${last}</lastmod>`, "  </sitemap>"].filter(Boolean).join("\n"));
