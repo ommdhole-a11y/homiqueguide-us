@@ -34,10 +34,6 @@ async function request(path, options = {}) {
 
 export function createSiteApi(region) {
   return {
-    getProperties: () =>
-      request(`/public/${region}/properties`, { next: { revalidate: 30 } }),
-    getProperty: (slug) =>
-      request(`/public/${region}/properties/${slug}`, { next: { revalidate: 30 } }),
     getFaqs: () =>
       request(`/public/${region}/faqs`, { next: { revalidate: 60 } }),
     getSettings: () =>

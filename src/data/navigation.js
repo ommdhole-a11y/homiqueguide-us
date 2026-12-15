@@ -11,7 +11,6 @@ export const mainNav = [
     ],
   },
   { label: "Top USA Cities", href: "/top-usa-cities" },
-  { label: "Properties", href: "/properties" },
   { label: "Calculators", href: "/calculators" },
   { label: "Blog", href: "/blog" },
   { label: "News & Insights", href: "/news-insights" },
@@ -28,7 +27,6 @@ export const footerNav = {
   ],
   resources: [
     { label: "Calculators", href: "/calculators" },
-    { label: "Properties", href: "/properties" },
     { label: "Top USA Cities", href: "/top-usa-cities" },
     { label: "Blog", href: "/blog" },
     { label: "News & Insights", href: "/news-insights" },
