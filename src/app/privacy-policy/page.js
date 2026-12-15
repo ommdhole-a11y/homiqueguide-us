@@ -13,7 +13,7 @@ const sections = [
     title: "1. Introduction",
     content: [
       `This Privacy Policy explains how ${siteConfig.name} (“we”, “us”, or “our”) collects, uses, shares, and protects personal information when you visit ${siteConfig.url} or contact us.`,
-      `For privacy requests, email ${siteConfig.email} or write to ${siteConfig.address}.`,
+      `For privacy requests, email ${siteConfig.email}.`,
     ],
   },
   {
@@ -79,7 +79,7 @@ const sections = [
   {
     title: "11. Contact us",
     content: [
-      `${siteConfig.name} — ${siteConfig.email} — ${siteConfig.phone} — ${siteConfig.address}.`,
+      `${siteConfig.name} — ${siteConfig.email}. You can also reach us via our Contact Us page.`,
     ],
   },
 ];

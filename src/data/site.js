@@ -7,6 +7,4 @@ export const siteConfig = {
   locale: "en-US",
   currency: "USD",
   email: "contact@homiqueguide.com",
-  phone: "+1 (800) 555-0199",
-  address: "1200 Market Street, Suite 400, San Francisco, CA 94103",
 };

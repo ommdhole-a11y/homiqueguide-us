@@ -1,5 +1,5 @@
 import { absUrl, withSeo, JsonLd, breadcrumbLd } from "@/lib/seo";
-import { Mail, Phone, MapPin, Clock } from "lucide-react";
+import { Mail, Clock } from "lucide-react";
 import PageHero from "@/components/ui/PageHero";
 import ContactForm from "@/components/forms/ContactForm";
 import { siteConfig } from "@/data/site";
@@ -15,17 +15,6 @@ const contactInfo = [
     label: "Email",
     value: siteConfig.email,
     href: `mailto:${siteConfig.email}`,
-  },
-  {
-    icon: Phone,
-    label: "Phone",
-    value: siteConfig.phone,
-    href: `tel:${siteConfig.phone.replace(/\s/g, "")}`,
-  },
-  {
-    icon: MapPin,
-    label: "Address",
-    value: siteConfig.address,
   },
   {
     icon: Clock,

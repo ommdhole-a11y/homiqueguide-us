@@ -20,7 +20,7 @@ const sections = [
   {
     title: "2. Who we are",
     content: [
-      `References to “HomiqueGuide”, “we”, “us”, or “our” mean ${siteConfig.name}. Contact us at ${siteConfig.email}, ${siteConfig.phone}, or ${siteConfig.address}.`,
+      `References to “HomiqueGuide”, “we”, “us”, or “our” mean ${siteConfig.name}. Contact us at ${siteConfig.email}.`,
     ],
   },
   {

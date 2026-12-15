@@ -1,7 +1,7 @@
 import Link from "next/link";
 import RegionLinks from "./RegionLinks";
 import { CookieSettingsButton } from "@/components/consent/CookieConsent";
-import { Mail, Phone, MapPin } from "lucide-react";
+import { Mail } from "lucide-react";
 import { footerNav } from "@/data/navigation";
 import { siteConfig } from "@/data/site";
 import { blogCategories } from "@/data/blog";
@@ -27,17 +27,6 @@ export default function Footer() {
                 <Mail className="h-4 w-4" />
                 {siteConfig.email}
               </a>
-              <a
-                href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}
-                className="flex items-center gap-2 text-sm text-body hover:text-primary"
-              >
-                <Phone className="h-4 w-4" />
-                {siteConfig.phone}
-              </a>
-              <p className="flex items-start gap-2 text-sm text-body">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0" />
-                {siteConfig.address}
-              </p>
             </div>
           </div>
 
