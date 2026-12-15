@@ -1,75 +1,83 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, Clock, User } from "lucide-react";
-import PageHero from "@/components/ui/PageHero";
-import {
-  getCategoryBySlug,
-  getPostBySlug,
-  getAllPostParams,
-} from "@/data/blog";
-import { formatDate } from "@/lib/utils";
+import { CalendarDays, ChevronRight, Clock, UserRound } from "lucide-react";
+import { ARTICLE_CLASS, BlogSidebar, PostCard, PostCover, categoryName, formatDate, readTime } from "@/components/blog/BlogParts";
+import { blogSite } from "@/data/blogSite";
+
+const findPost = (category, slug) => blogSite.posts.find((p) => p.category === category && p.slug === slug);
 
 export function generateStaticParams() {
-  return getAllPostParams();
+  return blogSite.posts.map((p) => ({ category: p.category, slug: p.slug }));
 }
 
 export function generateMetadata({ params }) {
-  const post = getPostBySlug(params.category, params.slug);
+  const post = findPost(params.category, params.slug);
   if (!post) return {};
-  return {
-    title: post.title,
-    description: post.excerpt,
-  };
+  return { title: post.title, description: post.excerpt };
 }
 
 export default function BlogPostPage({ params }) {
-  const category = getCategoryBySlug(params.category);
-  const post = getPostBySlug(params.category, params.slug);
-
-  if (!category || !post) notFound();
+  const post = findPost(params.category, params.slug);
+  if (!post) notFound();
+  const related = blogSite.posts.filter((p) => p.slug !== post.slug);
+  const more = [...related.filter((p) => p.category === post.category), ...related.filter((p) => p.category !== post.category)].slice(0, 3);
 
   return (
-    <>
-      <PageHero
-        title={post.title}
-        description={post.excerpt}
-        breadcrumbs={[
-          { label: "Home", href: "/" },
-          { label: "Blog", href: "/blog" },
-          { label: category.name, href: `/blog/${category.slug}` },
-          { label: post.title, href: `/blog/${category.slug}/${post.slug}` },
-        ]}
-      />
-      <article className="container-main py-12 lg:py-16">
-        <div className="mx-auto max-w-3xl">
-          <div className="mb-8 flex flex-wrap items-center gap-4 text-sm text-muted">
-            <span className="inline-flex items-center gap-1.5">
-              <User className="h-4 w-4" />
-              {post.author}
-            </span>
-            <span className="inline-flex items-center gap-1.5">
-              <Clock className="h-4 w-4" />
-              {post.readTime}
-            </span>
-            <span>{formatDate(post.date)}</span>
-          </div>
-
-          <div
-            className="prose max-w-none"
-            dangerouslySetInnerHTML={{ __html: post.content }}
-          />
-
-          <div className="mt-12 border-t border-slate-200 pt-8">
-            <Link
-              href={`/blog/${category.slug}`}
-              className="inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline"
-            >
-              <ArrowLeft className="h-4 w-4" />
-              Back to {category.name}
-            </Link>
-          </div>
+    <div className="w-full overflow-x-clip bg-white">
+      <header className="relative isolate overflow-hidden px-4 pb-24 pt-6 sm:px-6">
+        <div className="absolute inset-0 -z-10 bg-gradient-to-br from-primary-light via-white to-secondary-light" />
+        <div className="mx-auto max-w-6xl">
+          <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1 text-xs text-muted">
+            <Link href="/" className="hover:text-primary">Home</Link>
+            <ChevronRight size={13} />
+            <Link href="/blog" className="hover:text-primary">Blog</Link>
+            <ChevronRight size={13} />
+            <Link href={`/blog/${post.category}`} className="hover:text-primary">{categoryName(post.category)}</Link>
+          </nav>
         </div>
-      </article>
-    </>
+      </header>
+
+      <div className="relative z-10 -mt-20 px-4 pb-16 sm:px-6">
+        <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[minmax(0,1fr)_320px]">
+          <article className="min-w-0">
+            <div className="aspect-[21/9] overflow-hidden rounded-3xl shadow-[0_24px_60px_-24px_rgba(30,27,75,0.35)]">
+              <PostCover post={post} big />
+            </div>
+            <div className="mt-7">
+              <Link href={`/blog/${post.category}`} className="inline-flex rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-wider text-primary shadow-sm ring-1 ring-primary/10 hover:bg-primary hover:text-white">
+                {categoryName(post.category)}
+              </Link>
+              <h1 className="mt-4 text-2xl font-extrabold leading-tight tracking-tight text-heading text-balance sm:text-3xl lg:text-[2.25rem]">{post.title}</h1>
+              <p className="mt-4 text-base leading-7 text-body sm:text-lg">{post.excerpt}</p>
+              <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 border-b border-slate-100 pb-6 text-sm text-muted">
+                {post.author && <span className="flex items-center gap-1.5"><UserRound className="h-4 w-4 text-primary" /> {post.author}</span>}
+                <span className="flex items-center gap-1.5"><CalendarDays className="h-4 w-4 text-primary" /> <time dateTime={post.date}>{formatDate(post.date)}</time></span>
+                <span className="flex items-center gap-1.5"><Clock className="h-4 w-4 text-primary" /> {readTime(post)}</span>
+              </div>
+            </div>
+
+            <div className={`mt-8 ${ARTICLE_CLASS}`} dangerouslySetInnerHTML={{ __html: post.content.trim() }} />
+
+            <div className="mt-10 rounded-2xl border border-slate-100 bg-slate-50 p-5 text-sm leading-6 text-body">
+              Practical guides on buying, renting and financing homes in the {blogSite.country}. Rules and rates change, so confirm important details with the official source or a qualified professional before you decide.
+            </div>
+          </article>
+
+          <BlogSidebar current={post} />
+        </div>
+      </div>
+
+      {more.length > 0 && (
+        <section className="bg-slate-50 px-4 py-16 sm:px-6">
+          <div className="mx-auto max-w-6xl">
+            <span className="text-xs font-bold uppercase tracking-[0.18em] text-primary">Keep reading</span>
+            <h2 className="mb-8 mt-2 text-2xl font-extrabold tracking-tight text-heading sm:text-3xl">More guides from our blog</h2>
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {more.map((p) => <PostCard key={p.slug} post={p} />)}
+            </div>
+          </div>
+        </section>
+      )}
+    </div>
   );
 }
