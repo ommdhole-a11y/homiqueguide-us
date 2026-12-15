@@ -1,18 +1,20 @@
+import { withSeo, JsonLd, breadcrumbLd } from "@/lib/seo";
 import Link from "next/link";
 import { MapPin, ArrowRight } from "lucide-react";
 import PageHero from "@/components/ui/PageHero";
 import { cities } from "@/data/cities";
 import { formatCurrency } from "@/lib/utils";
 
-export const metadata = {
+export const metadata = withSeo("/top-usa-cities", {
   title: "Top USA Cities",
   description:
     "Explore housing data, neighborhoods, and market trends in America's top real estate markets.",
-};
+});
 
 export default function TopUSACitiesPage() {
   return (
     <>
+      <JsonLd data={breadcrumbLd([["Top USA Cities", "/top-usa-cities"]])} />
       <PageHero
         title="Top USA Cities"
         description="Explore housing markets, neighborhoods, and living costs in America's most popular metros for homebuyers and investors."

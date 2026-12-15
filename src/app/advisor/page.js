@@ -1,15 +1,17 @@
+import { withSeo, JsonLd, breadcrumbLd } from "@/lib/seo";
 import PageHero from "@/components/ui/PageHero";
 import FeatureGrid from "@/components/ui/FeatureGrid";
 import { advisorPages } from "@/data/advisor";
 
-export const metadata = {
+export const metadata = withSeo("/advisor", {
   title: "Real Estate Advisor",
   description: advisorPages.index.description,
-};
+});
 
 export default function AdvisorPage() {
   return (
     <>
+      <JsonLd data={breadcrumbLd([["Advisor", "/advisor"]])} />
       <PageHero
         title={advisorPages.index.title}
         description={advisorPages.index.description}

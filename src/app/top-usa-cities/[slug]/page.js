@@ -1,3 +1,4 @@
+import { JsonLd, breadcrumbLd, pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MapPin, Users, Home, DollarSign, TrendingUp, ArrowLeft } from "lucide-react";
@@ -12,10 +13,10 @@ export function generateStaticParams() {
 export function generateMetadata({ params }) {
   const city = getCityBySlug(params.slug);
   if (!city) return {};
-  return {
+  return pageMeta(`/top-usa-cities/${city.slug}`, {
     title: `${city.name}, ${city.state} Real Estate Guide`,
     description: city.description,
-  };
+  });
 }
 
 export default function CityDetailPage({ params }) {
@@ -26,6 +27,7 @@ export default function CityDetailPage({ params }) {
 
   return (
     <>
+      <JsonLd data={breadcrumbLd([["Top USA Cities", "/top-usa-cities"], [city.name, `/top-usa-cities/${city.slug}`]])} />
       <PageHero
         title={`${city.name}, ${city.state}`}
         description={city.description}

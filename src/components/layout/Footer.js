@@ -1,5 +1,6 @@
 import Link from "next/link";
 import RegionLinks from "./RegionLinks";
+import { CookieSettingsButton } from "@/components/consent/CookieConsent";
 import { Mail, Phone, MapPin } from "lucide-react";
 import { footerNav } from "@/data/navigation";
 import { siteConfig } from "@/data/site";
@@ -111,6 +112,7 @@ export default function Footer() {
                 {link.label}
               </Link>
             ))}
+            <CookieSettingsButton className="text-sm text-muted transition-colors hover:text-primary" />
           </div>
         </div>
       </div>

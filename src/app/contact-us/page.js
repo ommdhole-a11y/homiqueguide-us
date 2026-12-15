@@ -1,12 +1,13 @@
+import { absUrl, withSeo, JsonLd, breadcrumbLd } from "@/lib/seo";
 import { Mail, Phone, MapPin, Clock } from "lucide-react";
 import PageHero from "@/components/ui/PageHero";
 import ContactForm from "@/components/forms/ContactForm";
 import { siteConfig } from "@/data/site";
 
-export const metadata = {
+export const metadata = withSeo("/contact-us", {
   title: "Contact Us",
   description: `Get in touch with the ${siteConfig.shortName} team for real estate guidance and support.`,
-};
+});
 
 const contactInfo = [
   {
@@ -36,6 +37,7 @@ const contactInfo = [
 export default function ContactUsPage() {
   return (
     <>
+      <JsonLd data={[{ "@type": "ContactPage", name: "Contact HomiqueGuide", url: absUrl("/contact-us"), about: { "@id": "https://homiqueguide.com/#organization" } }, breadcrumbLd([["Contact Us", "/contact-us"]])]} />
       <PageHero
         title="Contact Us"
         description="Have a question about buying, selling, renting, or investing? We'd love to hear from you."

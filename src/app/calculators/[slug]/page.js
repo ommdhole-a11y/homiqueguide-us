@@ -1,3 +1,4 @@
+import { JsonLd, breadcrumbLd, pageMeta } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import PageHero from "@/components/ui/PageHero";
 import CalculatorWidget from "@/components/calculators/CalculatorWidget";
@@ -13,10 +14,10 @@ export function generateStaticParams() {
 export function generateMetadata({ params }) {
   const calc = getCalculatorBySlug(params.slug);
   if (!calc) return {};
-  return {
+  return pageMeta(`/calculators/${calc.slug}`, {
     title: calc.name,
     description: calc.description,
-  };
+  });
 }
 
 export default function CalculatorDetailPage({ params }) {
@@ -25,6 +26,7 @@ export default function CalculatorDetailPage({ params }) {
 
   return (
     <>
+      <JsonLd data={breadcrumbLd([["Calculators", "/calculators"], [calc.name, `/calculators/${calc.slug}`]])} />
       <PageHero
         title={calc.name}
         description={calc.description}

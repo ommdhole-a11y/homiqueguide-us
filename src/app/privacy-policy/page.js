@@ -1,11 +1,12 @@
+import { withSeo } from "@/lib/seo";
 import Link from "next/link";
 import PageHero from "@/components/ui/PageHero";
 import { siteConfig } from "@/data/site";
 
-export const metadata = {
+export const metadata = withSeo("/privacy-policy", {
   title: "Privacy Policy",
   description: `Privacy Policy for ${siteConfig.shortName} — how we collect, use, and protect your personal information.`,
-};
+});
 
 const sections = [
   {
@@ -20,7 +21,7 @@ const sections = [
     content: [
       "Information you provide: name, email address, phone number, and message content when you submit forms or email us.",
       "Automatically collected information: IP address, browser type, device identifiers, pages visited, referring URLs, and approximate location derived from IP.",
-      "Cookies and similar technologies: we may use cookies, pixels, or local storage for site functionality, preferences, and analytics. You can control cookies through your browser settings.",
+      "Cookies and similar technologies: we use one necessary cookie (hq_consent) to remember your cookie choice for 6 months. With your consent we use Google Analytics 4 cookies (_ga and _ga_*, kept for up to 2 years) to understand, in aggregate, which pages are visited and how the site is used; Google Analytics 4 does not store IP addresses. If you are in the UK, the EEA or Switzerland, analytics cookies are only set after you accept them. You can accept, reject or change your choice at any time with the “Cookie settings” link at the bottom of every page, or through your browser settings.",
     ],
   },
   {

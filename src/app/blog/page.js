@@ -1,11 +1,12 @@
+import { withSeo, JsonLd, breadcrumbLd, itemListLd } from "@/lib/seo";
 import { BlogResources, BlogSearchHero, FeaturedPost, PostCard, categoryName } from "@/components/blog/BlogParts";
 import BlogExplorer from "@/components/blog/BlogExplorer";
 import { blogSite } from "@/data/blogSite";
 
-export const metadata = {
+export const metadata = withSeo("/blog", {
   title: "Property Blog: Guides on Buying, Renting, Selling & Mortgages",
   description: blogSite.heroSubtitle,
-};
+});
 
 export default function BlogPage() {
   const posts = blogSite.posts;
@@ -14,6 +15,7 @@ export default function BlogPage() {
 
   return (
     <div className="w-full overflow-x-clip bg-white">
+      <JsonLd data={[breadcrumbLd([["Blog", "/blog"]]), itemListLd(blogSite.posts.map((p) => [p.title, `/blog/${p.category}/${p.slug}`]))]} />
       <BlogSearchHero crumbs={[["Blog"]]} title={blogSite.heroTitle} subtitle={blogSite.heroSubtitle} />
 
       {latest && (

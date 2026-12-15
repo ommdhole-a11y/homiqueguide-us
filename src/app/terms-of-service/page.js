@@ -1,11 +1,12 @@
+import { withSeo } from "@/lib/seo";
 import Link from "next/link";
 import PageHero from "@/components/ui/PageHero";
 import { siteConfig } from "@/data/site";
 
-export const metadata = {
+export const metadata = withSeo("/terms-of-service", {
   title: "Terms of Service",
   description: `Terms of Service for ${siteConfig.shortName} — rules governing your use of our real estate guides, tools, and website.`,
-};
+});
 
 const sections = [
   {

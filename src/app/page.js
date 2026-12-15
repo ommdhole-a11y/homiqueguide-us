@@ -1,3 +1,4 @@
+import { withSeo, REGION_HOMES } from "@/lib/seo";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -14,10 +15,12 @@ import { calculators } from "@/data/calculators";
 import { blogPosts } from "@/data/blog";
 import { formatCurrency, formatDate } from "@/lib/utils";
 
-export const metadata = {
-  title: "Your Guide to US Real Estate",
+export const metadata = withSeo("/", {
+  absoluteTitle: true,
+  title: "HomiqueGuide USA | Your Guide to US Real Estate",
   description: siteConfig.description,
-};
+  languages: REGION_HOMES,
+});
 
 const homeFeatures = [
   {

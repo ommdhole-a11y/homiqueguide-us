@@ -1,3 +1,4 @@
+import { JsonLd, breadcrumbLd, itemListLd, pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
@@ -13,10 +14,10 @@ export function generateStaticParams() {
 export function generateMetadata({ params }) {
   const category = findCategory(params.category);
   if (!category) return {};
-  return {
+  return pageMeta(`/blog/${category.slug}`, {
     title: `${category.name} Guides`,
     description: `Practical ${category.name.toLowerCase()} guides for the ${blogSite.country} property market from the HomiqueGuide blog.`,
-  };
+  });
 }
 
 export default function BlogCategoryPage({ params }) {
@@ -26,6 +27,7 @@ export default function BlogCategoryPage({ params }) {
 
   return (
     <div className="w-full overflow-x-clip bg-white">
+      <JsonLd data={[breadcrumbLd([["Blog", "/blog"], [category.name, `/blog/${category.slug}`]]), itemListLd(posts.map((p) => [p.title, `/blog/${p.category}/${p.slug}`]))]} />
       <BlogSearchHero
         crumbs={[["Blog", "/blog"], [category.name]]}
         title={`${category.name} Guides`}

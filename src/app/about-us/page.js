@@ -1,10 +1,11 @@
+import { absUrl, withSeo, JsonLd, breadcrumbLd } from "@/lib/seo";
 import PageHero from "@/components/ui/PageHero";
 import { siteConfig } from "@/data/site";
 
-export const metadata = {
+export const metadata = withSeo("/about-us", {
   title: "About Us",
   description: `Learn about ${siteConfig.name} and our mission to help Americans navigate real estate.`,
-};
+});
 
 const values = [
   {
@@ -32,6 +33,7 @@ const values = [
 export default function AboutUsPage() {
   return (
     <>
+      <JsonLd data={[{ "@type": "AboutPage", name: "About HomiqueGuide", url: absUrl("/about-us"), about: { "@id": "https://homiqueguide.com/#organization" } }, breadcrumbLd([["About Us", "/about-us"]])]} />
       <PageHero
         title="About HomiqueGuide USA"
         description="We're on a mission to make US real estate accessible, understandable, and empowering for everyone."

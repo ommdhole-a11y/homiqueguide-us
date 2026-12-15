@@ -1,18 +1,20 @@
+import { withSeo, JsonLd, breadcrumbLd } from "@/lib/seo";
 import Link from "next/link";
 import * as Icons from "lucide-react";
 import { ArrowRight } from "lucide-react";
 import PageHero from "@/components/ui/PageHero";
 import { calculators } from "@/data/calculators";
 
-export const metadata = {
+export const metadata = withSeo("/calculators", {
   title: "Calculators",
   description:
     "Free real estate calculators for mortgage payments, property taxes, ROI analysis, and home affordability.",
-};
+});
 
 export default function CalculatorsPage() {
   return (
     <>
+      <JsonLd data={breadcrumbLd([["Calculators", "/calculators"]])} />
       <PageHero
         title="Real Estate Calculators"
         description="Plan your budget and investment strategy with our free financial calculators."
