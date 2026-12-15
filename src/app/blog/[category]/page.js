@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { BlogResources, BlogSearchHero, PostCard } from "@/components/blog/BlogParts";
 import { blogSite } from "@/data/blogSite";
+import FaqWithGuide from "@/components/faq/FaqWithGuide";
+import { blogCategoryFaqs } from "@/data/pageFaqs";
 
 const findCategory = (slug) => blogSite.categories.find((c) => c.slug === slug);
 
@@ -51,6 +53,7 @@ export default function BlogCategoryPage({ params }) {
       </section>
 
       <BlogResources />
+      <FaqWithGuide faqs={blogCategoryFaqs(category, posts.length)} />
     </div>
   );
 }

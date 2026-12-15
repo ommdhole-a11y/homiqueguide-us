@@ -4,6 +4,8 @@ import { MapPin, ArrowRight } from "lucide-react";
 import PageHero from "@/components/ui/PageHero";
 import { cities } from "@/data/cities";
 import { formatCurrency } from "@/lib/utils";
+import FaqWithGuide from "@/components/faq/FaqWithGuide";
+import { indexFaqs } from "@/data/pageFaqs";
 
 export const metadata = withSeo("/top-usa-cities", {
   title: "Top USA Cities",
@@ -65,6 +67,7 @@ export default function TopUSACitiesPage() {
           ))}
         </div>
       </section>
+      <FaqWithGuide faqs={indexFaqs.cities()} />
     </>
   );
 }

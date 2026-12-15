@@ -6,6 +6,8 @@ import {
   getCalculatorBySlug,
   getAllCalculatorSlugs,
 } from "@/data/calculators";
+import FaqWithGuide from "@/components/faq/FaqWithGuide";
+import { calculatorFaqs } from "@/data/pageFaqs";
 
 export function generateStaticParams() {
   return getAllCalculatorSlugs();
@@ -41,6 +43,7 @@ export default function CalculatorDetailPage({ params }) {
           <CalculatorWidget slug={params.slug} />
         </div>
       </section>
+      <FaqWithGuide faqs={calculatorFaqs(calc)} />
     </>
   );
 }

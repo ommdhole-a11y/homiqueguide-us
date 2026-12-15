@@ -1,6 +1,8 @@
 import { absUrl, withSeo, JsonLd, breadcrumbLd } from "@/lib/seo";
 import PageHero from "@/components/ui/PageHero";
 import { siteConfig } from "@/data/site";
+import FaqWithGuide from "@/components/faq/FaqWithGuide";
+import { pageFaqs } from "@/data/pageFaqs";
 
 export const metadata = withSeo("/about-us", {
   title: "About Us",
@@ -69,6 +71,7 @@ export default function AboutUsPage() {
           </div>
         </div>
       </section>
+      <FaqWithGuide faqs={pageFaqs.about} />
     </>
   );
 }

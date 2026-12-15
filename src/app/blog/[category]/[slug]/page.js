@@ -1,4 +1,5 @@
-import { JsonLd, breadcrumbLd, articleLd, faqLd, pageMeta } from "@/lib/seo";
+import { JsonLd, breadcrumbLd, articleLd, pageMeta } from "@/lib/seo";
+import FaqWithGuide from "@/components/faq/FaqWithGuide";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CalendarDays, ChevronRight, Clock, UserRound } from "lucide-react";
@@ -25,7 +26,7 @@ export default function BlogPostPage({ params }) {
 
   return (
     <div className="w-full overflow-x-clip bg-white">
-      <JsonLd data={[faqLd(post.faqs), articleLd({ ...post, updatedAt: post.updated }, { path: `/blog/${post.category}/${post.slug}`, section: categoryName(post.category) }), breadcrumbLd([["Blog", "/blog"], [categoryName(post.category), `/blog/${post.category}`], [post.title, `/blog/${post.category}/${post.slug}`]])]} />
+      <JsonLd data={[articleLd({ ...post, updatedAt: post.updated }, { path: `/blog/${post.category}/${post.slug}`, section: categoryName(post.category) }), breadcrumbLd([["Blog", "/blog"], [categoryName(post.category), `/blog/${post.category}`], [post.title, `/blog/${post.category}/${post.slug}`]])]} />
       <header className="relative isolate overflow-hidden px-4 pb-24 pt-6 sm:px-6">
         <div className="absolute inset-0 -z-10 bg-gradient-to-br from-primary-light via-white to-secondary-light" />
         <div className="mx-auto max-w-6xl">
@@ -60,20 +61,6 @@ export default function BlogPostPage({ params }) {
 
             <div className={`mt-8 ${ARTICLE_CLASS}`} dangerouslySetInnerHTML={{ __html: post.content.trim() }} />
 
-            {post.faqs?.length > 0 && (
-              <section className="mt-12" aria-labelledby="post-faq">
-                <h2 id="post-faq" className="text-2xl font-extrabold tracking-tight text-heading">Frequently asked questions</h2>
-                <div className="mt-5 divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white">
-                  {post.faqs.map((f) => (
-                    <details key={f.q} className="group p-5">
-                      <summary className="cursor-pointer list-none font-semibold text-heading marker:hidden">{f.q}</summary>
-                      <p className="mt-3 leading-7 text-body">{f.a}</p>
-                    </details>
-                  ))}
-                </div>
-              </section>
-            )}
-
             <div className="mt-10 rounded-2xl border border-slate-100 bg-slate-50 p-5 text-sm leading-6 text-body">
               Practical guides on buying, renting and financing homes in the {blogSite.country}. Rules and rates change, so confirm important details with the official source or a qualified professional before you decide.
             </div>
@@ -82,6 +69,8 @@ export default function BlogPostPage({ params }) {
           <BlogSidebar current={post} />
         </div>
       </div>
+
+      <FaqWithGuide intro="Quick answers to the questions readers ask most about this topic." faqs={post.faqs || []} />
 
       {more.length > 0 && (
         <section className="bg-slate-50 px-4 py-16 sm:px-6">

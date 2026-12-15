@@ -2,6 +2,8 @@ import { withSeo, JsonLd, breadcrumbLd, itemListLd } from "@/lib/seo";
 import { BlogResources, BlogSearchHero, FeaturedPost, PostCard, categoryName } from "@/components/blog/BlogParts";
 import BlogExplorer from "@/components/blog/BlogExplorer";
 import { blogSite } from "@/data/blogSite";
+import FaqWithGuide from "@/components/faq/FaqWithGuide";
+import { indexFaqs } from "@/data/pageFaqs";
 
 export const metadata = withSeo("/blog", {
   title: "Property Blog: Guides on Buying, Renting, Selling & Mortgages",
@@ -35,6 +37,7 @@ export default function BlogPage() {
       </section>
 
       <BlogResources />
+      <FaqWithGuide faqs={indexFaqs.blog()} />
     </div>
   );
 }

@@ -3,6 +3,8 @@ import { Mail, Clock } from "lucide-react";
 import PageHero from "@/components/ui/PageHero";
 import ContactForm from "@/components/forms/ContactForm";
 import { siteConfig } from "@/data/site";
+import FaqWithGuide from "@/components/faq/FaqWithGuide";
+import { pageFaqs } from "@/data/pageFaqs";
 
 export const metadata = withSeo("/contact-us", {
   title: "Contact Us",
@@ -71,6 +73,7 @@ export default function ContactUsPage() {
           </div>
         </div>
       </section>
+      <FaqWithGuide faqs={pageFaqs.contact} />
     </>
   );
 }

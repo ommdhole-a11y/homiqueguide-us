@@ -5,6 +5,8 @@ import { MapPin, Users, Home, DollarSign, TrendingUp, ArrowLeft } from "lucide-r
 import PageHero from "@/components/ui/PageHero";
 import { cities, getCityBySlug, getAllCitySlugs } from "@/data/cities";
 import { formatCurrency } from "@/lib/utils";
+import FaqWithGuide from "@/components/faq/FaqWithGuide";
+import { cityFaqs } from "@/data/pageFaqs";
 
 export function generateStaticParams() {
   return getAllCitySlugs();
@@ -157,6 +159,7 @@ export default function CityDetailPage({ params }) {
           </Link>
         </div>
       </section>
+      <FaqWithGuide faqs={cityFaqs(city)} />
     </>
   );
 }

@@ -14,6 +14,8 @@ import { cities } from "@/data/cities";
 import { calculators } from "@/data/calculators";
 import { blogPosts } from "@/data/blog";
 import { formatCurrency, formatDate } from "@/lib/utils";
+import FaqWithGuide from "@/components/faq/FaqWithGuide";
+import { pageFaqs } from "@/data/pageFaqs";
 
 export const metadata = withSeo("/", {
   absoluteTitle: true,
@@ -264,6 +266,7 @@ export default function HomePage() {
           </Link>
         </div>
       </section>
+      <FaqWithGuide faqs={pageFaqs.home} />
     </>
   );
 }

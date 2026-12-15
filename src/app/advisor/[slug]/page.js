@@ -2,6 +2,8 @@ import { JsonLd, breadcrumbLd, pageMeta } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import PageHero from "@/components/ui/PageHero";
 import { getAdvisorPage } from "@/data/advisor";
+import FaqWithGuide from "@/components/faq/FaqWithGuide";
+import { advisorFaqs } from "@/data/pageFaqs";
 
 const validSlugs = ["buying", "selling", "renting", "investing"];
 
@@ -48,6 +50,7 @@ export default function AdvisorDetailPage({ params }) {
           ))}
         </div>
       </section>
+      <FaqWithGuide faqs={advisorFaqs(page)} />
     </>
   );
 }
