@@ -9,6 +9,8 @@ export const NEWS = {
   country: "US",
   locale: "en-US",
   timeZone: "America/New_York",
+  // Brand colours for the masthead gradient (same as the blog hero).
+  brand: { "--news-a": "#1e1b4b", "--news-b": "#312e81", "--news-c": "#4f46e5" },
   heroLead: "US housing news",
   heroHighlight: "that moves your money",
   heroShort: "Fed decisions, mortgage rates, home sales and loan limits, from the source and in plain English.",
@@ -32,6 +34,21 @@ export async function explainerCards() {
     const p = blogSite.posts.find((x) => `/blog/${x.category}/${x.slug}` === e.href);
     return { ...e, image: `/news/${e.topic}.svg`, excerpt: p?.excerpt || "" };
   });
+}
+
+// Topic picture for each blog category (these sites have no cover photos).
+const BLOG_TOPIC = { mortgages: "rates", "property-laws-taxes": "policy", renting: "rentals", "property-market": "market", "property-investing": "market", "home-buying": "guides", "home-selling": "market", "cost-of-living": "tools", "moving-house": "rentals", "city-guides": "development" };
+
+// Newest blog guides as picture cards for the "From the blog" shelf.
+export async function blogCards(limit = 4) {
+  const posts = [...blogSite.posts].sort((a, b) => String(b.updated || b.date).localeCompare(String(a.updated || a.date)));
+  return posts.slice(0, limit).map((p) => ({
+    title: p.title,
+    href: `/blog/${p.category}/${p.slug}`,
+    excerpt: p.excerpt,
+    image: `/news/${BLOG_TOPIC[p.category] || "guides"}.svg`,
+    category: blogSite.categories.find((c) => c.slug === p.category)?.name || "Guide",
+  }));
 }
 
 // ---- Shared below this line (same on the India, UK and US sites) ----
