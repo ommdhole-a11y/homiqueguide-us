@@ -3,6 +3,8 @@
 // (filter by "Hostname" in GA4 to see one site). Set NEXT_PUBLIC_GA_ID or
 // NEXT_PUBLIC_GSC_VERIFICATION on the server to use a different ID.
 export const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-XDZYTP4C5H";
+// Google AdSense account. The meta tag proves we own the site; no ads load from it.
+export const ADSENSE_ACCOUNT = "ca-pub-4741687646980546";
 export const GSC_VERIFICATION =
   process.env.NEXT_PUBLIC_GSC_VERIFICATION || "8tiQ9TxjBSKtNUYWb-EAxy2lto9VBB6Y_4oEM3pzhwQ";
 export const BING_VERIFICATION = process.env.NEXT_PUBLIC_BING_VERIFICATION || "";

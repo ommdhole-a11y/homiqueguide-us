@@ -1,7 +1,7 @@
 import { DM_Sans, Fraunces } from "next/font/google";
 import Script from "next/script";
 import { SITE_URL } from "@/lib/site";
-import { GA_ID, GSC_VERIFICATION, BING_VERIFICATION, CONSENT_DEFAULT_SCRIPT } from "@/lib/analytics";
+import { ADSENSE_ACCOUNT, GA_ID, GSC_VERIFICATION, BING_VERIFICATION, CONSENT_DEFAULT_SCRIPT } from "@/lib/analytics";
 import { JsonLd, organizationLd, websiteLd, DEFAULT_DESCRIPTION, SITE_TITLE, LOCALE, LANG } from "@/lib/seo";
 import CookieConsent from "@/components/consent/CookieConsent";
 import "./globals.css";
@@ -30,6 +30,7 @@ export const metadata = {
   applicationName: "HomiqueGuide",
   openGraph: { siteName: SITE_TITLE, locale: LOCALE, type: "website" },
   twitter: { card: "summary" },
+  other: { "google-adsense-account": ADSENSE_ACCOUNT },
   verification: { google: GSC_VERIFICATION, ...(BING_VERIFICATION ? { other: { "msvalidate.01": BING_VERIFICATION } } : {}) },
 };
 

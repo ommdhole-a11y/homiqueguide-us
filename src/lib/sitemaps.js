@@ -5,7 +5,8 @@ import { SITE_URL } from "@/lib/site";
 import { getNewsList } from "@/lib/news";
 import { blogSite } from "@/data/blogSite";
 import { calculators } from "@/data/calculators";
-import { advisorPages } from "@/data/advisor";
+import { ADVISOR_UPDATED, advisorPages } from "@/data/advisor";
+import { UPDATED as CITIES_UPDATED } from "@/data/cityGuide";
 import { cities } from "@/data/cities";
 
 export const CITIES_PATH = "/top-usa-cities";
@@ -52,14 +53,14 @@ export const SECTIONS = {
   pages: () => [
     ...STATIC.map(([path, changefreq, priority]) => ({ path, changefreq, priority })),
     ...calculators.map((c) => ({ path: `/calculators/${c.slug}`, changefreq: "monthly", priority: 0.6 })),
-    ...advisorSlugs().map((slug) => ({ path: `/advisor/${slug}`, changefreq: "monthly", priority: 0.5 })),
+    ...advisorSlugs().map((slug) => ({ path: `/advisor/${slug}`, lastmod: ADVISOR_UPDATED, changefreq: "monthly", priority: 0.5 })),
   ],
   posts: () => posts().map((p) => ({ path: `/blog/${p.category}/${p.slug}`, lastmod: day(p.updatedAt || p.date), changefreq: "monthly", priority: 0.6 })),
   categories: () =>
     blogSite.categories
       .filter((c) => posts().some((p) => p.category === c.slug))
       .map((c) => ({ path: `/blog/${c.slug}`, lastmod: day(posts().filter((p) => p.category === c.slug).map((p) => p.updatedAt || p.date).sort().pop()), changefreq: "weekly", priority: 0.5 })),
-  cities: () => cities.map((c) => ({ path: `${CITIES_PATH}/${c.slug}`, changefreq: "monthly", priority: 0.7 })),
+  cities: () => cities.map((c) => ({ path: `${CITIES_PATH}/${c.slug}`, lastmod: CITIES_UPDATED, changefreq: "monthly", priority: 0.7 })),
   news: async () => (await getNewsList()).map((n) => ({ path: `/news-insights/${n.slug}`, lastmod: day(n.updatedAt || n.date), changefreq: "weekly", priority: 0.6 })),
 };
 

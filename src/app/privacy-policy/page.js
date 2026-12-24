@@ -22,6 +22,7 @@ const sections = [
       "Information you provide: name, email address, phone number, and message content when you submit forms or email us.",
       "Automatically collected information: IP address, browser type, device identifiers, pages visited, referring URLs, and approximate location derived from IP.",
       "Cookies and similar technologies: we use one necessary cookie (hq_consent) to remember your cookie choice for 6 months. With your consent we use Google Analytics 4 cookies (_ga and _ga_*, kept for up to 2 years) to understand, in aggregate, which pages are visited and how the site is used; Google Analytics 4 does not store IP addresses. If you are in the UK, the EEA or Switzerland, analytics cookies are only set after you accept them. You can accept, reject or change your choice at any time with the “Cookie settings” link at the bottom of every page, or through your browser settings.",
+      "Advertising: we may show ads from Google AdSense. Google and other third-party vendors use cookies to serve ads based on your earlier visits to this and other websites. You can refuse marketing cookies in our cookie settings. You can turn off personalised ads at adssettings.google.com, or opt out of many vendors at www.aboutads.info.",
     ],
   },
   {
@@ -67,7 +68,7 @@ const sections = [
   {
     title: "9. International visitors",
     content: [
-      "The Service is operated from the United States. If you access it from outside the U.S., you understand that your information may be processed in the United States, where privacy laws may differ from those in your country.",
+      "The Service is operated from India by the HomiqueGuide team. Your information may be processed in India and in other countries where our service providers work, where privacy laws may differ from those in your country.",
     ],
   },
   {
