@@ -4,19 +4,24 @@ import { useState, useMemo } from "react";
 import { formatCurrency, formatPercent } from "@/lib/utils";
 
 export default function ROICalculator() {
-  const [purchasePrice, setPurchasePrice] = useState(300000);
-  const [downPayment, setDownPayment] = useState(60000);
-  const [monthlyRent, setMonthlyRent] = useState(2200);
-  const [monthlyExpenses, setMonthlyExpenses] = useState(800);
-  const [closingCosts, setClosingCosts] = useState(9000);
-  const [appreciation, setAppreciation] = useState(3);
+  const [purchasePrice, setPurchasePrice] = useState("");
+  const [downPayment, setDownPayment] = useState("");
+  const [monthlyRent, setMonthlyRent] = useState("");
+  const [monthlyExpenses, setMonthlyExpenses] = useState("");
+  const [closingCosts, setClosingCosts] = useState("");
+  const [interestRate, setInterestRate] = useState("");
+  const [appreciation, setAppreciation] = useState("");
 
   const results = useMemo(() => {
-    const totalInvestment = downPayment + closingCosts;
+    const totalInvestment = Number(downPayment) + Number(closingCosts);
     const annualRent = monthlyRent * 12;
     const annualExpenses = monthlyExpenses * 12;
     const netOperatingIncome = annualRent - annualExpenses;
-    const annualCashFlow = netOperatingIncome;
+    // Mortgage: the price less the down payment, over 30 years.
+    const loan = Math.max(0, purchasePrice - downPayment);
+    const rate = interestRate / 1200;
+    const annualMortgage = interestRate === "" ? 0 : rate > 0 ? ((loan * rate) / (1 - Math.pow(1 + rate, -360))) * 12 : loan / 30;
+    const annualCashFlow = netOperatingIncome - annualMortgage;
     const cashOnCashReturn =
       totalInvestment > 0 ? (annualCashFlow / totalInvestment) * 100 : 0;
     const capRate = purchasePrice > 0 ? (netOperatingIncome / purchasePrice) * 100 : 0;
@@ -27,6 +32,7 @@ export default function ROICalculator() {
 
     return {
       totalInvestment,
+      annualMortgage,
       annualCashFlow,
       cashOnCashReturn,
       capRate,
@@ -39,6 +45,7 @@ export default function ROICalculator() {
     monthlyRent,
     monthlyExpenses,
     closingCosts,
+    interestRate,
     appreciation,
   ]);
 
@@ -51,7 +58,7 @@ export default function ROICalculator() {
             type="number"
             className="input-field"
             value={purchasePrice}
-            onChange={(e) => setPurchasePrice(Number(e.target.value))}
+            onChange={(e) => setPurchasePrice(e.target.value === "" ? "" : Number(e.target.value))}
             min={0}
           />
         </div>
@@ -61,7 +68,7 @@ export default function ROICalculator() {
             type="number"
             className="input-field"
             value={downPayment}
-            onChange={(e) => setDownPayment(Number(e.target.value))}
+            onChange={(e) => setDownPayment(e.target.value === "" ? "" : Number(e.target.value))}
             min={0}
           />
         </div>
@@ -71,17 +78,17 @@ export default function ROICalculator() {
             type="number"
             className="input-field"
             value={monthlyRent}
-            onChange={(e) => setMonthlyRent(Number(e.target.value))}
+            onChange={(e) => setMonthlyRent(e.target.value === "" ? "" : Number(e.target.value))}
             min={0}
           />
         </div>
         <div>
-          <label className="label-field">Monthly Expenses</label>
+          <label className="label-field">Monthly Expenses (without the mortgage)</label>
           <input
             type="number"
             className="input-field"
             value={monthlyExpenses}
-            onChange={(e) => setMonthlyExpenses(Number(e.target.value))}
+            onChange={(e) => setMonthlyExpenses(e.target.value === "" ? "" : Number(e.target.value))}
             min={0}
           />
         </div>
@@ -91,8 +98,19 @@ export default function ROICalculator() {
             type="number"
             className="input-field"
             value={closingCosts}
-            onChange={(e) => setClosingCosts(Number(e.target.value))}
+            onChange={(e) => setClosingCosts(e.target.value === "" ? "" : Number(e.target.value))}
             min={0}
+          />
+        </div>
+        <div>
+          <label className="label-field">Mortgage Rate (%), 30 years</label>
+          <input
+            type="number"
+            className="input-field"
+            value={interestRate}
+            onChange={(e) => setInterestRate(e.target.value === "" ? "" : Number(e.target.value))}
+            min={0}
+            step={0.01}
           />
         </div>
         <div>
@@ -101,7 +119,7 @@ export default function ROICalculator() {
             type="number"
             className="input-field"
             value={appreciation}
-            onChange={(e) => setAppreciation(Number(e.target.value))}
+            onChange={(e) => setAppreciation(e.target.value === "" ? "" : Number(e.target.value))}
             min={0}
             step={0.1}
           />
@@ -115,6 +133,12 @@ export default function ROICalculator() {
             <span className="text-muted">Total Investment</span>
             <span className="font-medium text-heading">
               {formatCurrency(results.totalInvestment)}
+            </span>
+          </div>
+          <div className="flex justify-between text-sm">
+            <span className="text-muted">Annual Mortgage Payments</span>
+            <span className="font-medium text-heading">
+              {formatCurrency(results.annualMortgage)}
             </span>
           </div>
           <div className="flex justify-between text-sm">

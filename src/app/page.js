@@ -26,7 +26,7 @@ export const metadata = withSeo("/", {
 
 const homeFeatures = [
   {
-    title: "Expert Advisor Guides",
+    title: "Step-by-Step Guides",
     description:
       "Step-by-step guidance for buying, selling, renting, and investing in US real estate markets.",
     href: "/advisor",
@@ -35,7 +35,7 @@ const homeFeatures = [
   {
     title: "Top USA Cities",
     description:
-      "Explore housing data, neighborhoods, and market trends in America's fastest-growing metros.",
+      "Compare Census home values, rent and property tax in eight cities.",
     href: "/top-usa-cities",
     icon: "MapPin",
   },
@@ -49,7 +49,7 @@ const homeFeatures = [
   {
     title: "News & Insights",
     description:
-      "Stay informed with the latest US housing market news, trends, and expert analysis.",
+      "Stay informed with the latest US housing market news and trends.",
     href: "/news-insights",
     icon: "Newspaper",
   },
@@ -109,7 +109,7 @@ export default function HomePage() {
                 Real Estate Advisor
               </h2>
               <p className="mt-3 text-body">
-                Expert guides tailored to your goals.
+                Clear guides for what you want to do next.
               </p>
             </div>
             <Link

@@ -4,12 +4,12 @@ import { useState, useMemo } from "react";
 import { formatCurrency } from "@/lib/utils";
 
 export default function MortgageCalculator() {
-  const [homePrice, setHomePrice] = useState(400000);
-  const [downPayment, setDownPayment] = useState(80000);
-  const [interestRate, setInterestRate] = useState(6.5);
+  const [homePrice, setHomePrice] = useState("");
+  const [downPayment, setDownPayment] = useState("");
+  const [interestRate, setInterestRate] = useState(7.15);
   const [loanTerm, setLoanTerm] = useState(30);
-  const [propertyTax, setPropertyTax] = useState(4800);
-  const [insurance, setInsurance] = useState(1200);
+  const [propertyTax, setPropertyTax] = useState("");
+  const [insurance, setInsurance] = useState("");
 
   const results = useMemo(() => {
     const principal = homePrice - downPayment;
@@ -49,7 +49,7 @@ export default function MortgageCalculator() {
             type="number"
             className="input-field"
             value={homePrice}
-            onChange={(e) => setHomePrice(Number(e.target.value))}
+            onChange={(e) => setHomePrice(e.target.value === "" ? "" : Number(e.target.value))}
             min={0}
           />
         </div>
@@ -59,7 +59,7 @@ export default function MortgageCalculator() {
             type="number"
             className="input-field"
             value={downPayment}
-            onChange={(e) => setDownPayment(Number(e.target.value))}
+            onChange={(e) => setDownPayment(e.target.value === "" ? "" : Number(e.target.value))}
             min={0}
           />
         </div>
@@ -69,7 +69,7 @@ export default function MortgageCalculator() {
             type="number"
             className="input-field"
             value={interestRate}
-            onChange={(e) => setInterestRate(Number(e.target.value))}
+            onChange={(e) => setInterestRate(e.target.value === "" ? "" : Number(e.target.value))}
             min={0}
             step={0.1}
           />
@@ -79,7 +79,7 @@ export default function MortgageCalculator() {
           <select
             className="input-field"
             value={loanTerm}
-            onChange={(e) => setLoanTerm(Number(e.target.value))}
+            onChange={(e) => setLoanTerm(e.target.value === "" ? "" : Number(e.target.value))}
           >
             <option value={15}>15 years</option>
             <option value={20}>20 years</option>
@@ -92,7 +92,7 @@ export default function MortgageCalculator() {
             type="number"
             className="input-field"
             value={propertyTax}
-            onChange={(e) => setPropertyTax(Number(e.target.value))}
+            onChange={(e) => setPropertyTax(e.target.value === "" ? "" : Number(e.target.value))}
             min={0}
           />
         </div>
@@ -102,7 +102,7 @@ export default function MortgageCalculator() {
             type="number"
             className="input-field"
             value={insurance}
-            onChange={(e) => setInsurance(Number(e.target.value))}
+            onChange={(e) => setInsurance(e.target.value === "" ? "" : Number(e.target.value))}
             min={0}
           />
         </div>

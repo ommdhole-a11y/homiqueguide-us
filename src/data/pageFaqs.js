@@ -51,27 +51,10 @@ export const pageFaqs = {
   ],
   cities: (names) => [
     { q: "Which US cities do you cover?", a: `We have city guides for ${names.join(", ")}.` },
-    { q: "Where do the median prices and rents come from?", a: "They are indicative figures to help you compare cities. Prices vary by neighborhood and home type, so check current listings and local data before you decide." },
+    { q: "Where do the median prices and rents come from?", a: "Home values, rents, taxes and incomes come from the U.S. Census Bureau 2025 American Community Survey, and price changes from the FHFA House Price Index. Each city guide links to its sources." },
     { q: "How do I choose the right city?", a: "Compare home prices, rents, property taxes, jobs and the neighborhoods in each city guide, then visit before you commit." },
   ],
 };
-
-export function cityFaqs(city) {
-  return [
-    { q: `What is the median home price in ${city.name}?`, a: `Our guide shows an indicative median of ${usd(city.medianHomePrice)}. Prices vary by neighborhood and home type, so check current listings before you decide.` },
-    { q: `How much is rent in ${city.name}?`, a: `Median rent is around ${usd(city.medianRent)} a month. Rents vary by neighborhood, size and condition.` },
-    { q: `What are property taxes like in ${city.name}?`, a: `Our guide uses an average rate of about ${city.avgPropertyTax}% of home value a year. Your actual bill depends on your assessed value and local rates, so check with the county assessor.` },
-    { q: `Which neighborhoods in ${city.name} are popular?`, a: `Popular neighborhoods include ${city.neighborhoods.join(", ")}.` },
-    { q: `Why live in ${city.name}, ${city.state}?`, a: `${city.highlights.join(". ")}.` },
-  ];
-}
-
-export function advisorFaqs(page) {
-  return [
-    ...(page.sections || []).map((s) => ({ q: `${s.title}: what do I need to know?`, a: s.content })),
-    { q: "Is this financial or legal advice?", a: NOT_ADVICE },
-  ];
-}
 
 export function calculatorFaqs(calc) {
   return [

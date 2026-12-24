@@ -1,56 +1,38 @@
-import { JsonLd, breadcrumbLd, pageMeta } from "@/lib/seo";
 import { notFound } from "next/navigation";
-import PageHero from "@/components/ui/PageHero";
-import { getAdvisorPage } from "@/data/advisor";
+import { JsonLd, breadcrumbLd, guideLd, pageMeta } from "@/lib/seo";
+import { GuideBody, GuideHero } from "@/components/guide/Guide";
 import FaqWithGuide from "@/components/faq/FaqWithGuide";
-import { advisorFaqs } from "@/data/pageFaqs";
+import { ADVISOR_UPDATED, ADVISOR_UPDATED_LABEL, advisorPages } from "@/data/advisor";
 
-const validSlugs = ["buying", "selling", "renting", "investing"];
-
-export function generateStaticParams() {
-  return validSlugs.map((slug) => ({ slug }));
-}
+export const dynamicParams = false;
+export const generateStaticParams = () => Object.keys(advisorPages).filter((k) => k !== "index").map((slug) => ({ slug }));
 
 export function generateMetadata({ params }) {
-  const page = getAdvisorPage(params.slug);
-  if (!page) return {};
-  return pageMeta(`/advisor/${params.slug}`, {
-    title: page.title,
-    description: page.description,
-  });
+  const page = advisorPages[params.slug];
+  return pageMeta(`/advisor/${params.slug}`, { title: page.metaTitle, description: page.description });
 }
 
 export default function AdvisorDetailPage({ params }) {
-  const page = getAdvisorPage(params.slug);
-  if (!page) notFound();
-
-  const label = params.slug.charAt(0).toUpperCase() + params.slug.slice(1);
+  const page = advisorPages[params.slug];
+  if (!page || params.slug === "index") notFound();
+  const path = `/advisor/${params.slug}`;
+  const others = Object.entries(advisorPages).filter(([slug]) => slug !== "index" && slug !== params.slug).map(([slug, p]) => [p.title, p.lead, `/advisor/${slug}`]);
 
   return (
     <>
-      <JsonLd data={breadcrumbLd([["Advisor", "/advisor"], [page.title, `/advisor/${params.slug}`]])} />
-      <PageHero
-        title={page.title}
-        description={page.description}
-        breadcrumbs={[
-          { label: "Home", href: "/" },
-          { label: "Advisor", href: "/advisor" },
-          { label: label, href: `/advisor/${params.slug}` },
-        ]}
+      <JsonLd data={[breadcrumbLd([["Advisor", "/advisor"], [page.title, path]]), guideLd({ path, title: page.metaTitle, description: page.description, updated: ADVISOR_UPDATED, sources: page.sources })]} />
+      <GuideHero
+        crumbs={[["Advisor", "/advisor"], [page.title, path]]}
+        eyebrow={page.title}
+        title={page.h1[0]}
+        accent={page.h1[1]}
+        lead={page.lead}
+        stats={page.stats}
+        ctas={[["Start reading", `#${page.sections[0].id}`], ["Open calculators", "/calculators"]]}
+        updated={ADVISOR_UPDATED_LABEL}
       />
-      <section className="container-main py-12 lg:py-16">
-        <div className="mx-auto max-w-3xl space-y-10">
-          {page.sections.map((section) => (
-            <div key={section.title}>
-              <h2 className="text-2xl font-semibold text-heading">
-                {section.title}
-              </h2>
-              <p className="mt-3 leading-relaxed text-body">{section.content}</p>
-            </div>
-          ))}
-        </div>
-      </section>
-      <FaqWithGuide faqs={advisorFaqs(page)} />
+      <GuideBody sections={page.sections} sources={page.sources} related={[...page.related, ...others.slice(0, 2)]} />
+      <FaqWithGuide faqs={page.faqs} />
     </>
   );
 }

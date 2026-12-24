@@ -1,0 +1,181 @@
+{
+  "US": {
+    "population": 341784859,
+    "population2024": 340110990,
+    "value": 371100,
+    "valueMoe": 646,
+    "value2024": 360600,
+    "rent": 1557,
+    "rentMoe": 4,
+    "rentByBedroom": [
+      1362,
+      1563,
+      1760
+    ],
+    "tax": 3344,
+    "income": 84780,
+    "rentShare": 30.9,
+    "yearBuilt": 1982,
+    "ownerPct": 65.3
+  },
+  "austin": {
+    "population": 1002536,
+    "population2024": 993771,
+    "value": 526900,
+    "valueMoe": 13292,
+    "value2024": 571000,
+    "rent": 1740,
+    "rentMoe": 27,
+    "rentByBedroom": [
+      1563,
+      1897,
+      2091
+    ],
+    "tax": 7649,
+    "income": 93706,
+    "rentShare": 28.1,
+    "yearBuilt": 2001,
+    "ownerPct": 40.2,
+    "metroChange": -2.2
+  },
+  "dallas": {
+    "population": 1329489,
+    "population2024": 1326093,
+    "value": 354400,
+    "valueMoe": 11342,
+    "value2024": 340400,
+    "rent": 1623,
+    "rentMoe": 35,
+    "rentByBedroom": [
+      1441,
+      1787,
+      2014
+    ],
+    "tax": 5149,
+    "income": 73383,
+    "rentShare": 31.6,
+    "yearBuilt": 1983,
+    "ownerPct": 42.6,
+    "metroChange": 0
+  },
+  "miami": {
+    "population": 489809,
+    "population2024": 487006,
+    "value": 648300,
+    "valueMoe": 39129,
+    "value2024": 598200,
+    "rent": 2102,
+    "rentMoe": 82,
+    "rentByBedroom": [
+      1790,
+      2318,
+      2597
+    ],
+    "tax": 6166,
+    "income": 71368,
+    "rentShare": 37.4,
+    "yearBuilt": 1988,
+    "ownerPct": 35.4,
+    "metroChange": 3.7
+  },
+  "atlanta": {
+    "population": 529101,
+    "population2024": 520066,
+    "value": 460500,
+    "valueMoe": 27905,
+    "value2024": 462200,
+    "rent": 1818,
+    "rentMoe": 43,
+    "rentByBedroom": [
+      1672,
+      2021,
+      2126
+    ],
+    "tax": 4934,
+    "income": 92217,
+    "rentShare": 30.8,
+    "yearBuilt": 1996,
+    "ownerPct": 45.5,
+    "metroChange": 1
+  },
+  "denver": {
+    "population": 740613,
+    "population2024": 729019,
+    "value": 643300,
+    "valueMoe": 19108,
+    "value2024": 636400,
+    "rent": 1890,
+    "rentMoe": 44,
+    "rentByBedroom": [
+      1708,
+      2141,
+      2469
+    ],
+    "tax": 3291,
+    "income": 93850,
+    "rentShare": 28.3,
+    "yearBuilt": 1977,
+    "ownerPct": 46.8,
+    "metroChange": -0.6
+  },
+  "charlotte": {
+    "population": 964769,
+    "population2024": 943474,
+    "value": 436400,
+    "valueMoe": 9966,
+    "value2024": 431900,
+    "rent": 1769,
+    "rentMoe": 28,
+    "rentByBedroom": [
+      1572,
+      1776,
+      2195
+    ],
+    "tax": 3082,
+    "income": 90154,
+    "rentShare": 30.3,
+    "yearBuilt": 2000,
+    "ownerPct": 49.9,
+    "metroChange": 3.3
+  },
+  "nashville": {
+    "population": 721085,
+    "population2024": 704965,
+    "value": 449700,
+    "valueMoe": 15575,
+    "value2024": 438800,
+    "rent": 1751,
+    "rentMoe": 60,
+    "rentByBedroom": [
+      1497,
+      1726,
+      2221
+    ],
+    "tax": 2664,
+    "income": 84335,
+    "rentShare": 31.9,
+    "yearBuilt": 1990,
+    "ownerPct": 51.9,
+    "metroChange": 1.7
+  },
+  "phoenix": {
+    "population": 1665442,
+    "population2024": 1673122,
+    "value": 438200,
+    "valueMoe": 6140,
+    "value2024": 454900,
+    "rent": 1733,
+    "rentMoe": 36,
+    "rentByBedroom": [
+      1472,
+      1786,
+      2144
+    ],
+    "tax": 1914,
+    "income": 84959,
+    "rentShare": 32.3,
+    "yearBuilt": 1987,
+    "ownerPct": 56.2,
+    "metroChange": 0.1
+  }
+}

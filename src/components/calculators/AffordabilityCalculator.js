@@ -4,10 +4,10 @@ import { useState, useMemo } from "react";
 import { formatCurrency } from "@/lib/utils";
 
 export default function AffordabilityCalculator() {
-  const [annualIncome, setAnnualIncome] = useState(95000);
-  const [monthlyDebts, setMonthlyDebts] = useState(500);
-  const [downPayment, setDownPayment] = useState(50000);
-  const [interestRate, setInterestRate] = useState(6.5);
+  const [annualIncome, setAnnualIncome] = useState("");
+  const [monthlyDebts, setMonthlyDebts] = useState("");
+  const [downPayment, setDownPayment] = useState("");
+  const [interestRate, setInterestRate] = useState(7.15);
   const [loanTerm, setLoanTerm] = useState(30);
   const [dtiRatio, setDtiRatio] = useState(36);
 
@@ -26,10 +26,10 @@ export default function AffordabilityCalculator() {
       maxLoanAmount = maxMonthlyPayment * numPayments;
     }
 
-    const maxHomePrice = maxLoanAmount + downPayment;
+    const maxHomePrice = maxLoanAmount + Number(downPayment);
     const actualDTI =
       monthlyIncome > 0
-        ? ((maxMonthlyPayment + monthlyDebts) / monthlyIncome) * 100
+        ? ((maxMonthlyPayment + Number(monthlyDebts)) / monthlyIncome) * 100
         : 0;
 
     return {
@@ -49,7 +49,7 @@ export default function AffordabilityCalculator() {
             type="number"
             className="input-field"
             value={annualIncome}
-            onChange={(e) => setAnnualIncome(Number(e.target.value))}
+            onChange={(e) => setAnnualIncome(e.target.value === "" ? "" : Number(e.target.value))}
             min={0}
           />
         </div>
@@ -59,7 +59,7 @@ export default function AffordabilityCalculator() {
             type="number"
             className="input-field"
             value={monthlyDebts}
-            onChange={(e) => setMonthlyDebts(Number(e.target.value))}
+            onChange={(e) => setMonthlyDebts(e.target.value === "" ? "" : Number(e.target.value))}
             min={0}
           />
         </div>
@@ -69,7 +69,7 @@ export default function AffordabilityCalculator() {
             type="number"
             className="input-field"
             value={downPayment}
-            onChange={(e) => setDownPayment(Number(e.target.value))}
+            onChange={(e) => setDownPayment(e.target.value === "" ? "" : Number(e.target.value))}
             min={0}
           />
         </div>
@@ -79,7 +79,7 @@ export default function AffordabilityCalculator() {
             type="number"
             className="input-field"
             value={interestRate}
-            onChange={(e) => setInterestRate(Number(e.target.value))}
+            onChange={(e) => setInterestRate(e.target.value === "" ? "" : Number(e.target.value))}
             min={0}
             step={0.1}
           />
@@ -89,7 +89,7 @@ export default function AffordabilityCalculator() {
           <select
             className="input-field"
             value={loanTerm}
-            onChange={(e) => setLoanTerm(Number(e.target.value))}
+            onChange={(e) => setLoanTerm(e.target.value === "" ? "" : Number(e.target.value))}
           >
             <option value={15}>15 years</option>
             <option value={20}>20 years</option>
@@ -102,7 +102,7 @@ export default function AffordabilityCalculator() {
             type="number"
             className="input-field"
             value={dtiRatio}
-            onChange={(e) => setDtiRatio(Number(e.target.value))}
+            onChange={(e) => setDtiRatio(e.target.value === "" ? "" : Number(e.target.value))}
             min={20}
             max={50}
           />

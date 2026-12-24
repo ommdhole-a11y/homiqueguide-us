@@ -13,12 +13,12 @@ const values = [
   {
     title: "Trust & Transparency",
     description:
-      "We provide honest, data-driven guidance without hidden agendas or sales pressure.",
+      "We do not sell homes or take commission. The guides are information to help you decide.",
   },
   {
-    title: "Expert Knowledge",
+    title: "Official Sources",
     description:
-      "Our team combines deep real estate expertise with local market knowledge across the US.",
+      "Home values, rents, taxes, loan limits and rules come from the Census Bureau, FHFA, the IRS and state law. City and advisor guides link to each source.",
   },
   {
     title: "Accessibility",
@@ -55,7 +55,7 @@ export default function AboutUsPage() {
           </p>
           <p className="mt-4 leading-relaxed text-body">
             Our platform covers the full spectrum of US real estate — from detailed city
-            guides and financial calculators to expert advisor content and market
+            guides and financial calculators to step-by-step advisor guides and market
             insights. We serve homebuyers, sellers, renters, and investors across all
             50 states.
           </p>

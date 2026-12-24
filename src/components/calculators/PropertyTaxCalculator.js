@@ -4,9 +4,9 @@ import { useState, useMemo } from "react";
 import { formatCurrency } from "@/lib/utils";
 
 export default function PropertyTaxCalculator() {
-  const [homeValue, setHomeValue] = useState(400000);
+  const [homeValue, setHomeValue] = useState("");
   const [taxRate, setTaxRate] = useState(1.2);
-  const [exemptions, setExemptions] = useState(0);
+  const [exemptions, setExemptions] = useState("");
 
   const results = useMemo(() => {
     const taxableValue = Math.max(0, homeValue - exemptions);
@@ -26,7 +26,7 @@ export default function PropertyTaxCalculator() {
             type="number"
             className="input-field"
             value={homeValue}
-            onChange={(e) => setHomeValue(Number(e.target.value))}
+            onChange={(e) => setHomeValue(e.target.value === "" ? "" : Number(e.target.value))}
             min={0}
           />
         </div>
@@ -36,7 +36,7 @@ export default function PropertyTaxCalculator() {
             type="number"
             className="input-field"
             value={taxRate}
-            onChange={(e) => setTaxRate(Number(e.target.value))}
+            onChange={(e) => setTaxRate(e.target.value === "" ? "" : Number(e.target.value))}
             min={0}
             step={0.01}
           />
@@ -47,7 +47,7 @@ export default function PropertyTaxCalculator() {
             type="number"
             className="input-field"
             value={exemptions}
-            onChange={(e) => setExemptions(Number(e.target.value))}
+            onChange={(e) => setExemptions(e.target.value === "" ? "" : Number(e.target.value))}
             min={0}
           />
         </div>
