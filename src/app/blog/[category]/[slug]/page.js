@@ -5,23 +5,27 @@ import { notFound } from "next/navigation";
 import { CalendarDays, ChevronRight, Clock, UserRound } from "lucide-react";
 import { ARTICLE_CLASS, BlogSidebar, PostCard, PostCover, categoryName, formatDate, readTime } from "@/components/blog/BlogParts";
 import { blogSite } from "@/data/blogSite";
+import { getPost, getPosts } from "@/lib/blog";
 
-const findPost = (category, slug) => blogSite.posts.find((p) => p.category === category && p.slug === slug);
+// Guides in the code are built ahead; posts from the admin panel are built on
+// the first visit.
+export const revalidate = 60;
 
 export function generateStaticParams() {
   return blogSite.posts.map((p) => ({ category: p.category, slug: p.slug }));
 }
 
-export function generateMetadata({ params }) {
-  const post = findPost(params.category, params.slug);
+export async function generateMetadata({ params }) {
+  const post = await getPost(params.category, params.slug);
   if (!post) return {};
   return pageMeta(`/blog/${post.category}/${post.slug}`, { title: post.metaTitle || post.title, absoluteTitle: Boolean(post.metaTitle), description: post.metaDescription || post.excerpt, type: "article", ...(post.image ? { image: post.image } : {}), openGraph: { publishedTime: post.date, modifiedTime: post.updated || post.date, ...(post.author ? { authors: [post.author] } : {}) } });
 }
 
-export default function BlogPostPage({ params }) {
-  const post = findPost(params.category, params.slug);
+export default async function BlogPostPage({ params }) {
+  const post = await getPost(params.category, params.slug);
   if (!post) notFound();
-  const related = blogSite.posts.filter((p) => p.slug !== post.slug);
+  const all = await getPosts();
+  const related = all.filter((p) => p.slug !== post.slug);
   const more = [...related.filter((p) => p.category === post.category), ...related.filter((p) => p.category !== post.category)].slice(0, 3);
 
   return (
@@ -78,7 +82,7 @@ export default function BlogPostPage({ params }) {
             </div>
           </article>
 
-          <BlogSidebar current={post} />
+          <BlogSidebar current={post} posts={all} />
         </div>
       </div>
 

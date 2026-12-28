@@ -4,6 +4,7 @@
 import { SITE_URL } from "@/lib/site";
 import { getNewsList } from "@/lib/news";
 import { blogSite } from "@/data/blogSite";
+import { getPosts } from "@/lib/blog";
 import { calculators } from "@/data/calculators";
 import { ADVISOR_UPDATED, advisorPages } from "@/data/advisor";
 import { UPDATED as CITIES_UPDATED } from "@/data/cityGuide";
@@ -46,8 +47,6 @@ function entry({ path, lastmod, changefreq, priority }) {
     .join("\n");
 }
 
-const posts = () => blogSite.posts;
-
 // Each section returns [{ path, lastmod?, changefreq?, priority? }].
 export const SECTIONS = {
   pages: () => [
@@ -55,11 +54,13 @@ export const SECTIONS = {
     ...calculators.map((c) => ({ path: `/calculators/${c.slug}`, changefreq: "monthly", priority: 0.6 })),
     ...advisorSlugs().map((slug) => ({ path: `/advisor/${slug}`, lastmod: ADVISOR_UPDATED, changefreq: "monthly", priority: 0.5 })),
   ],
-  posts: () => posts().map((p) => ({ path: `/blog/${p.category}/${p.slug}`, lastmod: day(p.updatedAt || p.date), changefreq: "monthly", priority: 0.6 })),
-  categories: () =>
-    blogSite.categories
-      .filter((c) => posts().some((p) => p.category === c.slug))
-      .map((c) => ({ path: `/blog/${c.slug}`, lastmod: day(posts().filter((p) => p.category === c.slug).map((p) => p.updatedAt || p.date).sort().pop()), changefreq: "weekly", priority: 0.5 })),
+  posts: async () => (await getPosts()).map((p) => ({ path: `/blog/${p.category}/${p.slug}`, lastmod: day(p.updated || p.date), changefreq: "monthly", priority: 0.6 })),
+  categories: async () => {
+    const posts = await getPosts();
+    return blogSite.categories
+      .filter((c) => posts.some((p) => p.category === c.slug))
+      .map((c) => ({ path: `/blog/${c.slug}`, lastmod: day(posts.filter((p) => p.category === c.slug).map((p) => p.updated || p.date).sort().pop()), changefreq: "weekly", priority: 0.5 }));
+  },
   cities: () => cities.map((c) => ({ path: `${CITIES_PATH}/${c.slug}`, lastmod: CITIES_UPDATED, changefreq: "monthly", priority: 0.7 })),
   news: async () => (await getNewsList()).map((n) => ({ path: `/news-insights/${n.slug}`, lastmod: day(n.updatedAt || n.date), changefreq: "weekly", priority: 0.6 })),
 };

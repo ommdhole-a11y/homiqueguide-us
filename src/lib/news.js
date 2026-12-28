@@ -1,4 +1,5 @@
 import { blogSite } from "@/data/blogSite";
+import { getPosts } from "@/lib/blog";
 
 // News & Insights: dated news stories written in the admin panel (News &
 // Insights section), served by /api/public/:region/news. Kept separate from
@@ -41,7 +42,7 @@ const BLOG_TOPIC = { mortgages: "rates", "property-laws-taxes": "policy", rentin
 
 // Newest blog guides as picture cards for the "From the blog" shelf.
 export async function blogCards(limit = 4) {
-  const posts = [...blogSite.posts].sort((a, b) => String(b.updated || b.date).localeCompare(String(a.updated || a.date)));
+  const posts = [...(await getPosts())].sort((a, b) => String(b.updated || b.date).localeCompare(String(a.updated || a.date)));
   return posts.slice(0, limit).map((p) => ({
     title: p.title,
     href: `/blog/${p.category}/${p.slug}`,

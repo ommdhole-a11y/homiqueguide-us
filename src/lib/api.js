@@ -1,6 +1,9 @@
 const API_BASE =
   process.env.NEXT_PUBLIC_API_URL || "http://localhost:4000/api";
 
+// Blog reads give up after 8 seconds, so a page never hangs on a slow API.
+const READ_MS = 8000;
+
 async function request(path, options = {}) {
   const { next, cache, ...rest } = options;
   const init = {
@@ -26,7 +29,7 @@ async function request(path, options = {}) {
   }
 
   if (!res.ok) {
-    throw new Error(payload?.error || `API error (${res.status})`);
+    throw Object.assign(new Error(payload?.error || `API error (${res.status})`), { status: res.status });
   }
 
   return payload;
@@ -34,6 +37,10 @@ async function request(path, options = {}) {
 
 export function createSiteApi(region) {
   return {
+    getPosts: () =>
+      request(`/public/${region}/posts`, { next: { revalidate: 60 }, signal: AbortSignal.timeout(READ_MS) }),
+    getPost: (category, slug) =>
+      request(`/public/${region}/posts/${category}/${slug}`, { next: { revalidate: 60 }, signal: AbortSignal.timeout(READ_MS) }),
     getFaqs: () =>
       request(`/public/${region}/faqs`, { next: { revalidate: 60 } }),
     getSettings: () =>

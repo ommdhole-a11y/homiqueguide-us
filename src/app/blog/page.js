@@ -2,6 +2,7 @@ import { withSeo, JsonLd, breadcrumbLd, itemListLd } from "@/lib/seo";
 import { BlogResources, BlogSearchHero, FeaturedPost, PostCard, categoryName } from "@/components/blog/BlogParts";
 import BlogExplorer from "@/components/blog/BlogExplorer";
 import { blogSite } from "@/data/blogSite";
+import { getPosts } from "@/lib/blog";
 import FaqWithGuide from "@/components/faq/FaqWithGuide";
 import { indexFaqs } from "@/data/pageFaqs";
 
@@ -10,15 +11,18 @@ export const metadata = withSeo("/blog", {
   description: blogSite.heroSubtitle,
 });
 
-export default function BlogPage() {
-  const posts = blogSite.posts;
+// Posts published in the admin panel show up within a minute.
+export const revalidate = 60;
+
+export default async function BlogPage() {
+  const posts = await getPosts();
   const [latest] = posts;
   const index = posts.map((p) => `${p.title} ${p.excerpt} ${categoryName(p.category)}`.toLowerCase());
 
   return (
     <div className="w-full overflow-x-clip bg-white">
-      <JsonLd data={[breadcrumbLd([["Blog", "/blog"]]), itemListLd(blogSite.posts.map((p) => [p.title, `/blog/${p.category}/${p.slug}`]))]} />
-      <BlogSearchHero crumbs={[["Blog"]]} title={blogSite.heroTitle} subtitle={blogSite.heroSubtitle} />
+      <JsonLd data={[breadcrumbLd([["Blog", "/blog"]]), itemListLd(posts.map((p) => [p.title, `/blog/${p.category}/${p.slug}`]))]} />
+      <BlogSearchHero crumbs={[["Blog"]]} title={blogSite.heroTitle} subtitle={blogSite.heroSubtitle} posts={posts} />
 
       {latest && (
         <section className="px-4 pt-12 sm:px-6 sm:pt-14">

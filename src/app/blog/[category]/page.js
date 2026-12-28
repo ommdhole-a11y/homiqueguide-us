@@ -4,10 +4,13 @@ import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { BlogResources, BlogSearchHero, PostCard } from "@/components/blog/BlogParts";
 import { blogSite } from "@/data/blogSite";
+import { getPosts } from "@/lib/blog";
 import FaqWithGuide from "@/components/faq/FaqWithGuide";
 import { blogCategoryFaqs } from "@/data/pageFaqs";
 
 const findCategory = (slug) => blogSite.categories.find((c) => c.slug === slug);
+
+export const revalidate = 60;
 
 export function generateStaticParams() {
   return blogSite.categories.map((cat) => ({ category: cat.slug }));
@@ -22,10 +25,11 @@ export function generateMetadata({ params }) {
   });
 }
 
-export default function BlogCategoryPage({ params }) {
+export default async function BlogCategoryPage({ params }) {
   const category = findCategory(params.category);
   if (!category) notFound();
-  const posts = blogSite.posts.filter((p) => p.category === category.slug);
+  const all = await getPosts();
+  const posts = all.filter((p) => p.category === category.slug);
 
   return (
     <div className="w-full overflow-x-clip bg-white">
@@ -35,6 +39,7 @@ export default function BlogCategoryPage({ params }) {
         title={`${category.name} Guides`}
         subtitle={`Clear, practical articles about ${category.name.toLowerCase()} in the ${blogSite.country} property market.`}
         active={category.slug}
+        posts={all}
       />
 
       <section className="px-4 py-14 sm:px-6">

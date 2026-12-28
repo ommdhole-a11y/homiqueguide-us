@@ -5,8 +5,8 @@ import {
 } from "lucide-react";
 import { blogSite } from "@/data/blogSite";
 
-// Shared blog pieces for the UK and US sites. Site data (posts, cities,
-// calculators, advisor pages) comes from data/blogSite.js.
+// Shared blog pieces for the UK and US sites. Pages pass in the posts (see
+// lib/blog.js); cities, calculators and advisor pages come from data/blogSite.js.
 
 const STYLE = {
   "home-buying": { icon: House, bg: "from-primary to-secondary" },
@@ -91,8 +91,8 @@ export function FeaturedPost({ post }) {
 
 // Dark header with a centred title, a search box that filters the guide list
 // (/blog?q=...#guides) and topic links underneath.
-export function BlogSearchHero({ crumbs = [], title, subtitle, active = "" }) {
-  const used = blogSite.categories.filter((c) => blogSite.posts.some((p) => p.category === c.slug));
+export function BlogSearchHero({ crumbs = [], title, subtitle, active = "", posts }) {
+  const used = blogSite.categories.filter((c) => posts.some((p) => p.category === c.slug));
   const pill = (on) =>
     `shrink-0 rounded-full px-5 py-2.5 text-sm font-semibold transition ${on ? "bg-primary text-white shadow-md shadow-primary/30" : "bg-white text-heading shadow-sm ring-1 ring-slate-200 hover:text-primary hover:ring-primary/40"}`;
   return (
@@ -142,8 +142,8 @@ export function BlogSearchHero({ crumbs = [], title, subtitle, active = "" }) {
 }
 
 // Sidebar on article pages: advisor, cities, calculators and popular guides.
-export function BlogSidebar({ current }) {
-  const guides = blogSite.posts.filter((p) => p.slug !== current?.slug).slice(0, 4);
+export function BlogSidebar({ current, posts }) {
+  const guides = posts.filter((p) => p.slug !== current?.slug).slice(0, 4);
   return (
     <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
       <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary via-secondary to-indigo-900 p-6 text-white shadow-xl shadow-primary/20">

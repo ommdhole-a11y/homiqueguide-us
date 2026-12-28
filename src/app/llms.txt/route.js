@@ -3,16 +3,18 @@
 import { SITE_URL } from "@/lib/site";
 import { BRAND } from "@/lib/seo";
 import { blogSite } from "@/data/blogSite";
+import { getPosts } from "@/lib/blog";
 import { calculators } from "@/data/calculators";
 import { CITIES_PATH, advisorSlugs } from "@/lib/sitemaps";
 import { cities } from "@/data/cities";
 
-export const dynamic = "force-static";
+export const revalidate = 600;
 
 const u = (path) => `${SITE_URL}${path}`;
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
-export function GET() {
+export async function GET() {
+  const posts = await getPosts();
   const cat = (slug) => blogSite.categories.find((c) => c.slug === slug)?.name || slug;
   const lines = [
     "# HomiqueGuide USA",
@@ -40,7 +42,7 @@ export function GET() {
     "",
     "## Guides",
     "",
-    ...blogSite.posts.map((p) => `- [${p.title}](${u(`/blog/${p.category}/${p.slug}`)}): ${cat(p.category)}`),
+    ...posts.map((p) => `- [${p.title}](${u(`/blog/${p.category}/${p.slug}`)}): ${cat(p.category)}`),
     "",
     "## Advisor topics",
     "",
