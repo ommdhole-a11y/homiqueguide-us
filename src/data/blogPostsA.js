@@ -48,7 +48,7 @@ export const usPostsA = [
 <p>Plan for three separate pots:</p>
 <ul>
   <li><strong>Down payment</strong>, from 0% to 20% depending on the loan.</li>
-  <li><strong>Closing costs</strong>, commonly estimated at 2% to 5% of the purchase price: lender fees, title insurance, appraisal, prepaid taxes and insurance.</li>
+  <li><strong>Closing costs</strong>, commonly estimated at 2% to 5% of the purchase price: lender fees, title insurance, appraisal, prepaid taxes and insurance. See the full list of <a href="/blog/mortgages/closing-costs-for-buyers">closing costs for buyers</a>.</li>
   <li><strong>Reserves</strong> for repairs and emergencies after you move in.</li>
 </ul>
 <p>Ask your state housing finance agency about down payment assistance. Many programs offer grants or forgivable loans to first-time buyers, often defined as anyone who has not owned a home in the past three years. Gifts from family are usually allowed with a signed gift letter.</p>
@@ -57,7 +57,7 @@ export const usPostsA = [
 <p>A pre-approval involves a credit check and verification of income and assets, which makes your offer credible. Get Loan Estimates from at least three lenders on the same day so you can compare rates, points and fees on a standard form. Small differences in rate add up to thousands of dollars over the life of a loan. Our <a href="/blog/mortgages/mortgage-rates-explained">guide to mortgage rates</a> explains fixed rates, ARMs and points.</p>
 
 <h2>Step 5: Sign a buyer agreement and start touring</h2>
-<p>Since August 2024, agents working with buyers must have a written agreement with you before touring a home. It sets out what the agent will be paid and how. Read it carefully: compensation is negotiable, and you can ask whether the seller will contribute toward it as part of your offer.</p>
+<p>Since August 2024, agents working with buyers must have a written agreement with you before touring a home. It sets out what the agent will be paid and how. Read it carefully: compensation is negotiable, and you can ask whether the seller will contribute toward it as part of your offer. Read more about <a href="/blog/home-buying/who-pays-buyer-agent-commission">who pays the buyer's agent commission</a>.</p>
 
 <h2>Step 6: Make an offer and protect yourself</h2>
 <p>A typical offer includes the price, earnest money deposit, closing date and contingencies. The three most important contingencies are:</p>
@@ -66,11 +66,11 @@ export const usPostsA = [
   <li><strong>Appraisal</strong>, in case the home values below the price.</li>
   <li><strong>Financing</strong>, in case your loan falls through.</li>
 </ul>
-<p>Waiving contingencies can make an offer stronger, but it puts your earnest money at risk. In a slower market, sellers are often more willing to accept them.</p>
+<p>Waiving contingencies can make an offer stronger, but it puts your <a href="/blog/home-buying/what-is-earnest-money">earnest money</a> at risk. In a slower market, sellers are often more willing to accept them.</p>
 
 <h2>Step 7: From contract to closing</h2>
 <ol>
-  <li>Book a home inspection quickly; specialist checks (roof, sewer line, radon) as needed.</li>
+  <li>Book a home inspection quickly; specialist checks (roof, sewer line, radon) as needed. Take our <a href="/blog/home-buying/home-inspection-checklist">home inspection checklist</a> with you.</li>
   <li>Lock your rate once you are under contract, if you have not already.</li>
   <li>Avoid new credit, job changes or large unexplained deposits until closing.</li>
   <li>Review your Closing Disclosure, which you must receive at least three business days before closing.</li>

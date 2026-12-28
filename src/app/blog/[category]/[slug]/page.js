@@ -15,7 +15,7 @@ export function generateStaticParams() {
 export function generateMetadata({ params }) {
   const post = findPost(params.category, params.slug);
   if (!post) return {};
-  return pageMeta(`/blog/${post.category}/${post.slug}`, { title: post.metaTitle || post.title, absoluteTitle: Boolean(post.metaTitle), description: post.metaDescription || post.excerpt, type: "article", openGraph: { publishedTime: post.date, modifiedTime: post.updated || post.date, ...(post.author ? { authors: [post.author] } : {}) } });
+  return pageMeta(`/blog/${post.category}/${post.slug}`, { title: post.metaTitle || post.title, absoluteTitle: Boolean(post.metaTitle), description: post.metaDescription || post.excerpt, type: "article", ...(post.image ? { image: post.image } : {}), openGraph: { publishedTime: post.date, modifiedTime: post.updated || post.date, ...(post.author ? { authors: [post.author] } : {}) } });
 }
 
 export default function BlogPostPage({ params }) {
@@ -60,6 +60,18 @@ export default function BlogPostPage({ params }) {
             </div>
 
             <div className={`mt-8 ${ARTICLE_CLASS}`} dangerouslySetInnerHTML={{ __html: post.content.trim() }} />
+
+            {post.sources?.length > 0 && (
+              <section className="mt-10 border-t border-slate-100 pt-8">
+                <h2 className="text-xl font-extrabold text-heading">Sources</h2>
+                <p className="mt-2 text-sm text-muted">Checked on {formatDate(post.updated || post.date)}.</p>
+                <ul className="mt-3 list-disc space-y-1.5 pl-6 text-[15px] leading-7 text-body">
+                  {post.sources.map(([label, href]) => (
+                    <li key={href}><a href={href} rel="noopener" target="_blank" className="font-semibold text-primary underline">{label}</a></li>
+                  ))}
+                </ul>
+              </section>
+            )}
 
             <div className="mt-10 rounded-2xl border border-slate-100 bg-slate-50 p-5 text-sm leading-6 text-body">
               Practical guides on buying, renting and financing homes in the {blogSite.country}. Rules and rates change, so confirm important details with the official source or a qualified professional before you decide.

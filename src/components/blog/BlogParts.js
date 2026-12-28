@@ -29,8 +29,14 @@ export const formatDate = (d) =>
 export const readTime = (p) =>
   p.readTime || `${Math.max(1, Math.round(String(p.content || "").replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length / 200))} min read`;
 
-// Branded cover for a post (these sites have no cover photos).
+// Cover for a post: its photo when it has one, otherwise a branded panel.
 export function PostCover({ post, big = false }) {
+  if (post.image) {
+    return (
+      // eslint-disable-next-line @next/next/no-img-element
+      <img src={post.image} alt={big ? post.imageAlt || "" : ""} width={1600} height={900} loading={big ? "eager" : "lazy"} decoding="async" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+    );
+  }
   const s = style(post.category);
   const Icon = s.icon;
   return (
