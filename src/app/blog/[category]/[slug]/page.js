@@ -5,9 +5,10 @@ import { notFound } from "next/navigation";
 import { CalendarDays, ChevronRight, Clock, UserRound } from "lucide-react";
 import { ARTICLE_CLASS, BlogSidebar, PostCard, PostCover, categoryName, formatDate, readTime } from "@/components/blog/BlogParts";
 import { blogSite } from "@/data/blogSite";
-import { getPost, getPosts, liveLinks } from "@/lib/blog";
+import { liveLinks } from "@/lib/blog";
+import { getPost, getPosts } from "@/lib/blogCache";
 
-// Made on each visit (the post itself is cached for a minute). There is no
+// Made on each visit (the post itself is cached for a minute, see lib/blogCache.js). There is no
 // generateStaticParams on purpose: with it, Next.js keeps answering 404 for a post
 // that was opened before it was published.
 
