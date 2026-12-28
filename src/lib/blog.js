@@ -45,6 +45,13 @@ export async function getPosts() {
   return [...blogSite.posts, ...added].sort((a, b) => String(b.date).localeCompare(String(a.date)));
 }
 
+// Guides link to each other, but a guide can still be a draft (or be taken down).
+// Links to blog posts that are not live become plain text.
+export function liveLinks(html, posts) {
+  const live = new Set(posts.map((p) => `/blog/${p.category}/${p.slug}`));
+  return html.replace(/<a\s[^>]*href="(\/blog\/[^"/]+\/[^"/]+)"[^>]*>([\s\S]*?)<\/a>/g, (all, href, words) => (live.has(href) ? all : words));
+}
+
 // One post with its full text, or null when there is no such post. An API
 // failure throws instead, so a page that is already built stays up and is not
 // replaced by a "not found" page.

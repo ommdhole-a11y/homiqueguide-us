@@ -1,6 +1,5 @@
 import { usPostsA } from "./blogPostsA";
 import { usPostsB } from "./blogPostsB";
-import { usPostsC } from "./blogPostsC";
 
 export const blogCategories = [
   {
@@ -55,8 +54,8 @@ export const blogCategories = [
   },
 ];
 
-// Full articles live in blogPostsA.js, blogPostsB.js and blogPostsC.js (rewritten December 2026).
-export const blogPosts = [...usPostsA, ...usPostsB, ...usPostsC];
+// Full articles live in blogPostsA.js and blogPostsB.js (rewritten December 2026).
+export const blogPosts = [...usPostsA, ...usPostsB];
 
 export function getCategoryBySlug(slug) {
   return blogCategories.find((c) => c.slug === slug);

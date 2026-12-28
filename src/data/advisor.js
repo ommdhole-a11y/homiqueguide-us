@@ -59,7 +59,7 @@ export const advisorPages = {
           "**Set a monthly limit.** Include property tax, insurance, HOA dues and repairs. The [affordability calculator](/calculators/affordability) starts from your income.",
           "**Get pre-approved by two or three lenders.** Ask each for a Loan Estimate on the same day, so you can compare the same standard form line by line.",
           "**Choose an agent and agree the fee in writing.** You now sign an agreement that states what your agent is paid before you tour homes with them. The fee is negotiable.",
-          "**Make an offer.** Keep the inspection, appraisal and financing contingencies unless you can truly afford to lose your [earnest money](/blog/home-buying/what-is-earnest-money).",
+          "**Make an offer.** Keep the inspection, appraisal and financing contingencies unless you can truly afford to lose your earnest money.",
           "**Inspect.** Hire your own inspector and go along. Add a sewer, roof, radon or termite check where the home or area calls for it.",
           "**Close.** Your lender must send the Closing Disclosure at least three business days before closing. Compare it with your Loan Estimate, do a final walkthrough, then sign.",
         ] },
@@ -69,7 +69,7 @@ export const advisorPages = {
         { p: "A loan above **$855,400** in most counties in 2027 is a jumbo loan, with stricter rules. Some expensive areas have a higher limit, up to $1,283,100. Denver County, for example, is $862,500." },
       ] },
       { id: "cost", title: "How much cash do you need?", nav: "Cash you need", blocks: [
-        { p: "Closing costs often run from about 2% to 5% of the price, apart from the down payment. They include the lender's fees, appraisal, title search and insurance, recording charges, prepaid taxes and insurance, and any transfer tax your state charges. See [closing costs for buyers](/blog/mortgages/closing-costs-for-buyers)." },
+        { p: "Closing costs often run from about 2% to 5% of the price, apart from the down payment. They include the lender's fees, appraisal, title search and insurance, recording charges, prepaid taxes and insurance, and any transfer tax your state charges." },
         { p: "Example: on a $371,100 home with 10% down, you would borrow $333,990. At 7.15% for 30 years, principal and interest is about **$2,256 a month**. Tax, insurance and mortgage insurance are added to that." },
         { tip: "Ask the seller for a credit towards closing costs when a home has been listed for a while. It can help more than a small price cut, because it lowers the cash you need on day one." },
       ] },
@@ -84,7 +84,7 @@ export const advisorPages = {
       { q: "What is the conforming loan limit for 2027?", a: "$855,400 for a one-unit home in most of the country, up $22,650 from 2026. High-cost areas can go up to $1,283,100." },
     ],
     sources: [PMMS, FHFA, CFPB, ACS],
-    related: [["First-time homebuyer guide", "Programs, credit and savings in detail.", "/blog/home-buying/first-time-homebuyer-guide-2026"], ["Mortgage rates explained", "What moves rates and when to pay points.", "/blog/mortgages/mortgage-rates-explained"], ["Home inspection checklist", "What to look at, room by room.", "/blog/home-buying/home-inspection-checklist"], ["What is earnest money?", "Typical amounts and when you get it back.", "/blog/home-buying/what-is-earnest-money"]],
+    related: [["First-time homebuyer guide", "Programs, credit and savings in detail.", "/blog/home-buying/first-time-homebuyer-guide-2026"], ["Mortgage rates explained", "What moves rates and when to pay points.", "/blog/mortgages/mortgage-rates-explained"]],
   },
   selling: {
     title: "Home Selling Guide", h1: ["Selling your home,", "without leaving money behind"],
@@ -101,7 +101,7 @@ export const advisorPages = {
         { ul: ["Fix the small things buyers notice first: leaks, sticking doors, lights and paint.", "Clear out closets and surfaces so rooms look their real size.", "Gather permits, warranties, the survey, HOA documents and a year of utility bills.", "Fill in the state disclosure form honestly. Rules vary, but hiding a known defect is one of the most common reasons sellers are sued.", "For homes built before 1978, federal law requires a lead-based paint disclosure."] },
       ] },
       { id: "fees", title: "What does it cost to sell?", nav: "Selling costs", blocks: [
-        { p: "The largest cost is usually commission. Since August 2024, offers to pay a buyer's agent no longer appear on the MLS run by Realtor associations, and buyers agree their own agent's fee in writing. You can still offer to help with it, and buyers may ask you to in their offer. See [who pays the buyer's agent](/blog/home-buying/who-pays-buyer-agent-commission)." },
+        { p: "The largest cost is usually commission. Since August 2024, offers to pay a buyer's agent no longer appear on the MLS run by Realtor associations, and buyers agree their own agent's fee in writing. You can still offer to help with it, and buyers may ask you to in their offer." },
         { p: "Plan for title and escrow fees, any transfer tax, prorated property tax, and the payoff of your mortgage. Transfer tax depends on the state: Georgia charges about $1 per $1,000, Tennessee 37 cents per $100, and Texas has none." },
       ] },
       { id: "offers", title: "Which offer should you accept?", nav: "Comparing offers", blocks: [

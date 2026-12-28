@@ -5,15 +5,11 @@ import { notFound } from "next/navigation";
 import { CalendarDays, ChevronRight, Clock, UserRound } from "lucide-react";
 import { ARTICLE_CLASS, BlogSidebar, PostCard, PostCover, categoryName, formatDate, readTime } from "@/components/blog/BlogParts";
 import { blogSite } from "@/data/blogSite";
-import { getPost, getPosts } from "@/lib/blog";
+import { getPost, getPosts, liveLinks } from "@/lib/blog";
 
-// Guides in the code are built ahead; posts from the admin panel are built on
-// the first visit.
-export const revalidate = 60;
-
-export function generateStaticParams() {
-  return blogSite.posts.map((p) => ({ category: p.category, slug: p.slug }));
-}
+// Made on each visit (the post itself is cached for a minute). There is no
+// generateStaticParams on purpose: with it, Next.js keeps answering 404 for a post
+// that was opened before it was published.
 
 export async function generateMetadata({ params }) {
   const post = await getPost(params.category, params.slug);
@@ -63,7 +59,7 @@ export default async function BlogPostPage({ params }) {
               </div>
             </div>
 
-            <div className={`mt-8 ${ARTICLE_CLASS}`} dangerouslySetInnerHTML={{ __html: post.content.trim() }} />
+            <div className={`mt-8 ${ARTICLE_CLASS}`} dangerouslySetInnerHTML={{ __html: liveLinks(post.content.trim(), all) }} />
 
             {post.sources?.length > 0 && (
               <section className="mt-10 border-t border-slate-100 pt-8">
