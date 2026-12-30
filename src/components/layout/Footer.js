@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, BookOpen, Building2, Calculator, Compass, Mail, MessageCircle, ShieldCheck, Sparkles } from "lucide-react";
 import RegionLinks from "./RegionLinks";
+import SocialLinks from "./SocialLinks";
 import { CookieSettingsButton } from "@/components/consent/CookieConsent";
 import { footerNav } from "@/data/navigation";
 
@@ -74,6 +75,7 @@ export default function Footer() {
                 </Link>
               </li>
             </ul>
+            <SocialLinks />
           </div>
 
           <div className="grid grid-cols-2 gap-10 sm:grid-cols-3 lg:col-span-8">

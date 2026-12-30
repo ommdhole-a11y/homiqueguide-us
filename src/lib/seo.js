@@ -2,6 +2,7 @@
 // JSON-LD builders. Pages call these instead of writing their own, so every
 // page gets the same, consistent output. Mirrors homiqueguide-in/src/lib/seo.js.
 import { SITE_URL } from "@/lib/site";
+import { SOCIAL } from "@/data/social";
 
 // HomiqueGuide is one organisation; India (homiqueguide.com) is its main site,
 // so the UK and US sites point to the same Organization node.
@@ -57,6 +58,7 @@ export function organizationLd() {
     name: BRAND.name,
     url: BRAND.url,
     logo: { "@type": "ImageObject", url: BRAND.logo },
+    sameAs: SOCIAL.map(([, href]) => href),
     email: BRAND.email,
     contactPoint: [{ "@type": "ContactPoint", contactType: "customer support", email: BRAND.email, areaServed: "US", availableLanguage: ["en"] }],
   };
