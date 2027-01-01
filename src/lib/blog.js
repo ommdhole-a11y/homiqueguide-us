@@ -1,7 +1,6 @@
-// Blog posts for this site: the guides kept in the code (src/data/blogPosts*.js)
-// plus posts published in the admin panel, read from the API. A guide in the
-// code wins when both use the same slug. If the API is down, lists show only
-// the guides in the code.
+// Blog posts for this site come from the admin panel, read from the API. The
+// guides in the code (src/data/blogPosts*.js) are only a spare copy, shown while
+// the API is down; edit posts in the admin panel, not there.
 import { API_BASE, createSiteApi } from "@/lib/api";
 import { blogSite } from "@/data/blogSite";
 
@@ -40,9 +39,7 @@ export async function getPosts() {
   } catch {
     return blogSite.posts;
   }
-  const used = new Set(blogSite.posts.map((p) => p.slug));
-  const added = extra.filter((p) => known(p.category) && SLUG.test(p.slug) && !used.has(p.slug)).map(fromApi);
-  return [...blogSite.posts, ...added].sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  return extra.filter((p) => known(p.category) && SLUG.test(p.slug)).map(fromApi).sort((a, b) => String(b.date).localeCompare(String(a.date)));
 }
 
 // Guides link to each other, but a guide can still be a draft (or be taken down).
@@ -56,14 +53,14 @@ export function liveLinks(html, posts) {
 // failure throws instead, so a page that is already built stays up and is not
 // replaced by a "not found" page.
 export async function getPost(category, slug) {
-  const own = blogSite.posts.find((p) => p.slug === slug);
-  if (own) return own.category === category ? own : null;
   if (!known(category) || !SLUG.test(slug)) return null;
   try {
     const { data } = await api.getPost(category, slug);
     return data ? fromApi(data) : null;
   } catch (e) {
     if (e.status === 404) return null;
+    const spare = blogSite.posts.find((p) => p.slug === slug && p.category === category);
+    if (spare) return spare;
     throw e;
   }
 }

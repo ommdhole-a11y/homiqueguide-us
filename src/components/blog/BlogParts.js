@@ -34,7 +34,7 @@ export function PostCover({ post, big = false }) {
   if (post.image) {
     return (
       // eslint-disable-next-line @next/next/no-img-element
-      <img src={post.image} alt={big ? post.imageAlt || "" : ""} width={1600} height={900} loading={big ? "eager" : "lazy"} decoding="async" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+      <img src={post.image} alt={big ? post.imageAlt || "" : ""} width={1600} height={900} loading={big ? "eager" : "lazy"} decoding="async" className="h-full w-full object-cover" />
     );
   }
   const s = style(post.category);
@@ -72,7 +72,7 @@ export function PostCard({ post, as: H = "h3" }) {
 export function FeaturedPost({ post }) {
   return (
     <Link href={postUrl(post)} className="group grid overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-[0_24px_60px_-24px_rgba(30,27,75,0.3)] transition duration-300 hover:-translate-y-1 md:grid-cols-2">
-      <div className="aspect-video overflow-hidden md:aspect-auto md:min-h-[300px]"><PostCover post={post} big /></div>
+      <div className="aspect-video overflow-hidden md:self-center"><PostCover post={post} big /></div>
       <div className="flex flex-col justify-center p-6 sm:p-8 lg:p-10">
         <span className="w-fit rounded-full bg-amber-50 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-amber-600">Latest guide</span>
         <h2 className="mt-4 text-2xl font-extrabold leading-tight tracking-tight text-heading transition group-hover:text-primary sm:text-3xl">{post.title}</h2>

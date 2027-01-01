@@ -46,7 +46,7 @@ export default async function BlogPostPage({ params: paramsPromise }) {
       <div className="relative z-10 -mt-20 px-4 pb-16 sm:px-6">
         <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[minmax(0,1fr)_320px]">
           <article className="min-w-0">
-            <div className="aspect-[21/9] overflow-hidden rounded-3xl shadow-[0_24px_60px_-24px_rgba(30,27,75,0.35)]">
+            <div className="aspect-video overflow-hidden rounded-3xl shadow-[0_24px_60px_-24px_rgba(30,27,75,0.35)]">
               <PostCover post={post} big />
             </div>
             <div className="mt-7">
@@ -63,18 +63,6 @@ export default async function BlogPostPage({ params: paramsPromise }) {
             </div>
 
             <div className={`mt-8 ${ARTICLE_CLASS}`} dangerouslySetInnerHTML={{ __html: liveLinks(post.content.trim(), all) }} />
-
-            {post.sources?.length > 0 && (
-              <section className="mt-10 border-t border-slate-100 pt-8">
-                <h2 className="text-xl font-extrabold text-heading">Sources</h2>
-                <p className="mt-2 text-sm text-muted">Checked on {formatDate(post.updated || post.date)}.</p>
-                <ul className="mt-3 list-disc space-y-1.5 pl-6 text-[15px] leading-7 text-body">
-                  {post.sources.map(([label, href]) => (
-                    <li key={href}><a href={href} rel="noopener" target="_blank" className="font-semibold text-primary underline">{label}</a></li>
-                  ))}
-                </ul>
-              </section>
-            )}
 
             <div className="mt-10 rounded-2xl border border-slate-100 bg-slate-50 p-5 text-sm leading-6 text-body">
               Practical guides on buying, renting and financing homes in the {blogSite.country}. Rules and rates change, so confirm important details with the official source or a qualified professional before you decide.

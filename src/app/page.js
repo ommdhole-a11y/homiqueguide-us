@@ -12,7 +12,8 @@ import { siteConfig } from "@/data/site";
 import { advisorPages } from "@/data/advisor";
 import { cities } from "@/data/cities";
 import { calculators } from "@/data/calculators";
-import { blogPosts } from "@/data/blog";
+import { getPosts } from "@/lib/blog";
+import { readTime } from "@/components/blog/BlogParts";
 import { formatCurrency, formatDate } from "@/lib/utils";
 import FaqWithGuide from "@/components/faq/FaqWithGuide";
 import { pageFaqs } from "@/data/pageFaqs";
@@ -55,9 +56,9 @@ const homeFeatures = [
   },
 ];
 
-export default function HomePage() {
+export default async function HomePage() {
   const featuredCities = cities.slice(0, 4);
-  const latestPosts = blogPosts.slice(0, 3);
+  const latestPosts = (await getPosts()).slice(0, 3);
 
   return (
     <>
@@ -232,7 +233,7 @@ export default function HomePage() {
             >
               <div className="mb-3 flex items-center gap-2 text-sm text-muted">
                 <BookOpen className="h-4 w-4" />
-                <span>{post.readTime}</span>
+                <span>{readTime(post)}</span>
                 <span>&middot;</span>
                 <span>{formatDate(post.date)}</span>
               </div>

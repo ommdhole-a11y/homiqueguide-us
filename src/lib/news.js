@@ -31,9 +31,10 @@ export const NEWS = {
 
 // Blog explainers for the sidebar, with a topic illustration as the picture.
 export async function explainerCards() {
-  return NEWS.explainers.map((e) => {
-    const p = blogSite.posts.find((x) => `/blog/${x.category}/${x.slug}` === e.href);
-    return { ...e, image: `/news/${e.topic}.svg`, excerpt: p?.excerpt || "" };
+  const posts = await getPosts();
+  return NEWS.explainers.flatMap((e) => {
+    const p = posts.find((x) => `/blog/${x.category}/${x.slug}` === e.href);
+    return p ? [{ ...e, image: `/news/${e.topic}.svg`, excerpt: p.excerpt || "" }] : [];
   });
 }
 
