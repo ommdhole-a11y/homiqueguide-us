@@ -1,485 +1,271 @@
-// US blog posts, part B. Rewritten December 2026 against current rules and data.
+// US blog posts, part B. A spare copy of the live posts, taken on 2 January 2027 and
+// shown only when the API has never answered. Edit posts in the admin panel, not here.
 
 export const usPostsB = [
   {
-    slug: "moving-checklist-interstate",
-    category: "moving-house",
-    title: "The Interstate Moving Checklist: Hiring Movers, Protecting Your Belongings and Settling In",
-    excerpt:
-      "How to check an interstate mover is licensed, understand binding and non-binding estimates and valuation coverage, avoid moving scams, and handle licenses, registration and taxes in your new state.",
-    metaTitle: "Interstate Moving Checklist: Movers, Estimates & New State Tasks",
-    metaDescription:
-      "Interstate moving checklist: check a mover's USDOT number, understand estimates and valuation coverage, avoid scams, and update your license and taxes.",
-    author: "HomiqueGuide Editorial Team",
-    date: "2025-12-20",
-    updated: "2026-12-15",
-    content: `
-<p>An interstate move goes smoothly when you start early, hire a properly registered mover, and understand the estimate and coverage before moving day. Any company moving household goods across state lines must be registered with the Federal Motor Carrier Safety Administration (FMCSA) and have a USDOT number, and you have specific federal rights when you use one. This checklist walks through those protections and everything else to handle before and after you arrive.</p>
-
-<h2>Eight weeks before: plan and research movers</h2>
-<ul>
-  <li><strong>Set a budget</strong> and decide between full-service movers, a moving container, or a rental truck.</li>
-  <li><strong>Get at least three in-home or video surveys.</strong> Reliable movers inspect your belongings before quoting; be wary of quotes given over the phone from a rough list.</li>
-  <li><strong>Check each company</strong> on FMCSA's search tool using its USDOT number. Confirm it is authorized for interstate household goods moves and review its complaint history.</li>
-  <li><strong>Know whether you are dealing with a broker.</strong> Brokers arrange moves but do not move goods themselves; they must disclose this and tell you which carrier will do the job.</li>
-</ul>
-<p>Interstate movers must give you FMCSA's booklet Your Rights and Responsibilities When You Move. Read it: it explains estimates, claims and dispute resolution.</p>
-
-<h2>Understanding moving estimates</h2>
-<table>
-  <thead><tr><th>Estimate type</th><th>How it works</th><th>What you pay at delivery</th></tr></thead>
-  <tbody>
-    <tr><td>Binding</td><td>Fixed price for the goods and services listed</td><td>The agreed price, plus any services you add</td></tr>
-    <tr><td>Non-binding</td><td>Price based on actual weight and services</td><td>No more than 110% of the estimate; the rest is billed later</td></tr>
-    <tr><td>Binding not-to-exceed</td><td>Capped price; you pay less if goods weigh less</td><td>The lower of the cap or actual cost</td></tr>
-  </tbody>
-</table>
-<p>Get every estimate in writing, and make sure it lists all charges: packing, stairs, long carries, shuttles and storage.</p>
-
-<h2>Choosing valuation coverage</h2>
-<p>Movers must offer two levels of liability:</p>
-<ul>
-  <li><strong>Full Value Protection:</strong> the mover must repair, replace or pay the current value of lost or damaged items. This is the default and costs extra.</li>
-  <li><strong>Released Value:</strong> included at no extra cost, but it pays only 60 cents per pound per article. A 10-pound laptop would be covered for just $6. You must waive full value protection in writing to choose it.</li>
-</ul>
-<p>Declare high-value items such as jewelry, art and electronics in writing, or carry them yourself. Check whether your homeowners or renters policy covers goods in transit.</p>
-
-<h2>Red flags for moving scams</h2>
-<ul>
-  <li>A large cash deposit demanded before the move.</li>
-  <li>No in-person or video survey, or a quote that is far below the others.</li>
-  <li>No USDOT number on the website or paperwork.</li>
-  <li>Asking you to sign blank or incomplete documents.</li>
-  <li>Holding your goods hostage for more money than the rules allow.</li>
-</ul>
-<p>If something goes wrong, file a complaint with FMCSA's National Consumer Complaint Database.</p>
-
-<h2>Four to six weeks before</h2>
-<ul>
-  <li>Book your mover and confirm dates in writing.</li>
-  <li>Start decluttering: you pay by weight, so sell or donate what you will not use.</li>
-  <li>Request school and medical records, and refill prescriptions.</li>
-  <li>Arrange utilities, internet and insurance at the new home.</li>
-  <li>File a change of address with USPS.</li>
-</ul>
-
-<h2>Moving day</h2>
-<ol>
-  <li>Review the inventory carefully, noting the condition of each item, before signing.</li>
-  <li>Keep the bill of lading, which is your contract and receipt; do not lose it.</li>
-  <li>Give the driver your contact details for the delivery window.</li>
-  <li>Keep valuables, documents, medication and an essentials bag with you.</li>
-</ol>
-<p>At delivery, check items against the inventory and note any visible damage on the paperwork before signing.</p>
-
-<h2>If something is lost or damaged</h2>
-<p>You have nine months from delivery to file a written claim with the mover. The mover must acknowledge it within 30 days and accept, deny or make an offer within 120 days. Movers must also offer an arbitration program for disputes. Take photos and keep damaged items until the claim is resolved.</p>
-
-<h2>After you arrive: new state tasks</h2>
-<table>
-  <thead><tr><th>Task</th><th>Why it matters</th></tr></thead>
-  <tbody>
-    <tr><td>Driver's license</td><td>Most states require new residents to switch within a set period, often from about 10 to 90 days</td></tr>
-    <tr><td>Vehicle registration and title</td><td>Usually required within a similar window, sometimes with an inspection</td></tr>
-    <tr><td>Auto insurance</td><td>Update to meet the new state's minimum coverage</td></tr>
-    <tr><td>Voter registration</td><td>Register at your new address before the next election deadline</td></tr>
-    <tr><td>Homestead exemption</td><td>Homeowners should apply to the county; deadlines apply</td></tr>
-    <tr><td>Taxes</td><td>You may need part-year resident returns in both states</td></tr>
-  </tbody>
-</table>
-<p>Moving expenses are generally no longer deductible on federal returns except for active-duty military moving under orders. If you are relocating for work, ask your employer whether relocation help is available.</p>
-<p>Homeowners should check property tax rules early. In Texas, for example, the homestead exemption significantly reduces school taxes; in Florida, the homestead exemption and Save Our Homes cap limit assessment increases. See our guides to <a href="/blog/cost-of-living/cost-of-living-austin-vs-dallas">Austin vs Dallas</a> and <a href="/blog/city-guides/miami-neighborhood-guide">Miami neighborhoods</a>, and use the <a href="/calculators/property-tax">property tax calculator</a>.</p>
-
-<h2>Moving your car and other special items</h2>
-<p>If you are not driving your car to the new state, an auto transport company can ship it. These carriers are also regulated by FMCSA, so check their registration. Remove personal belongings and toll tags, note existing damage with dated photos, and confirm insurance coverage.</p>
-<p>Items that need special handling include pianos, safes, hot tubs and large artwork. Most movers will not carry hazardous items such as propane tanks, paint, fuel or cleaning chemicals, and many will not move plants across state lines because of agricultural rules. Ask for the mover's list of prohibited items when you book.</p>
-
-<h2>Budgeting for the move</h2>
-<p>Costs depend mainly on weight, distance, timing and extras such as packing and storage. Summer and month-end dates are busiest and often most expensive. Getting quotes on the same basis, decluttering heavily, and being flexible on dates are the most effective ways to reduce the bill.</p>
-
-<h2>Next steps</h2>
-<p>If you are still choosing a destination, our <a href="/top-usa-cities">top US cities</a> guides compare costs and lifestyle. Buying when you arrive? Start with the <a href="/blog/home-buying/first-time-homebuyer-guide-2026">homebuyer guide</a> and the <a href="/calculators/affordability">affordability calculator</a>. Renting first? Check our <a href="/blog/renting/renters-rights-by-state">renters' rights by state</a> guide.</p>
-`,
-    faqs: [
-      { q: "How do I check if an interstate mover is legitimate?", a: "Look up its USDOT number on FMCSA's search tool, confirm it is authorized for interstate household goods moves, and review its complaint history." },
-      { q: "What is the difference between a binding and non-binding moving estimate?", a: "A binding estimate is a fixed price. With a non-binding estimate, you pay based on actual weight, but the mover cannot require more than 110% of the estimate at delivery." },
-      { q: "What does released value coverage pay?", a: "Only 60 cents per pound per article. Full Value Protection, which costs more, requires the mover to repair, replace or pay the item's current value." },
-      { q: "How long do I have to file a moving damage claim?", a: "Nine months from delivery. The mover must acknowledge the claim within 30 days and resolve it within 120 days." },
-      { q: "How soon must I get a new driver's license after moving states?", a: "It depends on the state, typically from about 10 to 90 days. Check your new state's DMV website." },
-      { q: "Can I deduct moving expenses on my taxes?", a: "Generally no. The federal moving expense deduction is limited to active-duty military members moving under orders." },
-    ],
+    "slug": "real-estate-roi-strategies",
+    "category": "property-investing",
+    "title": "What Is a Good ROI in Real Estate? Cap Rate vs Cash Return",
+    "excerpt": "What counts as a good return on a rental property, how the main measures differ, a full worked example and five ways investors try to improve the numbers.",
+    "metaTitle": "What Is a Good ROI in Real Estate? Cap Rate vs Cash Return",
+    "metaDescription": "Learn what counts as a good ROI on rental property, how cap rate and cash-on-cash return differ, and how to test a deal with a worked example in dollars.",
+    "author": "HomiqueGuide Editorial Team",
+    "date": "2026-01-22",
+    "updated": "2027-01-01",
+    "content": "<p>A good ROI on a rental property is often put at a cash-on-cash return of 8% to 12%, with a cap rate somewhere between 5% and 10%. Those are investor rules of thumb, not guarantees. At today's mortgage rates many rentals fall short, so judge each deal on its own numbers.</p>\n<p>Freddie Mac's average 30-year rate was 7.25% on December 31, 2026, and investor loans usually cost more. Many homes that once paid their way no longer do with a standard down payment.</p>\n<h2>What is a good ROI on a rental property?</h2>\n<table><thead><tr><th>Measure</th><th>Common target</th><th>What can make a lower figure acceptable</th></tr></thead><tbody><tr><td>Cap rate</td><td>5% to 10%</td><td>A strong location with steady demand</td></tr><tr><td>Cash-on-cash return</td><td>8% to 12%</td><td>Low risk, or a clear plan to raise the rent</td></tr><tr><td>Monthly cash flow</td><td>Above zero after all costs</td><td>Large cash reserves and a long time frame</td></tr></tbody></table>\n<p>For context, Arbor Realty Trust put the average cap rate on single-family rentals at about 7.4% in 2026. A much higher figure is not always better, because it often comes with an older building, a weaker area or more vacancy.</p>\n<h2>Cap rate vs cash-on-cash return</h2>\n<p>Cap rate ignores the loan, so use it to compare two properties. Cash-on-cash return includes the loan, so use it to decide whether a deal works for you. Total ROI adds the loan you pay down, any rise in value and tax effects.</p>\n<h2>How do you calculate ROI on a rental property?</h2>\n<table><thead><tr><th>Measure</th><th>Formula</th><th>What it tells you</th></tr></thead><tbody><tr><td>Cap rate</td><td>Net operating income ÷ purchase price</td><td>Income return ignoring financing, useful for comparing properties</td></tr><tr><td>Cash-on-cash return</td><td>Annual pre-tax cash flow ÷ cash invested</td><td>Return on your own money after the mortgage</td></tr><tr><td>Cash flow</td><td>Rent − operating expenses − debt payments</td><td>Whether the property pays for itself monthly</td></tr><tr><td>Gross rent multiplier</td><td>Price ÷ annual gross rent</td><td>A quick screening ratio only</td></tr></tbody></table>\n<p>Net operating income (NOI) is rent minus operating costs. These include property taxes, insurance, maintenance, property management, vacancy and HOA dues. It excludes mortgage payments.</p>\n<h2>A worked example at today's rates</h2>\n<p>Take a $300,000 single-family rental renting for $2,400 a month, or $28,800 a year. Assume operating costs of 40% of rent for taxes, insurance, repairs, management and vacancy.</p>\n<ul><li><strong>NOI.</strong> $28,800 − $11,520 = $17,280</li><li><strong>Cap rate.</strong> $17,280 ÷ $300,000 = 5.76%</li><li><strong>Financing.</strong> 25% down ($75,000) plus about $9,000 closing costs = $84,000 invested. A $225,000 loan at 7.5% over 30 years costs about $1,573 a month, or $18,879 a year.</li><li><strong>Cash flow.</strong> $17,280 − $18,879 = about −$1,600 a year</li><li><strong>Cash-on-cash return.</strong> −$1,600 ÷ $84,000 = about −1.9%</li></ul>\n<p>On these assumptions, the property loses about $133 a month before tax. You would pay off about $2,074 of the loan in the first year, so your return before any price change is close to zero. You also need cash to cover the shortfall.</p>\n<h3>What would make this deal work?</h3>\n<table><thead><tr><th>Goal</th><th>Rent needed each month</th></tr></thead><tbody><tr><td>Break even</td><td>About $2,622</td></tr><tr><td>8% cash-on-cash return</td><td>About $3,555</td></tr></tbody></table>\n<p>Both assume costs stay at 40% of rent. That is why investors now look for lower prices, higher rents, larger down payments or different strategies. Try your own numbers in our <a href=\"/calculators/roi\">ROI calculator</a>, and check local taxes with the <a href=\"/calculators/property-tax\">property tax calculator</a>.</p>\n<h2>Strategy 1, long-term buy and hold</h2>\n<p>Buy a rental in an area with job and population growth, keep it for many years, and let rent increases and loan paydown build returns. It is the most passive approach once a good tenant is in place, but it depends on getting the purchase price and expenses right from the start. Markets with relatively affordable prices and steady demand often fit. See our guides to <a href=\"/top-usa-cities/charlotte\">Charlotte</a> and <a href=\"/top-usa-cities/phoenix\">Phoenix</a>.</p>\n<h2>Strategy 2, house hacking</h2>\n<p>Buy a two- to four-unit property, live in one unit and rent the others. Because you occupy it, you can use owner-occupant financing. FHA loans allow 3.5% down on up to four units, VA loans can require nothing down for eligible borrowers, and conventional loans allow as little as 5% on two- to four-unit homes. Rent from the other units offsets your housing cost. It is one of the most accessible ways to start, as long as you are comfortable being a resident landlord.</p>\n<h2>Strategy 3, value-add and BRRRR</h2>\n<p>Buy a property that needs work, renovate it, rent it out, refinance based on the higher value, and repeat (BRRRR). The aim is to recover much of your cash through the refinance. It can work well, but it relies on accurate renovation budgets, a strong appraisal and refinance rates that make sense. Higher rates have made the refinance step harder than it was a few years ago.</p>\n<h2>Strategy 4, short-term rentals</h2>\n<p>Vacation and short-stay rentals can earn more per night but come with higher costs, such as furnishing, cleaning, platform fees, higher insurance and more management time. Many cities restrict or license short-term rentals, and HOAs may ban them. Check local rules before buying, and model a realistic occupancy rate rather than peak-season figures.</p>\n<h2>Strategy 5, REITs and passive real estate</h2>\n<p>Real estate investment trusts let you invest in property through the stock market, with diversification and liquidity and no tenants to manage. Returns come mainly from dividends, which are generally taxed as ordinary income, and share prices can be volatile. They suit investors who want exposure to real estate without direct ownership.</p>\n<h2>Tax rules that affect your return</h2>\n<ul><li><strong>Depreciation.</strong> Residential rental buildings (not land) are depreciated over 27.5 years, reducing taxable rental income.</li><li><strong>Depreciation recapture.</strong> When you sell, depreciation taken is taxed at up to 25%.</li><li><strong>Passive loss rules.</strong> Rental losses are generally passive. Active participants may deduct up to $25,000 against other income, phased out between $100,000 and $150,000 of modified AGI.</li><li><strong>1031 exchange.</strong> Defer capital gains by reinvesting in like-kind investment property. You must identify replacement property within 45 days and close within 180 days, using a qualified intermediary.</li></ul>\n<p>You may also be able to deduct mortgage interest and property tax, though the rules differ from the <a href=\"/blog/property-laws-taxes/property-tax-deductions-guide\">deductions on your own home</a>. Tax rules interact in complex ways, so work with a CPA who handles rental property.</p>\n<h2>Common investor mistakes</h2>\n<ul><li>Underestimating repairs, capital expenses and vacancy.</li><li>Assuming appreciation will rescue a deal with negative cash flow.</li><li>Ignoring insurance costs, which have risen sharply in some states.</li><li>Skipping a check of local landlord-tenant law. Start with our <a href=\"/blog/renting/renters-rights-by-state\">renters' rights by state</a> guide.</li></ul>\n<h2>How to stress-test a deal</h2>\n<p>Before buying, rerun your numbers under tougher conditions. Try rent 5% lower, one extra month of vacancy, a major repair such as a roof or HVAC system, and higher insurance. If the deal only works in the best case, it is fragile. Do not count on price growth either, since most <a href=\"/blog/property-market/us-housing-market-outlook-2026\">2027 housing forecasts</a> expect almost none. Keep reserves of several months of expenses per property, and remember that insurance and property taxes can rise faster than rents in some markets.</p>\n<h2>Next steps</h2>\n<p>Pick a real listing, collect actual rent comparables and tax figures, and run it through the calculator again with a higher interest rate. Then read the <a href=\"/advisor/investing\">investing advisor</a> for a structured plan and the <a href=\"/blog/mortgages/mortgage-rates-explained\">mortgage rates guide</a> to understand your financing options.</p>",
+    "faqs": [
+      {
+        "q": "What is a good ROI on a rental property?",
+        "a": "Many investors look for a cash-on-cash return of 8% to 12%. It is a rule of thumb, so compare similar homes in the same market and use realistic expenses."
+      },
+      {
+        "q": "What is the difference between cap rate and cash-on-cash return?",
+        "a": "Cap rate measures net operating income against the price and ignores financing. Cash-on-cash return measures annual cash flow after the mortgage against the cash you invested."
+      },
+      {
+        "q": "Do rental properties still cash flow with mortgage rates over 7%?",
+        "a": "Many do not at a 25% down payment. Investors are using larger down payments, house hacking, value-add projects or lower-priced markets to make numbers work."
+      },
+      {
+        "q": "What is house hacking?",
+        "a": "Buying a two- to four-unit property, living in one unit and renting the rest. Owner-occupied loans such as FHA allow low down payments on these properties."
+      },
+      {
+        "q": "How does a 1031 exchange work?",
+        "a": "You sell an investment property and reinvest the proceeds in like-kind property to defer capital gains tax. You must identify a replacement within 45 days and close within 180 days."
+      },
+      {
+        "q": "How long are rental properties depreciated?",
+        "a": "Residential rental buildings are depreciated over 27.5 years. Land is not depreciable, and depreciation taken is recaptured at up to 25% when you sell."
+      }
+    ]
   },
-
   {
-    slug: "miami-neighborhood-guide",
-    category: "city-guides",
-    title: "Miami Neighborhood Guide: Where to Buy and What to Check First",
-    excerpt:
-      "Miami's main neighborhoods compared, plus the Florida-specific costs buyers must check: homestead exemption, flood zones, insurance, and condo inspection and reserve rules.",
-    metaTitle: "Miami Neighborhood Guide: Best Areas to Buy & Key Costs",
-    metaDescription:
-      "Miami neighborhoods compared, from Brickell to Coral Gables, plus what to check before buying: homestead exemption, flood zones, insurance and condo rules.",
-    author: "HomiqueGuide Editorial Team",
-    date: "2025-12-05",
-    updated: "2026-12-15",
-    content: `
-<p>Choosing where to buy in Miami starts with lifestyle, such as urban high-rise living in Brickell or a leafy single-family home in Coral Gables, but the bigger financial decisions are specific to South Florida. Before you make an offer, check the flood zone, get insurance quotes, and for condos, review the building's inspections and reserves. These factors can change your monthly cost as much as the price itself.</p>
-<p>Florida has no state income tax, and owner-occupiers get valuable property tax protections. Here is how the main areas compare and what to check before buying.</p>
-
-<h2>Miami neighborhoods at a glance</h2>
-<table>
-  <thead><tr><th>Area</th><th>Housing</th><th>Character</th><th>Often suits</th></tr></thead>
-  <tbody>
-    <tr><td>Brickell</td><td>High-rise condos</td><td>Financial district, walkable, Metrorail and Metromover</td><td>Professionals, investors</td></tr>
-    <tr><td>Downtown and Edgewater</td><td>Condos, newer towers</td><td>Bay views, arts venues, close to the Design District</td><td>City lovers, remote workers</td></tr>
-    <tr><td>Coconut Grove</td><td>Houses and low-rise condos</td><td>Leafy, bayfront parks, marinas</td><td>Families, those wanting greenery</td></tr>
-    <tr><td>Coral Gables</td><td>Single-family homes</td><td>Separate city, strict planning, Mediterranean-style streets</td><td>Families, long-term owners</td></tr>
-    <tr><td>Wynwood and Little Haiti</td><td>Mixed, newer apartments</td><td>Murals, galleries, nightlife, changing fast</td><td>Younger buyers, creatives</td></tr>
-    <tr><td>Kendall and Doral</td><td>Houses, townhomes</td><td>Suburban, more space for the price</td><td>Families, commuters</td></tr>
-    <tr><td>Miami Beach</td><td>Condos and houses</td><td>Separate city, beaches, tourism</td><td>Second-home buyers, beach lovers</td></tr>
-  </tbody>
-</table>
-<p>Little Havana offers some of the more affordable options close to the center, and Key Biscayne is an island community with a strong family focus. Read our full <a href="/top-usa-cities/miami">Miami city guide</a> for more detail.</p>
-
-<h2>Property tax and the homestead exemption</h2>
-<p>If the home is your permanent residence, apply for Florida's homestead exemption with the Miami-Dade Property Appraiser. It can reduce your assessed value by up to $50,000; the second $25,000 does not apply to school taxes. The application deadline is generally March 1 of the tax year.</p>
-<p>Homestead property also benefits from the Save Our Homes cap, which limits annual increases in assessed value to 3% or the rate of inflation, whichever is lower. When you move to another Florida homestead, you can usually transfer some of that accumulated benefit, up to $500,000, under portability rules.</p>
-<p>Watch out: when a home sells, its assessment resets to market value. The seller's tax bill is not a guide to yours. Estimate your own with the <a href="/calculators/property-tax">property tax calculator</a>.</p>
-
-<h2>Flood zones and flood insurance</h2>
-<p>Much of Miami is low-lying, and flood risk varies street by street. Check the FEMA flood map for any address you consider. If the home is in a high-risk zone and you have a federally backed mortgage, flood insurance is required. Even outside those zones, many owners buy it because standard homeowners policies do not cover flood. Get a quote from the National Flood Insurance Program or private insurers before you commit, and ask the seller about any past flooding and elevation certificates.</p>
-
-<h2>Homeowners and windstorm insurance</h2>
-<p>Insurance is one of the biggest variable costs for Miami homeowners. Hurricane season runs from June 1 to November 30, and windstorm coverage is a major part of premiums. Ways to manage the cost include:</p>
-<ul>
-  <li>A <strong>wind mitigation inspection</strong>, which can earn discounts for features such as impact windows and roof straps.</li>
-  <li>A <strong>four-point inspection</strong> (roof, electrical, plumbing, HVAC), which many insurers require for older homes.</li>
-  <li>Comparing private insurers with Citizens Property Insurance, the state-backed insurer of last resort.</li>
-</ul>
-<p>Get binding quotes early in your contract period, not just before closing.</p>
-
-<h2>Buying a condo: check the building</h2>
-<p>After the Surfside collapse in 2021, Florida introduced stricter condo safety rules. Buildings of three or more stories must have milestone structural inspections as they age, and associations must carry out structural integrity reserve studies and fund reserves for key components such as the roof, structure and waterproofing. The legislature has adjusted the details since, so check the current statute and the building's status.</p>
-<p>For buyers, this means:</p>
-<ul>
-  <li>Ask for the latest milestone inspection and reserve study, which sellers must provide.</li>
-  <li>Review the association budget, reserves and minutes for planned repairs.</li>
-  <li>Ask about any current or proposed special assessments, which can run into thousands of dollars per unit.</li>
-  <li>Check whether the building is approved for the financing you plan to use.</li>
-</ul>
-<p>A local real estate attorney can review condo documents before your review period ends.</p>
-
-<h2>Getting around</h2>
-<p>Miami is largely car-dependent, but Metrorail links Brickell, Downtown and the airport, and the free Metromover loops through Downtown and Brickell. Brightline trains connect Miami with Fort Lauderdale, West Palm Beach and Orlando. Traffic on the main highways is heavy at peak times, so test your commute before you buy.</p>
-
-<h2>Monthly cost checklist</h2>
-<ul>
-  <li>Mortgage principal and interest: use the <a href="/calculators/mortgage">mortgage calculator</a>.</li>
-  <li>Property tax after homestead.</li>
-  <li>Homeowners, windstorm and flood insurance.</li>
-  <li>Condo or HOA fees, and reserves for assessments.</li>
-  <li>Electricity, with heavy summer air conditioning use.</li>
-</ul>
-
-<h2>Renting before you buy</h2>
-<p>If you are new to South Florida, renting for a season or a year can help you learn which neighborhoods fit your commute and lifestyle, and how flood risk, traffic and summer heat affect daily life. It also gives you time to understand insurance and condo rules before committing. Our <a href="/blog/renting/renters-rights-by-state">renters' rights guide</a> explains Florida's deposit rules.</p>
-
-<h2>Buying as an investor or second-home owner</h2>
-<p>Non-homestead properties do not get the homestead exemption or the Save Our Homes cap; instead, annual assessment increases on non-homestead property are generally limited to 10% for non-school taxes. Many condo buildings and some cities restrict short-term rentals, so check the association rules and local ordinances before buying for rental income.</p>
-
-<h2>Next steps</h2>
-<p>Shortlist two or three neighborhoods, then check flood zones and insurance quotes for real listings before falling in love with a home. Compare Miami with other Sun Belt cities such as <a href="/top-usa-cities/atlanta">Atlanta</a> and <a href="/top-usa-cities/charlotte">Charlotte</a>, and follow our <a href="/advisor/buying">home buying advisor</a> for the full process. Investors should read <a href="/blog/property-investing/real-estate-roi-strategies">real estate ROI strategies</a> before buying a rental condo.</p>
-`,
-    faqs: [
-      { q: "What are the best neighborhoods to buy in Miami?", a: "It depends on lifestyle: Brickell and Downtown for urban condos, Coral Gables and Coconut Grove for leafy single-family homes, and Kendall or Doral for more space for the money." },
-      { q: "How much does the Florida homestead exemption save?", a: "It can reduce assessed value by up to $50,000, though the second $25,000 does not apply to school taxes. The Save Our Homes cap then limits annual assessment increases." },
-      { q: "Do I need flood insurance in Miami?", a: "It is required in high-risk FEMA zones with a federally backed mortgage, and many owners outside those zones buy it because standard policies exclude flood." },
-      { q: "What should I check before buying a Miami condo?", a: "Ask for the milestone inspection and structural integrity reserve study, review the budget and reserves, and check for current or planned special assessments." },
-      { q: "Why are insurance costs so high in Miami?", a: "Hurricane and windstorm risk drive premiums. A wind mitigation inspection can earn discounts, and comparing private insurers with Citizens can help." },
-      { q: "Will my property tax be the same as the seller's?", a: "Probably not. The assessment resets to market value when a home sells, so your bill can be much higher than the seller's." },
-    ],
+    "slug": "cost-of-living-austin-vs-dallas",
+    "category": "cost-of-living",
+    "title": "Austin vs Dallas Cost of Living 2027, Rent, Taxes and Pay",
+    "excerpt": "Austin and Dallas compared on rent, home prices, property tax, utilities and pay, using Census, BLS and local tax figures, with a way to test your own budget.",
+    "metaTitle": "Austin vs Dallas Cost of Living 2027, Rent, Taxes, Jobs",
+    "metaDescription": "Is Dallas cheaper than Austin? Compare housing, rent, property tax, utilities and pay with official data, and see which city fits your budget and your work.",
+    "author": "HomiqueGuide Editorial Team",
+    "date": "2026-01-15",
+    "updated": "2027-01-01",
+    "content": "<p>Dallas is a little cheaper than Austin for renters. Median gross rent was $1,623 a month in Dallas and $1,740 in Austin in the Census Bureau's 2025 survey. Austin pays slightly more on average, and property tax on the same-priced home is similar. Your job and your commute may matter more than the gap in prices.</p>\n<h2>Austin vs Dallas at a glance</h2>\n<table><thead><tr><th>Measure</th><th>Austin</th><th>Dallas</th><th>Source</th></tr></thead><tbody><tr><td>Median gross rent, city</td><td>$1,740</td><td>$1,623</td><td>Census, 2025</td></tr><tr><td>Median home sale price, metro area</td><td>$382,783</td><td>$374,900, single-family</td><td>Local MLS reports, November 2026</td></tr><tr><td>Average hourly pay, metro area</td><td>$35.85</td><td>$33.96</td><td>BLS, May 2025</td></tr><tr><td>Combined property tax rate</td><td>About 2.12%</td><td>About 2.23%</td><td>Local 2026 rates</td></tr><tr><td>Sales tax</td><td>8.25%</td><td>8.25%</td><td>State and local</td></tr><tr><td>State income tax</td><td>None</td><td>None</td><td></td></tr></tbody></table>\n<p>Gross rent includes basic utilities. The two home price figures come from different reports and cover slightly different types of homes, so treat them as close rather than exact.</p>\n<h2>Is it cheaper to rent in Dallas?</h2>\n<p>Yes, by about $117 a month on the median, or $1,400 a year. Both cities have built a lot of apartments in recent years, so new buildings often offer free weeks. Compare the total cost over the lease and not the first month.</p>\n<p>Neither city has rent control. Before you sign, see what Texas law says about deposits and notice in our guide to <a href=\"/blog/renting/renters-rights-by-state\">renters' rights by state</a>.</p>\n<h2>Home prices</h2>\n<p>Austin's metro median fell 10.5% in the year to November 2026 and dropped below $400,000 for the first time since early 2021. The Dallas and Fort Worth area fell about 1%. Inside the city of Austin the median was much higher, at $523,800.</p>\n<p>Zillow expects Austin prices to fall further in 2027. That gives buyers room to negotiate, and it is also a reason to plan on staying for several years. Our <a href=\"/blog/property-market/us-housing-market-outlook-2026\">2027 housing forecast</a> puts this next to the national picture.</p>\n<h2>How do property taxes compare?</h2>\n<p>Texas has no state income tax and relies on property tax instead. These are the 2026 rates for a typical address in each city, per $100 of taxable value.</p>\n<table><thead><tr><th>Taxing body</th><th>Austin</th><th>Dallas</th></tr></thead><tbody><tr><td>City</td><td>$0.5799</td><td>$0.6978</td></tr><tr><td>School district</td><td>$0.9184</td><td>$0.9857</td></tr><tr><td>County</td><td>$0.3862</td><td>$0.2247</td></tr><tr><td>Hospital district</td><td>$0.1329</td><td>$0.2120</td></tr><tr><td>Community college</td><td>$0.1036</td><td>$0.1066</td></tr><tr><td>Total</td><td>$2.1211</td><td>$2.2268</td></tr></tbody></table>\n<p>On a $400,000 main home, the school exemption of $140,000 brings the bill to about $7,200 in Austin and $7,530 in Dallas. Other local exemptions can lower both. Suburbs have their own rates, so check the exact address. You can test a different price in the <a href=\"/calculators/property-tax\">property tax calculator</a>.</p>\n<h2>Utilities</h2>\n<table><thead><tr><th>Point</th><th>Austin</th><th>Dallas</th></tr></thead><tbody><tr><td>Who sells electricity</td><td>Austin Energy, owned by the city, in most areas</td><td>You choose a retail company</td></tr><tr><td>What to watch</td><td>Rates are set, so you cannot shop around</td><td>Contract length, and rates that jump when a plan ends</td></tr></tbody></table>\n<p>Summers are long and hot in both. Ask for the last 12 months of electric bills before you rent or buy, because insulation and the age of the AC matter as much as the rate.</p>\n<h2>Jobs and pay</h2>\n<p>Austin leans on technology, state government, the university and healthcare. Dallas has a wider mix that includes finance, company headquarters, logistics and aviation.</p>\n<table><thead><tr><th>Field</th><th>Austin, average hourly pay</th><th>Dallas, average hourly pay</th></tr></thead><tbody><tr><td>Management</td><td>$71.09</td><td>$69.19</td></tr><tr><td>Legal</td><td>$66.46</td><td>$67.45</td></tr><tr><td>Computer and math</td><td>$58.73</td><td>$57.55</td></tr><tr><td>Food preparation and serving</td><td>$16.50</td><td>$15.74</td></tr></tbody></table>\n<p>These are BLS figures for the metro areas in May 2025. The gaps are small, so a good offer in either city beats the average.</p>\n<h2>Getting around</h2>\n<p>You will probably need a car in both. Dallas has a large light rail network and a rail link to Fort Worth. Austin relies on buses and one commuter rail line, with light rail still planned. Budget for tolls, fuel and parking on your real route.</p>\n<h2>Insurance, HOA fees and weather</h2>\n<p>North Texas gets frequent hail, which pushes up roof claims and premiums. Get a homeowners quote for the exact address before you make an offer. HOA dues are common in newer suburbs around both cities. Since the 2021 freeze, many buyers also ask about insulated pipes and backup power, and both belong on your <a href=\"/blog/home-buying/home-inspection-checklist\">home inspection checklist</a>.</p>\n<h2>Which city fits you better?</h2>\n<table><thead><tr><th>You may prefer Austin if</th><th>You may prefer Dallas if</th></tr></thead><tbody><tr><td>You work in tech or state government</td><td>You want a wider choice of employers</td></tr><tr><td>You like a smaller city with lakes and live music</td><td>You want big-city services and a major airport</td></tr><tr><td>You want to buy while prices are falling</td><td>You want more suburbs to choose from</td></tr></tbody></table>\n<p>Write down your take-home pay, rent or mortgage, tax, electricity and car costs for each city. Whichever leaves more at the end is cheaper for you.</p>\n<p>Then look closer at areas in our <a href=\"/top-usa-cities/austin\">Austin guide</a> and <a href=\"/top-usa-cities/dallas\">Dallas guide</a>.</p>\n<p>If you are coming from another state, the <a href=\"/blog/moving-house/moving-checklist-interstate\">out-of-state moving checklist</a> covers movers, license and car registration.</p>",
+    "faqs": [
+      {
+        "q": "Is Austin or Dallas cheaper to live in?",
+        "a": "Dallas is slightly cheaper for renters, with a median gross rent of $1,623 against $1,740 in Austin in 2025. Home prices and tax are close, so your commute and neighborhood decide the rest."
+      },
+      {
+        "q": "Is Dallas cheaper than Austin for buying a home?",
+        "a": "The metro medians were close in November 2026, at $374,900 in Dallas and $382,783 in Austin. Homes inside the city of Austin cost much more than the metro median."
+      },
+      {
+        "q": "Do Austin and Dallas have state income tax?",
+        "a": "No. Texas has no state income tax, and neither city charges a local one."
+      },
+      {
+        "q": "Which city has higher property taxes?",
+        "a": "Dallas is slightly higher, at about 2.23% against 2.12% in Austin for a typical city address in 2026, before exemptions."
+      },
+      {
+        "q": "Are salaries higher in Austin or Dallas?",
+        "a": "Austin averaged $35.85 an hour and Dallas $33.96 in May 2025, according to BLS."
+      },
+      {
+        "q": "Can I choose my electricity provider?",
+        "a": "In Dallas, yes. Most of Austin is served by the city-owned Austin Energy, so there you cannot."
+      }
+    ]
   },
-
   {
-    slug: "mortgage-rates-explained",
-    category: "mortgages",
-    title: "Mortgage Rates Explained: Fixed vs ARM and How to Choose",
-    excerpt:
-      "What drives mortgage rates, how 30-year and 15-year fixed loans compare with adjustable-rate mortgages, how ARM caps work, whether to buy points, and how to get a better rate.",
-    metaTitle: "Mortgage Rates Explained: Fixed vs ARM, Points & How to Choose",
-    metaDescription:
-      "Mortgage rates explained: why they follow Treasury yields, 30-year vs 15-year fixed costs, how ARMs and caps work, when points pay off, and how to compare.",
-    author: "HomiqueGuide Editorial Team",
-    date: "2025-11-18",
-    updated: "2026-12-15",
-    content: `
-<p>A fixed-rate mortgage locks your interest rate for the life of the loan, so your principal and interest payment never changes. An adjustable-rate mortgage (ARM) starts with a fixed rate for a set number of years, then adjusts periodically with a market index. Fixed rates suit buyers who plan to stay long-term and want certainty; ARMs can suit those likely to move or refinance before the fixed period ends.</p>
-<p>Rates have risen recently. Freddie Mac's survey put the 30-year fixed average at 7.23% in the week of December 10, 2026, compared with 6.22% a year earlier, and the 15-year fixed at around 6.50% earlier that month.</p>
-
-<h2>What drives mortgage rates</h2>
-<p>Mortgage rates are not set directly by the Federal Reserve. They follow the bond market, especially the 10-year Treasury yield, plus a spread reflecting lender costs and risk. The Fed influences rates indirectly through inflation expectations and short-term rates. It raised its target range to 4.00%–4.25% on December 9, 2026, and projected further increases in 2027.</p>
-<p>Your personal rate also depends on:</p>
-<ul>
-  <li>Credit score, with the best pricing typically at 740 and above.</li>
-  <li>Down payment and loan-to-value ratio.</li>
-  <li>Loan type (conventional, FHA, VA, jumbo) and term.</li>
-  <li>Property type and whether you will live in it.</li>
-  <li>Points paid and the rate lock period.</li>
-</ul>
-
-<h2>30-year vs 15-year fixed</h2>
-<table>
-  <thead><tr><th>$400,000 loan</th><th>30-year at 7.23%</th><th>15-year at 6.50%</th></tr></thead>
-  <tbody>
-    <tr><td>Monthly principal and interest</td><td>About $2,723</td><td>About $3,484</td></tr>
-    <tr><td>Total interest over the term</td><td>About $580,000</td><td>About $227,000</td></tr>
-    <tr><td>Best for</td><td>Lower payment, flexibility</td><td>Faster payoff, lower total cost</td></tr>
-  </tbody>
-</table>
-<p>The 15-year loan costs about $760 more a month but saves roughly $350,000 in interest. A middle path is a 30-year loan with voluntary extra payments, which keeps the lower required payment if money gets tight. Compare scenarios in our <a href="/calculators/mortgage">mortgage calculator</a>.</p>
-
-<h2>How adjustable-rate mortgages work</h2>
-<p>Most ARMs today are named like 5/6 or 7/6: the first number is the years the rate is fixed, and the 6 means it adjusts every six months after that. The new rate equals an index, usually SOFR, plus a fixed margin, subject to caps.</p>
-<h3>Rate caps</h3>
-<p>Caps are written as three numbers, such as 2/1/5:</p>
-<ul>
-  <li><strong>Initial cap:</strong> the most the rate can rise at the first adjustment.</li>
-  <li><strong>Periodic cap:</strong> the most it can rise at each later adjustment.</li>
-  <li><strong>Lifetime cap:</strong> the most it can ever rise above the starting rate.</li>
-</ul>
-<p>Common structures are 2/1/5 for a 5/6 ARM and 5/1/5 for 7/6 and 10/6 ARMs. Ask the lender for the worst-case payment, and make sure you could afford it.</p>
-<h3>When an ARM can make sense</h3>
-<ul>
-  <li>You expect to sell or refinance before the fixed period ends.</li>
-  <li>The ARM's starting rate is meaningfully below the fixed rate.</li>
-  <li>You could handle the maximum payment if rates rose.</li>
-</ul>
-<p>The risk is that plans change. Refinancing depends on future rates and your circumstances, neither of which is guaranteed.</p>
-
-<h2>Should you buy points?</h2>
-<p>Discount points are upfront fees to lower your rate; one point costs 1% of the loan amount. On a $400,000 loan, one point is $4,000. If it lowered the rate from 7.23% to 6.98%, the payment would drop by about $67 a month, so you would break even after roughly 60 months. Points pay off only if you keep the loan beyond the break-even point, without selling or refinancing.</p>
-
-<h2>How to get a better rate</h2>
-<ol>
-  <li><strong>Improve your credit</strong> before applying: pay down card balances and fix report errors.</li>
-  <li><strong>Compare at least three lenders</strong>, getting Loan Estimates on the same day for a fair comparison.</li>
-  <li><strong>Look at APR</strong>, which includes fees, alongside the interest rate.</li>
-  <li><strong>Negotiate lender fees</strong> using competing offers.</li>
-  <li><strong>Choose a sensible lock period</strong>; longer locks cost more, but expiring locks can be expensive to extend.</li>
-</ol>
-
-<h2>Loan limits for 2027</h2>
-<p>The conforming loan limit for one-unit homes rises to $855,400 for 2027 in most areas, and up to $1,283,100 in high-cost areas. Borrowing above the limit means a jumbo loan, which often requires a larger down payment and more reserves.</p>
-
-<h2>Refinancing later</h2>
-<p>If rates fall meaningfully after you buy, refinancing can lower your payment, but closing costs mean you need to stay long enough to recover them. Do not buy a home whose payment you can only afford if you refinance later.</p>
-
-<h2>Rate locks and float-downs</h2>
-<p>A rate lock guarantees your rate for a set period, commonly 30 to 60 days, while your loan is processed. Longer locks usually cost more. If your closing is delayed beyond the lock, extending it can be expensive, so choose a period that matches a realistic closing date. Some lenders offer a float-down option, which lets you take a lower rate if market rates fall during the lock, usually for a fee.</p>
-
-<h2>Government-backed loans and rates</h2>
-<p>FHA and VA loans often carry competitive rates, especially for borrowers with lower credit scores, but they include mortgage insurance or funding fees. Compare the total cost, including insurance, not just the interest rate. Your Loan Estimate shows these costs on a standard form, making it easier to compare different loan types.</p>
-
-<h2>Next steps</h2>
-<p>First-time buyers should read our <a href="/blog/home-buying/first-time-homebuyer-guide-2026">homebuyer guide</a> and check their range with the <a href="/calculators/affordability">affordability calculator</a>. For the wider picture on rates and prices, see the <a href="/blog/property-market/us-housing-market-outlook-2026">US housing market outlook</a>, and for tax benefits of mortgage interest, read our <a href="/blog/property-laws-taxes/property-tax-deductions-guide">homeowner deductions guide</a>.</p>
-`,
-    faqs: [
-      { q: "What is the average 30-year mortgage rate right now?", a: "Freddie Mac's survey put it at 7.23% in the week of December 10, 2026, up from 6.22% a year earlier. Your rate depends on credit, down payment and loan type." },
-      { q: "Does the Fed set mortgage rates?", a: "No. Mortgage rates mainly follow the 10-year Treasury yield. The Fed influences them indirectly; it raised its target range to 4.00%–4.25% in December 2026." },
-      { q: "Is a fixed rate or an ARM better?", a: "A fixed rate suits buyers staying long-term who want certainty. An ARM can suit those likely to sell or refinance before the fixed period ends, if they can afford the worst-case payment." },
-      { q: "What does 5/6 ARM mean?", a: "The rate is fixed for five years, then adjusts every six months based on an index such as SOFR plus a margin, within set caps." },
-      { q: "Are mortgage points worth it?", a: "Only if you keep the loan longer than the break-even period. Divide the cost of the points by the monthly savings to find it." },
-      { q: "What is the conforming loan limit for 2027?", a: "$855,400 for a one-unit home in most areas and up to $1,283,100 in high-cost areas." },
-    ],
+    "slug": "moving-checklist-interstate",
+    "category": "moving-house",
+    "title": "Moving Out of State Checklist, from First Quote to New License",
+    "excerpt": "A moving out of state checklist with what to do each week, how to check a mover, how estimates and damage cover work, and the license, car and tax jobs after you arrive.",
+    "metaTitle": "Moving Out of State Checklist for Movers, Costs and Taxes",
+    "metaDescription": "Moving to another state? Use this checklist to vet movers with FMCSA, compare estimates, avoid scams and handle your license, car and taxes after you arrive.",
+    "author": "HomiqueGuide Editorial Team",
+    "date": "2025-12-20",
+    "updated": "2027-01-01",
+    "content": "<p>Start about eight weeks before you move out of state. Get three written estimates, check each mover's USDOT number with the federal regulator, FMCSA, and choose your damage cover before moving day. After you arrive, your driver's license and car registration usually come first, and some states give you as little as 10 days.</p>\n<h2>Moving out of state checklist by week</h2>\n<h3>Eight weeks before</h3>\n<ul><li>Set a budget and choose between full-service movers, a container or a rental truck</li><li>Ask at least three movers for a survey at home or by video</li><li>Look up each USDOT number on the FMCSA website</li><li>Start giving away or selling what you will not use</li></ul>\n<h3>Six to four weeks before</h3>\n<ul><li>Book the mover and get the dates in writing</li><li>Ask for school and medical records</li><li>Refill prescriptions</li><li>Arrange insurance, utilities and internet at the new home</li><li>Tell your employer, bank and insurers</li></ul>\n<h3>Two weeks before</h3>\n<ul><li>File a change of address with USPS</li><li>Confirm the pickup date and delivery window</li><li>Use up or give away items movers will not carry, such as paint, propane and fuel</li><li>Photograph furniture and electronics</li></ul>\n<h3>Moving day</h3>\n<ul><li>Read the inventory and correct the condition notes before you sign</li><li>Keep the bill of lading, which is your contract and receipt</li><li>Carry documents, medication, jewelry and a bag for the first night yourself</li><li>Check every room, closet and shed</li></ul>\n<h3>Delivery day</h3>\n<ul><li>Tick items off against the inventory</li><li>Write down missing or damaged items before you sign</li><li>Take photos of any damage</li></ul>\n<h2>How do you check an interstate mover?</h2>\n<p>Any company moving household goods between states must be registered with FMCSA and have a USDOT number. On the FMCSA search page, look for three things.</p>\n<ul><li>It is allowed to move household goods between states</li><li>Its complaint history</li><li>Whether it is a mover or a broker</li></ul>\n<p>A broker books the job and hands it to another company. It must tell you so and say who will carry your goods. Movers must also give you the federal booklet on your rights when you move.</p>\n<h2>Which moving estimate should you choose?</h2>\n<table><thead><tr><th>Estimate</th><th>How it works</th><th>What you pay at delivery</th></tr></thead><tbody><tr><td>Binding</td><td>Fixed price for the items and services listed</td><td>The agreed price, plus anything you add</td></tr><tr><td>Non-binding</td><td>Based on the real weight and services</td><td>Up to 110% of the estimate, with the rest billed later</td></tr><tr><td>Not to exceed</td><td>A price cap</td><td>The cap or the real cost, whichever is lower</td></tr></tbody></table>\n<p>A not-to-exceed estimate is usually the safest if you can get one. Check that stairs, long carries, shuttles and storage are listed.</p>\n<h3>What makes a long-distance move cost more?</h3>\n<p>Weight and distance matter most. Summer and month-end dates are the busiest. Packing, storage and hard access add to the bill. You can control three of these by clearing out early, packing yourself and being flexible on dates.</p>\n<h2>Released value or full value protection?</h2>\n<table><thead><tr><th>Cover</th><th>Cost</th><th>What you get for a broken 10-pound laptop</th></tr></thead><tbody><tr><td>Released value</td><td>No extra charge</td><td>$6, at 60 cents a pound</td></tr><tr><td>Full value protection</td><td>Extra, and the default choice</td><td>Repair, replacement or its current value</td></tr></tbody></table>\n<p>You have to give up full value protection in writing. Tell the mover about expensive items, and ask your home or renters insurer if it covers goods in transit.</p>\n<h2>How to spot a moving scam</h2>\n<ul><li>A large cash deposit before the move</li><li>A quote far below the others, or given without seeing your things</li><li>No USDOT number on the website or papers</li><li>Blank spaces in a form you are asked to sign</li><li>Demands for more money before they will unload</li></ul>\n<p>If it goes wrong, file a complaint with FMCSA's National Consumer Complaint Database.</p>\n<h2>What if something is lost or damaged?</h2>\n<p>You have nine months from delivery to send a written claim. The mover must confirm it within 30 days, and pay, refuse or make an offer within 120 days. Keep the damaged item until the claim is closed. Movers must also offer arbitration.</p>\n<h2>What to do after you arrive</h2>\n<table><thead><tr><th>Job</th><th>What to know</th></tr></thead><tbody><tr><td>Driver's license</td><td>Often due within 10 to 90 days, depending on the state</td></tr><tr><td>Car title and registration</td><td>Similar deadline, and some states want an inspection</td></tr><tr><td>Car insurance</td><td>Change it to meet the new state's minimum</td></tr><tr><td>Voter registration</td><td>Register before the next deadline</td></tr><tr><td>Homestead exemption</td><td>Apply to the county if you own your home</td></tr><tr><td>State taxes</td><td>You may need a part-year return in both states</td></tr></tbody></table>\n<p>Write the license and registration deadlines down before you leave, because both depend on the date you became a resident.</p>\n<h3>Will your taxes change?</h3>\n<p>They can change a lot. Some states have no income tax and make up for it in other ways. Texas is the usual example, and our <a href=\"/blog/cost-of-living/cost-of-living-austin-vs-dallas\">Austin and Dallas comparison</a> shows how high the property tax is there. You can estimate yours in the <a href=\"/calculators/property-tax\">property tax calculator</a>.</p>\n<p>Most people cannot deduct moving costs on a federal return. The main exception is active-duty military moving under orders.</p>\n<h2>Renting or buying when you get there</h2>\n<p>Many people rent for the first few months to learn the area. Deposit limits and notice rules will differ from what you know, so check your new state in our <a href=\"/blog/renting/renters-rights-by-state\">renters' rights guide</a>. If you plan to buy straight away, get pre-approved before the move, since a job change can slow a loan. The <a href=\"/blog/home-buying/first-time-homebuyer-guide-2026\">first-time home buyer guide</a> walks through the steps.</p>\n<p>Still choosing where to go? Compare costs and lifestyle in our <a href=\"/top-usa-cities\">US city guides</a>.</p>",
+    "faqs": [
+      {
+        "q": "What should I do first when moving to another state?",
+        "a": "Set a budget, get three written estimates and check each mover's USDOT number with FMCSA. Do this about eight weeks before the move."
+      },
+      {
+        "q": "How do I check if an interstate mover is legitimate?",
+        "a": "Look up its USDOT number on the FMCSA website. Confirm it can move household goods between states and read its complaint history."
+      },
+      {
+        "q": "What is the difference between a binding and a non-binding estimate?",
+        "a": "A binding estimate is a fixed price. With a non-binding one you pay for the real weight, but no more than 110% of the estimate at delivery."
+      },
+      {
+        "q": "What does released value coverage pay?",
+        "a": "Only 60 cents per pound for each item. A 10-pound laptop would be worth $6."
+      },
+      {
+        "q": "How soon must I change my driver's license after moving?",
+        "a": "It depends on the state and is often between 10 and 90 days. Check the new state's DMV website before you move."
+      },
+      {
+        "q": "Can I deduct moving expenses on my taxes?",
+        "a": "Generally no. The federal deduction is limited to active-duty military moving under orders."
+      }
+    ]
   },
-
   {
-    slug: "property-tax-deductions-guide",
-    category: "property-laws-taxes",
-    title: "Homeowner Tax Deductions: Property Tax, Mortgage Interest and What Changed for 2026",
-    excerpt:
-      "How the SALT cap now works, the mortgage interest deduction, the return of the mortgage insurance deduction, the 2026 standard deduction, energy credits that ended, and the home sale exclusion.",
-    metaTitle: "Homeowner Tax Deductions 2026: SALT Cap, Mortgage Interest & PMI",
-    metaDescription:
-      "Homeowner tax deductions for 2026: the $40,400 SALT cap, mortgage interest on up to $750,000, PMI, the standard deduction and the home sale exclusion.",
-    author: "HomiqueGuide Editorial Team",
-    date: "2025-11-01",
-    updated: "2026-12-15",
-    content: `
-<p>For tax year 2026, homeowners who itemize can deduct state and local taxes, including property tax, up to $40,400, along with mortgage interest on up to $750,000 of home acquisition debt and, newly again, private mortgage insurance premiums. But these deductions only help if your total itemized deductions exceed the standard deduction, which is $32,200 for married couples filing jointly and $16,100 for single filers in 2026.</p>
-<p>The 2025 tax law changed several of these rules. Here is what applies now and how to check whether itemizing makes sense for you. This is general information; confirm details with the IRS or a tax professional.</p>
-
-<h2>Itemize or take the standard deduction?</h2>
-<p>You choose one or the other. Add up your possible itemized deductions: state and local taxes (within the cap), mortgage interest, mortgage insurance, charitable gifts and certain medical expenses. If the total is higher than your standard deduction, itemizing saves tax.</p>
-<table>
-  <thead><tr><th>Filing status</th><th>2026 standard deduction</th></tr></thead>
-  <tbody>
-    <tr><td>Single or married filing separately</td><td>$16,100</td></tr>
-    <tr><td>Head of household</td><td>$24,150</td></tr>
-    <tr><td>Married filing jointly</td><td>$32,200</td></tr>
-  </tbody>
-</table>
-<p>Higher SALT limits mean more homeowners in high-tax states benefit from itemizing than in recent years.</p>
-
-<h2>The state and local tax (SALT) deduction</h2>
-<p>The SALT deduction covers property taxes plus either state income taxes or sales taxes. For 2026:</p>
-<ul>
-  <li>The cap is <strong>$40,400</strong> ($20,200 if married filing separately), up from $40,000 in 2025.</li>
-  <li>It phases down for modified AGI above <strong>$505,000</strong> ($252,500 if married filing separately), reducing by 30% of the excess, but not below $10,000 ($5,000 MFS).</li>
-  <li>Under current law the cap rises 1% a year through 2029, then returns to $10,000 in 2030.</li>
-</ul>
-<p>Only actual property taxes count. Charges for local improvements that increase your property's value, such as new sidewalks, and HOA fees are not deductible as property tax. If your lender pays taxes from escrow, use the amount actually paid to the county during the year, shown on your Form 1098 or county records. Estimate your bill with the <a href="/calculators/property-tax">property tax calculator</a>.</p>
-
-<h2>The mortgage interest deduction</h2>
-<p>You can deduct interest on up to $750,000 of mortgage debt ($375,000 if married filing separately) used to buy, build or substantially improve your main home and one second home. The 2025 law made this limit permanent. Loans taken out before December 16, 2017 keep the older $1 million limit.</p>
-<ul>
-  <li><strong>Home equity loans and HELOCs:</strong> interest is deductible only if the money was used to buy, build or substantially improve the home securing the loan.</li>
-  <li><strong>Points:</strong> points paid to buy your main home are generally deductible in the year paid if they meet IRS conditions; refinance points are usually deducted over the loan term.</li>
-</ul>
-<p>Mortgage interest is highest in the early years of a loan, so the deduction is most valuable then. Our <a href="/blog/mortgages/mortgage-rates-explained">mortgage rates guide</a> explains how rates and points affect your costs.</p>
-
-<h2>Mortgage insurance premiums are deductible again</h2>
-<p>From tax year 2026, private mortgage insurance premiums are treated as deductible mortgage interest for homeowners who itemize. This mainly helps conventional borrowers who put down less than 20%. Check the IRS instructions for the rules that apply to FHA and other government-backed mortgage insurance, and for any income limits.</p>
-
-<h2>Energy credits that ended</h2>
-<p>The Energy Efficient Home Improvement Credit and the Residential Clean Energy Credit, which covered items such as heat pumps, insulation, solar panels and battery storage, ended for property placed in service or expenditures made after December 31, 2025. If you installed qualifying items in 2025, you may still claim the credit on your 2025 return. Some state and utility rebates remain, so check locally.</p>
-
-<h2>Selling your home: the capital gains exclusion</h2>
-<p>When you sell your main home, you can exclude up to $250,000 of gain ($500,000 for married couples filing jointly) if you owned and lived in it for at least two of the five years before the sale. Keep records of improvements, such as a new roof or kitchen remodel, because they increase your cost basis and reduce taxable gain. Routine repairs do not count.</p>
-
-<h2>Other homeowner tax points</h2>
-<ul>
-  <li><strong>Home office:</strong> only self-employed people can deduct home office expenses; employees working from home cannot.</li>
-  <li><strong>Rental property:</strong> different rules apply, including depreciation. See our <a href="/blog/property-investing/real-estate-roi-strategies">real estate ROI guide</a>.</li>
-  <li><strong>State rules:</strong> some states offer their own property tax credits or homestead exemptions, such as Texas and Florida.</li>
-</ul>
-
-<h2>Records to keep</h2>
-<ul>
-  <li>Form 1098 from your lender, showing interest, points and mortgage insurance.</li>
-  <li>Property tax bills and proof of payment.</li>
-  <li>Your closing disclosure from the purchase.</li>
-  <li>Receipts for improvements, kept until several years after you sell.</li>
-</ul>
-
-<h2>A worked example</h2>
-<p>Consider a married couple filing jointly with $9,000 of property tax, $8,000 of state income tax, $18,000 of mortgage interest and $2,000 of charitable gifts. Their SALT total is $17,000, under the $40,400 cap. Adding the other items gives itemized deductions of $37,000, which is more than the $32,200 standard deduction, so itemizing saves tax on an extra $4,800 of income.</p>
-<p>A single filer with a smaller mortgage might find the standard deduction larger. Run both totals every year, because your interest falls over time while taxes and other items change.</p>
-
-<h2>Property tax relief beyond federal deductions</h2>
-<p>Many states and counties offer their own relief, such as homestead exemptions, caps on assessment increases, and senior or disabled veteran exemptions. These reduce the tax bill itself, whether or not you itemize. Check your county appraiser or assessor for programs and application deadlines.</p>
-
-<h2>Next steps</h2>
-<p>Before buying, include the after-tax cost in your budget using the <a href="/calculators/affordability">affordability calculator</a>, and read our <a href="/blog/home-buying/first-time-homebuyer-guide-2026">first-time homebuyer guide</a>. For complex situations, such as high income near the SALT phase-down, rental property or a recent sale, speak to a CPA or enrolled agent.</p>
-`,
-    faqs: [
-      { q: "Can I deduct property taxes in 2026?", a: "Yes, if you itemize. Property taxes count toward the SALT deduction, which is capped at $40,400 for 2026 ($20,200 if married filing separately), with a phase-down above $505,000 of modified AGI." },
-      { q: "How much mortgage interest can I deduct?", a: "Interest on up to $750,000 of acquisition debt on your main and second home ($375,000 if married filing separately). Loans from before December 16, 2017 keep the $1 million limit." },
-      { q: "Is PMI tax deductible?", a: "Yes, from tax year 2026, private mortgage insurance premiums are treated as deductible mortgage interest for homeowners who itemize." },
-      { q: "What is the standard deduction for 2026?", a: "$16,100 for single filers, $24,150 for heads of household and $32,200 for married couples filing jointly." },
-      { q: "Can I still claim a tax credit for solar panels or a heat pump?", a: "Not for new installations. The federal residential clean energy and energy efficient home improvement credits ended after December 31, 2025." },
-      { q: "Do I pay tax when I sell my home?", a: "You can exclude up to $250,000 of gain, or $500,000 for married couples filing jointly, if you owned and lived in the home for two of the last five years." },
-    ],
+    "slug": "miami-neighborhood-guide",
+    "category": "city-guides",
+    "title": "Best Neighborhoods in Miami for Renting or Buying a Home",
+    "excerpt": "Compare Miami neighborhoods by housing and lifestyle, find the areas that suit waterfront homes, and check flood, insurance and 2027 property tax rules first.",
+    "metaTitle": "Best Neighborhoods in Miami for Renting or Buying a Home",
+    "metaDescription": "Compare the best Miami neighborhoods by lifestyle and housing type, then check flood zone, insurance, condo and tax costs before you rent or buy a home.",
+    "author": "HomiqueGuide Editorial Team",
+    "date": "2025-12-05",
+    "updated": "2027-01-01",
+    "content": "<p>The best neighborhoods in Miami depend on how you want to live. Brickell and Downtown suit people who want a walkable high-rise area. Coconut Grove and Coral Gables suit families who want trees and houses, and Kendall and Doral give more space for the price. Miami Beach and Key Biscayne are for life near the ocean.</p>\n<p>Before you choose, check the flood zone and insurance cost for the exact address, because both can change your monthly bill as much as the price. Florida has no state income tax, and a larger homestead exemption started on January 1, 2027.</p>\n<h2>Miami neighborhoods at a glance</h2>\n<table><thead><tr><th>Area</th><th>Housing</th><th>Character</th><th>Often suits</th></tr></thead><tbody><tr><td>Brickell</td><td>High-rise condos</td><td>Financial district, walkable, Metrorail and Metromover</td><td>Professionals, investors</td></tr><tr><td>Downtown and Edgewater</td><td>Condos, newer towers</td><td>Bay views, arts venues, close to the Design District</td><td>City lovers, remote workers</td></tr><tr><td>Coconut Grove</td><td>Houses and low-rise condos</td><td>Leafy, bayfront parks, marinas</td><td>Families, those wanting greenery</td></tr><tr><td>Coral Gables</td><td>Single-family homes</td><td>Separate city, strict planning, Mediterranean-style streets</td><td>Families, long-term owners</td></tr><tr><td>Wynwood and Little Haiti</td><td>Mixed, newer apartments</td><td>Murals, galleries, nightlife, changing fast</td><td>Younger buyers, creatives</td></tr><tr><td>Kendall and Doral</td><td>Houses, townhomes</td><td>Suburban, more space for the price</td><td>Families, commuters</td></tr><tr><td>Miami Beach</td><td>Condos and houses</td><td>Separate city, beaches, tourism</td><td>Second-home buyers, beach lovers</td></tr></tbody></table>\n<p>Little Havana offers some of the more affordable options close to the center, and Key Biscayne is an island community with a strong family focus. Read our full <a href=\"/top-usa-cities/miami\">Miami city guide</a> for more detail.</p>\n<h2>Which Miami neighborhood fits you?</h2>\n<h3>Best areas for families</h3>\n<p>Coral Gables and Coconut Grove have houses, shade and parks, at high prices. Kendall and Doral are more suburban and usually cost less for the same space. Check the school zone for the address, since boundaries do not follow neighborhood names.</p>\n<h3>Best areas without a car</h3>\n<p>Brickell and Downtown have Metrorail, the free Metromover and shops within walking distance. Few other parts of Miami are easy without driving.</p>\n<h3>Best areas for a waterfront home</h3>\n<ul><li><strong>Coconut Grove and Coral Gables.</strong> Houses on the bay or on canals, often with space for a dock</li><li><strong>Miami Beach and Key Biscayne.</strong> Oceanfront condos, plus houses on the bay side</li><li><strong>Edgewater and Brickell.</strong> Bay views from a condo, without a seawall of your own to maintain</li></ul>\n<p>For a house on the water, ask about the age and height of the seawall, the dock permits and any fixed bridge between the canal and the bay. Get flood and wind quotes before you offer, as these homes are the most exposed to storm surge.</p>\n<h3>Best areas for a lower budget</h3>\n<p>Little Havana is a good place to start if you want to stay close to the center. Across Miami-Dade the median asking rent was $3,150 a month in December 2026, according to Rentometer, so compare the whole monthly cost and not only the rent.</p>\n<h2>Property tax and the homestead exemption</h2>\n<p>If the home is your permanent residence, apply for Florida's homestead exemption with the Miami-Dade Property Appraiser. Apply by March 1. Voters approved Amendment 3 in November 2026, so the amounts changed from January 1, 2027.</p>\n<table><thead><tr><th>Owner</th><th>Exemption from non-school taxes in 2027</th><th>Exemption from school taxes</th></tr></thead><tbody><tr><td>Permanent Florida resident by December 31, 2026</td><td>Up to $150,000, rising to $250,000 in 2028</td><td>$25,000</td></tr><tr><td>Became a resident in 2027 or later</td><td>Up to $50,000, with the larger amount from the fifth year</td><td>$25,000</td></tr></tbody></table>\n<p>If you are moving from another state, plan your budget on the smaller figure.</p>\n<p>Homestead property also benefits from the Save Our Homes cap, which limits annual increases in assessed value to 3% or the rate of inflation, whichever is lower. When you move to another Florida homestead, you can usually transfer some of that accumulated benefit, up to $500,000, under portability rules.</p>\n<p><strong>Watch out.</strong> When a home sells, its assessment resets to market value. The seller's tax bill is not a guide to yours. Estimate your own with the <a href=\"/calculators/property-tax\">property tax calculator</a>.</p>\n<h2>Flood zones and flood insurance</h2>\n<p>Much of Miami is low-lying, and flood risk varies street by street. Check the FEMA flood map for any address you consider. If the home is in a high-risk zone and you have a federally backed mortgage, flood insurance is required. Even outside those zones, many owners buy it because standard homeowners policies do not cover flood. On the map, zones that start with A or V are high risk, and zone X is lower risk but not free of it. Get a quote from the National Flood Insurance Program or private insurers before you commit, and ask the seller about any past flooding and elevation certificates.</p>\n<h2>Homeowners and windstorm insurance</h2>\n<p>Insurance is one of the biggest variable costs for Miami homeowners. Hurricane season runs from June 1 to November 30, and windstorm coverage is a major part of premiums. There are three ways to manage the cost.</p>\n<ul><li>A <strong>wind mitigation inspection</strong>, which can earn discounts for features such as impact windows and roof straps.</li><li>A <strong>four-point inspection</strong> (roof, electrical, plumbing, HVAC), which many insurers require for older homes.</li><li>Comparing private insurers with Citizens Property Insurance, the state-backed insurer of last resort.</li></ul>\n<p>Get binding quotes early in your contract period, not just before closing.</p>\n<h2>Buying a condo, what to check in the building</h2>\n<p>After the Surfside collapse in 2021, Florida introduced stricter condo safety rules. Buildings of three or more stories must have milestone structural inspections as they age, and associations must carry out structural integrity reserve studies and fund reserves for key components such as the roof, structure and waterproofing. The legislature has adjusted the details since, so check the current statute and the building's status.</p>\n<p>Before you buy, take these steps.</p>\n<ul><li>Ask for the latest milestone inspection and reserve study, which sellers must provide.</li><li>Review the association budget, reserves and minutes for planned repairs.</li><li>Ask about any current or proposed special assessments, which can run into thousands of dollars per unit.</li><li>Check whether the building is approved for the financing you plan to use.</li></ul>\n<p>A local real estate attorney can review condo documents before your review period ends.</p>\n<h2>Getting around</h2>\n<p>Miami is largely car-dependent, but Metrorail links Brickell, Downtown and the airport, and the free Metromover loops through Downtown and Brickell. Brightline trains connect Miami with Fort Lauderdale, West Palm Beach and Orlando. Traffic on the main highways is heavy at peak times, so test your commute before you buy.</p>\n<h2>Monthly cost checklist</h2>\n<ul><li><strong>Mortgage principal and interest.</strong> Use the <a href=\"/calculators/mortgage\">mortgage calculator</a>.</li><li>Property tax after homestead.</li><li>Homeowners, windstorm and flood insurance.</li><li>Condo or HOA fees, and reserves for assessments.</li><li>Electricity, with heavy summer air conditioning use.</li></ul>\n<h2>Renting before you buy</h2>\n<p>If you are new to South Florida, renting for a season or a year can help you learn which neighborhoods fit your commute and lifestyle, and how flood risk, traffic and summer heat affect daily life. It also gives you time to understand insurance and condo rules before committing. Our <a href=\"/blog/renting/renters-rights-by-state\">renters' rights guide</a> explains Florida's deposit rules.</p>\n<h2>Buying as an investor or second-home owner</h2>\n<p>Non-homestead properties do not get the homestead exemption or the Save Our Homes cap. Their assessed value can rise by up to 5% a year for non-school taxes from 2027, down from 10% before. Many condo buildings and some cities restrict short-term rentals, so check the association rules and local ordinances before buying for rental income.</p>\n<h2>Next steps</h2>\n<p>Shortlist two or three neighborhoods, then check flood zones and insurance quotes for real listings before falling in love with a home. Compare Miami with other Sun Belt cities such as <a href=\"/top-usa-cities/atlanta\">Atlanta</a> and <a href=\"/top-usa-cities/charlotte\">Charlotte</a>, to see what the same budget buys.</p>\n<p>If this is your first purchase, our <a href=\"/blog/home-buying/first-time-homebuyer-guide-2026\">first-time home buyer guide</a> explains loans and down payments. Investors should check <a href=\"/blog/property-investing/real-estate-roi-strategies\">what a good rental return looks like</a> before buying a condo to let.</p>",
+    "faqs": [
+      {
+        "q": "What are the best neighborhoods to buy in Miami?",
+        "a": "It depends on lifestyle. Choose Brickell and Downtown for urban condos, Coral Gables and Coconut Grove for leafy single-family homes, and Kendall or Doral for more space for the money."
+      },
+      {
+        "q": "How much does the Florida homestead exemption save?",
+        "a": "For 2027 it takes up to $150,000 off the value used for non-school taxes if you were a permanent Florida resident by December 31, 2026. Newer residents start at up to $50,000. The school tax exemption is $25,000. The Save Our Homes cap then limits annual assessment increases."
+      },
+      {
+        "q": "Do I need flood insurance in Miami?",
+        "a": "It is required in high-risk FEMA zones with a federally backed mortgage, and many owners outside those zones buy it because standard policies exclude flood."
+      },
+      {
+        "q": "What should I check before buying a Miami condo?",
+        "a": "Ask for the milestone inspection and structural integrity reserve study, review the budget and reserves, and check for current or planned special assessments."
+      },
+      {
+        "q": "Why are insurance costs so high in Miami?",
+        "a": "Hurricane and windstorm risk drive premiums. A wind mitigation inspection can earn discounts, and comparing private insurers with Citizens can help."
+      },
+      {
+        "q": "Will my property tax be the same as the seller's?",
+        "a": "Probably not. The assessment resets to market value when a home sells, so your bill can be much higher than the seller's."
+      }
+    ]
   },
-
   {
-    slug: "us-housing-market-outlook-2026",
-    category: "property-market",
-    title: "US Housing Market Outlook: Where Prices, Sales and Rates Stand",
-    excerpt:
-      "The latest data on home sales, prices and inventory, why mortgage rates rose again, what the Fed's December decision means, regional differences, and what buyers and sellers should watch.",
-    metaTitle: "US Housing Market Outlook: Prices, Sales, Rates & What to Watch",
-    metaDescription:
-      "US housing market in December 2026: NAR sales and prices, inventory, mortgage rates above 7%, the Fed's rate hike, 2027 loan limits and what to watch.",
-    author: "HomiqueGuide Editorial Team",
-    date: "2025-10-15",
-    updated: "2026-12-15",
-    content: `
-<p>As of mid-December 2026, the US housing market has slowed sharply. Existing-home sales fell to an annual pace of 3.49 million in November, according to the National Association of Realtors, down 14.7% from a year earlier, while the national median price was essentially flat at $409,400. Mortgage rates above 7% are the main reason, and the Federal Reserve's rate increase on December 9 has added to the pressure.</p>
-<p>Rather than forecast prices, which nobody can do reliably in a shifting rate environment, this page sets out the latest data, what is driving it, and what to watch.</p>
-
-<h2>The latest numbers</h2>
-<table>
-  <thead><tr><th>Measure</th><th>Latest</th><th>Source</th></tr></thead>
-  <tbody>
-    <tr><td>Existing-home sales (Nov 2026)</td><td>3.49 million annual pace, −6.2% month over month, −14.7% year over year</td><td>NAR</td></tr>
-    <tr><td>Median existing-home price</td><td>$409,400, −0.1% year over year</td><td>NAR</td></tr>
-    <tr><td>Inventory</td><td>1.50 million homes, about 5.2 months' supply</td><td>NAR</td></tr>
-    <tr><td>30-year fixed rate (week of Dec 10)</td><td>7.23%, up from 6.22% a year earlier</td><td>Freddie Mac</td></tr>
-    <tr><td>Federal funds target</td><td>4.00%–4.25% from Dec 10</td><td>Federal Reserve</td></tr>
-  </tbody>
-</table>
-<p>November marked the second straight month of slightly lower prices compared with a year earlier, after October was revised to a 0.2% annual decline.</p>
-
-<h2>Regional differences</h2>
-<table>
-  <thead><tr><th>Region</th><th>Median price (Nov 2026)</th><th>Annual change</th></tr></thead>
-  <tbody>
-    <tr><td>Northeast</td><td>$521,000</td><td>+4.2%</td></tr>
-    <tr><td>Midwest</td><td>$318,200</td><td>+0.3%</td></tr>
-    <tr><td>South</td><td>$355,400</td><td>−1.2%</td></tr>
-    <tr><td>West</td><td>$607,600</td><td>−1.2%</td></tr>
-  </tbody>
-</table>
-<p>The Northeast, with limited new construction and tight inventory, continues to see price growth. Parts of the South and West, where building has been strong in recent years, are seeing softer prices. Local conditions can differ sharply even within a metro, so check our <a href="/top-usa-cities">city guides</a> and local data before making decisions.</p>
-
-<h2>Why rates rose again</h2>
-<p>The Federal Reserve raised its target range by a quarter point to 4.00%–4.25% at its December 8–9 meeting, and its projections pointed to further increases in 2027. Mortgage rates track longer-term Treasury yields more than the Fed's rate, but both reflect concern about inflation. Higher rates reduce what buyers can borrow: on a $400,000 loan, the difference between 6.22% and 7.23% is several hundred dollars a month.</p>
-<p>Our <a href="/blog/mortgages/mortgage-rates-explained">mortgage rates guide</a> explains how rates are set and how to compare fixed loans and ARMs.</p>
-
-<h2>Other factors shaping the market</h2>
-<ul>
-  <li><strong>Rate lock-in:</strong> many owners have mortgages well below current rates and are reluctant to sell, which limits the supply of existing homes.</li>
-  <li><strong>New construction:</strong> builders have used rate buydowns and incentives to sell homes, competing with existing listings in many Sun Belt markets.</li>
-  <li><strong>Insurance and taxes:</strong> rising homeowners insurance costs, especially in Florida, Texas and California, add to monthly costs.</li>
-  <li><strong>Loan limits:</strong> the 2027 conforming loan limit rises to $855,400, reflecting home value growth of 2.72% in FHFA's measure over the year to the third quarter.</li>
-  <li><strong>Tax changes:</strong> a higher SALT cap and renewed PMI deductibility help some homeowners who itemize. See our <a href="/blog/property-laws-taxes/property-tax-deductions-guide">deductions guide</a>.</li>
-</ul>
-
-<h2>What this means for buyers</h2>
-<ul>
-  <li>More inventory and fewer competing buyers mean more room to negotiate on price, repairs and seller concessions.</li>
-  <li>Ask sellers or builders about rate buydowns, which can lower your payment more than an equal price cut.</li>
-  <li>Budget at today's rate, not one you hope to refinance into.</li>
-  <li>Get pre-approved and compare several lenders; see our <a href="/blog/home-buying/first-time-homebuyer-guide-2026">first-time homebuyer guide</a>.</li>
-</ul>
-
-<h2>What this means for sellers</h2>
-<ul>
-  <li>Price from recent sales, not last year's peak listings.</li>
-  <li>Presentation matters more when buyers have choice; see <a href="/blog/home-selling/how-to-stage-home-for-sale">how to stage your home</a>.</li>
-  <li>Consider offering concessions toward closing costs or a rate buydown.</li>
-</ul>
-
-<h2>What this means for investors</h2>
-<p>Higher financing costs make positive cash flow harder to achieve with typical down payments. Run deals at current rates, and look at strategies such as house hacking or value-add projects. Our <a href="/blog/property-investing/real-estate-roi-strategies">ROI strategies guide</a> includes a worked example at today's rates.</p>
-
-<h2>Dates to watch</h2>
-<ul>
-  <li><strong>Every Thursday:</strong> Freddie Mac's weekly mortgage rate survey.</li>
-  <li><strong>January 12, 2027:</strong> NAR's existing-home sales report for December.</li>
-  <li><strong>January 26–27, 2027:</strong> next Federal Reserve meeting.</li>
-</ul>
-
-<h2>Rents and the rental market</h2>
-<p>A large wave of apartment completions in recent years, particularly in Sun Belt metros, has given renters more choice and encouraged concessions on new buildings. Higher mortgage rates also keep more households renting for longer. Compare current asking rents in your target area, and check our <a href="/blog/renting/renters-rights-by-state">renters' rights guide</a> for state rules.</p>
-
-<h2>How to read forecasts</h2>
-<p>Industry groups, lenders and economists publish annual forecasts for prices and sales, and they frequently disagree. Most depend heavily on assumptions about mortgage rates, which have moved unexpectedly in both directions in recent years. Treat forecasts as scenarios, and focus on what you can control: your budget, your time horizon, and the specific home and neighborhood you choose.</p>
-
-<h2>Local markets can differ sharply</h2>
-<p>National numbers combine very different local conditions. Some metros have months of inventory and falling prices, while others with limited building remain competitive. Look at local days on market, price reductions and months of supply for the area you care about; our guides to cities such as <a href="/top-usa-cities/denver">Denver</a>, <a href="/top-usa-cities/phoenix">Phoenix</a> and <a href="/top-usa-cities/nashville">Nashville</a> are a starting point.</p>
-
-<h2>Next steps</h2>
-<p>Base your decision on your own finances and plans rather than trying to time the market. Use the <a href="/calculators/affordability">affordability calculator</a> and <a href="/calculators/mortgage">mortgage calculator</a> to test your budget, and see our <a href="/advisor/buying">buying</a> and <a href="/advisor/selling">selling</a> advisors for step-by-step help.</p>
-`,
-    faqs: [
-      { q: "Are US home prices falling?", a: "Slightly at the national level. NAR's median existing-home price was $409,400 in November 2026, down 0.1% from a year earlier, though the Northeast was up 4.2%." },
-      { q: "Why are home sales so low?", a: "Mortgage rates above 7% have reduced affordability, and many owners with low-rate mortgages are reluctant to sell. Sales fell to a 3.49 million annual pace in November 2026." },
-      { q: "What did the Fed do in December 2026?", a: "It raised the federal funds target range by a quarter point to 4.00%–4.25% on December 9, 2026, and projected further increases in 2027." },
-      { q: "Is now a good time to buy a house?", a: "It depends on your finances and plans. Buyers have more inventory and negotiating power, but rates are high, so make sure you can afford the payment at today's rate." },
-      { q: "How much inventory is on the market?", a: "About 1.50 million existing homes in November 2026, roughly 5.2 months of supply at the current sales pace." },
-      { q: "What is the conforming loan limit for 2027?", a: "$855,400 for a one-unit home in most areas, up from $832,750, and up to $1,283,100 in high-cost areas." },
-    ],
+    "slug": "mortgage-rates-explained",
+    "category": "mortgages",
+    "title": "ARM vs Fixed-Rate Mortgage, How Rates Work and Which One Fits You",
+    "excerpt": "Compare 5/1, 7/6 and 10/6 ARMs with a 30-year fixed loan, see how caps limit your payment, and learn what moves mortgage rates and when points pay off.",
+    "metaTitle": "ARM vs Fixed-Rate Mortgage and How to Choose in 2027",
+    "metaDescription": "Compare fixed and adjustable-rate mortgages, see how 5/1, 7/6 and 10/6 ARMs work, what moves mortgage rates, and when points or refinancing make sense.",
+    "author": "HomiqueGuide Editorial Team",
+    "date": "2025-11-18",
+    "updated": "2027-01-01",
+    "content": "<p>A fixed-rate mortgage keeps the same interest rate until the loan is paid off. An adjustable-rate mortgage, or ARM, holds its rate for the first few years and then changes with the market. A fixed loan suits people who plan to stay. An ARM can suit people who expect to sell or refinance before the first change, and who could still pay if that plan fell through.</p>\n<p>Freddie Mac put the average 30-year fixed rate at 7.25% on December 31, 2026, up from 6.15% a year earlier. The 15-year average was 6.63%. Your own rate will depend on your credit, down payment and lender.</p>\n<h2>ARM vs fixed at a glance</h2>\n<table><thead><tr><th></th><th>Fixed rate</th><th>ARM</th></tr></thead><tbody>\n<tr><td>Starting rate</td><td>Usually higher</td><td>Usually lower, but not always</td></tr>\n<tr><td>Payment</td><td>Principal and interest never change</td><td>Changes after the fixed period</td></tr>\n<tr><td>If rates fall</td><td>You must refinance to benefit</td><td>Your rate may drop at the next reset</td></tr>\n<tr><td>Main risk</td><td>Paying more than you needed to</td><td>A much higher payment later</td></tr></tbody></table>\n<p>Taxes and insurance can still go up on both kinds of loan.</p>\n<h2>What 5/1, 7/6 and 10/6 ARM mean</h2>\n<p>The first number is how many years the rate is fixed. The second tells you how often it changes after that. A 1 means once a year, and a 6 means every six months.</p>\n<table><thead><tr><th>Loan</th><th>Rate is fixed for</th><th>Then changes</th><th>May suit</th></tr></thead><tbody>\n<tr><td>5/1 ARM</td><td>5 years</td><td>Every year</td><td>A short, definite stay</td></tr>\n<tr><td>5/6 ARM</td><td>5 years</td><td>Every 6 months</td><td>A short, definite stay</td></tr>\n<tr><td>7/6 ARM</td><td>7 years</td><td>Every 6 months</td><td>A starter home</td></tr>\n<tr><td>10/6 ARM</td><td>10 years</td><td>Every 6 months</td><td>A longer stay with a likely move</td></tr>\n<tr><td>30-year fixed</td><td>30 years</td><td>Never</td><td>A long or uncertain stay</td></tr></tbody></table>\n<h2>7/6 ARM vs 30-year fixed, with numbers</h2>\n<p>Take a $400,000 loan. Suppose a lender offers a 30-year fixed at 7.25% and a 7/6 ARM that starts at 6.25%. The ARM rate is an example, not a quote.</p>\n<table><thead><tr><th></th><th>30-year fixed at 7.25%</th><th>7/6 ARM starting at 6.25%</th></tr></thead><tbody>\n<tr><td>Payment in years 1 to 7</td><td>$2,729</td><td>$2,463</td></tr>\n<tr><td>Saving over 7 years</td><td></td><td>About $22,300</td></tr>\n<tr><td>Payment if the rate then goes to 7.25%</td><td>$2,729</td><td>About $2,685</td></tr>\n<tr><td>Payment if the rate hits a 5-point cap, 11.25%</td><td>$2,729</td><td>About $3,654</td></tr></tbody></table>\n<p>The last row is the one to think about. Could you pay about $1,190 more a month than you did in year seven? If not, the lower starting payment is not a safe reason to choose the ARM.</p>\n<h2>10-year ARM vs 30-year fixed</h2>\n<p>A 10/6 ARM gives you a decade of steady payments, which is longer than many people keep a loan. Lenders know this, so its starting rate is often closer to the fixed rate. If the gap is small, you take on the risk of later changes for little reward. Ask for both quotes on the same day and compare.</p>\n<h2>How ARM caps protect you</h2>\n<p>After the fixed period, your rate becomes an index plus a margin. The index is usually SOFR, and the margin is set in your contract. Caps limit each move and are written as three numbers, such as 5/1/5.</p>\n<ul><li>The first is the most the rate can change at the first reset</li><li>The second is the most it can change at each reset after that</li><li>The third is the most it can ever rise above your starting rate</li></ul>\n<p>Your Loan Estimate shows the highest payment possible. Read that line before you look at the starting payment.</p>\n<h2>30-year vs 15-year fixed</h2>\n<table><thead><tr><th>$400,000 loan</th><th>30-year at 7.25%</th><th>15-year at 6.63%</th></tr></thead><tbody>\n<tr><td>Monthly payment</td><td>$2,729</td><td>$3,513</td></tr><tr><td>Total interest</td><td>About $582,000</td><td>About $232,000</td></tr></tbody></table>\n<p>The shorter loan saves about $350,000 in interest but costs $784 more each month. Paying extra on a 30-year loan gives you part of that saving and lets you stop when money is tight. Test both in the <a href=\"/calculators/mortgage\">mortgage calculator</a>.</p>\n<h2>What moves mortgage rates?</h2>\n<p>The Federal Reserve does not set them. Mortgage rates mostly follow the 10-year Treasury yield, which reacts to inflation and the outlook for the economy. Lenders add a margin for cost and risk. Your credit score, down payment, loan type, property type and lock period then shape the rate you are offered.</p>\n<h2>Are points worth paying?</h2>\n<p>One point costs 1% of the loan, so $4,000 on $400,000. If it cut your rate from 7.25% to 7.00%, you would save about $68 a month and break even in roughly 59 months. It pays off only if you keep the loan longer than that. With an ARM, compare that date with the end of the fixed period.</p>\n<h2>How to get a better rate</h2>\n<ul><li>Pay down card balances and fix credit report errors before you apply</li><li>Get Loan Estimates from at least three lenders on the same day</li><li>Compare APR and fees as well as the rate</li><li>Pick a rate lock that covers your real closing date, since extensions can cost money</li></ul>\n<p>Loan size matters too. The 2027 conforming limit is $855,400 in most areas and up to $1,283,100 in high-cost ones. Above that you need a jumbo loan.</p>\n<h2>Which one should you choose?</h2>\n<p>Choose the fixed rate if you are not sure how long you will stay. Consider an ARM only when the starting rate is clearly lower, you have a good reason to expect a move, and the highest possible payment would still fit your budget. Do not count on refinancing, because nobody knows where rates or your income will be.</p>\n<p>Next, check your price range with the <a href=\"/calculators/affordability\">affordability calculator</a> and add up the <a href=\"/blog/mortgages/closing-costs-for-buyers\">closing costs</a>. Our <a href=\"/blog/home-buying/first-time-homebuyer-guide-2026\">first-time home buyer guide</a> covers the other steps, and the <a href=\"/blog/property-market/us-housing-market-outlook-2026\">US housing market outlook</a> looks at where rates may go. If you itemize, see what interest you can claim in our <a href=\"/blog/property-laws-taxes/property-tax-deductions-guide\">homeowner tax deductions guide</a>.</p>",
+    "faqs": [
+      {
+        "q": "What is the difference between an ARM and a fixed-rate mortgage?",
+        "a": "A fixed rate never changes. An ARM has a fixed rate for a set number of years, often 5, 7 or 10, and then adjusts with a market index within set caps."
+      },
+      {
+        "q": "Is a 7/6 ARM better than a 30-year fixed?",
+        "a": "It can be cheaper if its starting rate is clearly lower and you leave within seven years. If you stay longer, the payment could rise a lot, so check the highest possible payment first."
+      },
+      {
+        "q": "What does a 5/1 ARM mean?",
+        "a": "The rate is fixed for five years and then changes once a year. A 5/6 ARM also has five fixed years but changes every six months."
+      },
+      {
+        "q": "What is the average 30-year mortgage rate?",
+        "a": "Freddie Mac reported 7.25% on December 31, 2026. A year earlier it was 6.15%. The survey is updated every week."
+      },
+      {
+        "q": "Does the Fed set mortgage rates?",
+        "a": "No. They mainly follow the 10-year Treasury yield. Fed decisions affect them indirectly through inflation and expectations."
+      },
+      {
+        "q": "Can I refinance an ARM into a fixed loan?",
+        "a": "Yes, if you qualify at the time. You will pay closing costs again, and rates may be higher, so treat it as an option and not a plan you depend on."
+      }
+    ]
   },
+  {
+    "slug": "property-tax-deductions-guide",
+    "category": "property-laws-taxes",
+    "title": "Tax Deductions for Homeowners, What You Can Claim on a 2026 Return",
+    "excerpt": "Which homeowner costs you can deduct on a 2026 federal return, with the SALT cap, mortgage interest, PMI income limits, a worked example and the credits that have ended.",
+    "metaTitle": "Tax Deductions for Homeowners on 2026 Returns (SALT, PMI)",
+    "metaDescription": "Filing your 2026 tax return? See what homeowners can deduct, from property tax under the $40,400 SALT cap to mortgage interest and PMI, with one example.",
+    "author": "HomiqueGuide Editorial Team",
+    "date": "2025-11-01",
+    "updated": "2027-01-01",
+    "content": "<p>On a 2026 federal return, homeowners who itemize can deduct state and local taxes up to $40,400, interest on up to $750,000 of mortgage debt, and private mortgage insurance if their income is low enough. None of it helps unless your itemized total beats the standard deduction, which is $16,100 for single filers and $32,200 for married couples filing jointly.</p>\n<p>This is general information for the return you file in early 2027. Check the IRS instructions or ask a tax professional about your own case.</p>\n<h2>What homeowners can and cannot deduct</h2>\n<table><thead><tr><th>Cost</th><th>Deductible in 2026?</th><th>Main limit</th></tr></thead><tbody>\n<tr><td>Property tax</td><td>Yes, if you itemize</td><td>Part of the $40,400 SALT cap</td></tr>\n<tr><td>Mortgage interest</td><td>Yes, if you itemize</td><td>Up to $750,000 of debt</td></tr>\n<tr><td>Mortgage insurance</td><td>Yes, if you itemize</td><td>Shrinks above $100,000 of income</td></tr>\n<tr><td>Points on a purchase</td><td>Usually in the year you pay</td><td>IRS conditions apply</td></tr>\n<tr><td>HOA fees on your own home</td><td>No</td><td>Not a tax</td></tr>\n<tr><td>Homeowners insurance</td><td>No</td><td>Different rules for rentals</td></tr>\n<tr><td>Repairs and improvements</td><td>No</td><td>Improvements can cut tax when you sell</td></tr></tbody></table>\n<h2>Should you itemize?</h2>\n<p>You either itemize or take the standard deduction. Add up state and local taxes, mortgage interest, mortgage insurance, charitable gifts and large medical bills. Itemize only if the total is higher.</p>\n<table><thead><tr><th>Filing status</th><th>2026 standard deduction</th></tr></thead><tbody>\n<tr><td>Single, or married filing separately</td><td>$16,100</td></tr><tr><td>Head of household</td><td>$24,150</td></tr><tr><td>Married filing jointly</td><td>$32,200</td></tr></tbody></table>\n<p>People aged 65 or older, or who are blind, get a higher standard deduction.</p>\n<h2>Property tax and the SALT deduction</h2>\n<p>SALT stands for state and local taxes. It combines your property tax with either state income tax or sales tax. For 2026 the cap is $40,400, or $20,200 if you are married filing separately.</p>\n<ul><li>The cap starts to shrink once modified adjusted gross income passes $505,000, or $252,500 for married filing separately</li><li>It never drops below $10,000, or $5,000 for married filing separately</li><li>Under current law it rises 1% a year through 2029, then goes back to $10,000 in 2030</li></ul>\n<p>Deduct what was actually paid to the county during the year. If your lender pays from escrow, that is often less or more than the amount you put into the account. Trash fees and charges for new sidewalks do not count. The <a href=\"/calculators/property-tax\">property tax calculator</a> gives you an estimate for budgeting, but use your real bill for the return.</p>\n<h2>Mortgage interest</h2>\n<p>You can deduct interest on up to $750,000 of debt, or $375,000 if married filing separately, used to buy, build or substantially improve your main home and one second home. Loans from before December 16, 2017 generally keep the older $1 million limit.</p>\n<p>Interest on a home equity loan counts only when the money went into the home that secures the loan. Using it to pay off credit cards does not qualify. Points on a refinance are usually spread over the life of the loan.</p>\n<h2>Is PMI tax deductible in 2026?</h2>\n<p>Yes, for some people. Mortgage insurance premiums are deductible again from tax year 2026, and you must itemize. The catch is income. The deduction shrinks by 10% for each $1,000, or part of $1,000, of adjusted gross income above $100,000. It is gone once income passes $109,000. For married people filing separately, the reduction starts at $50,000.</p>\n<p>Premiums you paid in 2025 do not qualify. If you are close to 20% equity, it may be worth more to <a href=\"/blog/mortgages/how-to-get-rid-of-pmi\">get rid of PMI</a> than to deduct it.</p>\n<h2>A worked example</h2>\n<p>A married couple filing jointly has adjusted gross income of $150,000.</p>\n<table><thead><tr><th>Item</th><th>Paid</th><th>Deductible</th></tr></thead><tbody>\n<tr><td>Property tax</td><td>$9,000</td><td>$9,000</td></tr>\n<tr><td>State income tax</td><td>$8,000</td><td>$8,000</td></tr>\n<tr><td>Mortgage interest</td><td>$18,000</td><td>$18,000</td></tr>\n<tr><td>PMI</td><td>$1,200</td><td>$0, income is too high</td></tr>\n<tr><td>Gifts to charity</td><td>$2,000</td><td>$1,250</td></tr>\n<tr><td>Total</td><td></td><td>$36,250</td></tr></tbody></table>\n<p>The charity figure is lower because, from 2026, itemizers can deduct only the part of their gifts above 0.5% of adjusted gross income. Here that is $750. The total beats the $32,200 standard deduction by $4,050, so itemizing lowers their taxable income by that amount.</p>\n<h2>Energy credits that have ended</h2>\n<p>The federal credits for solar panels, heat pumps, insulation and similar work do not cover items installed after December 31, 2025. If you finished qualifying work in 2025 and missed the credit, ask about amending that year's return. State and utility rebates may still be open.</p>\n<h2>Tax breaks when you sell your home</h2>\n<p>You can usually exclude up to $250,000 of gain, or $500,000 for a married couple filing jointly, if you owned and lived in the home for at least two of the five years before the sale. Keep receipts for big improvements such as a new roof, since they raise your cost basis and lower the taxable gain.</p>\n<h2>Relief on the property tax bill itself</h2>\n<p>Many states and counties offer homestead exemptions, limits on yearly assessment increases, and reductions for seniors or disabled veterans. These cut the bill whether or not you itemize. Most need an application, so look up the deadline at your county assessor.</p>\n<h2>Records to gather before you file</h2>\n<ul><li>Form 1098 from your lender, which shows interest and mortgage insurance</li><li>County property tax receipts</li><li>Your closing disclosure if you bought or refinanced in 2026</li><li>Receipts for gifts and home improvements</li></ul>\n<h2>Next steps</h2>\n<p>If you are comparing loans, our guide to <a href=\"/blog/mortgages/mortgage-rates-explained\">ARM and fixed-rate mortgages</a> shows how the rate affects interest. Landlords follow other rules, covered in our <a href=\"/blog/property-investing/real-estate-roi-strategies\">real estate ROI guide</a>. Planning a first purchase? Read the <a href=\"/blog/home-buying/first-time-homebuyer-guide-2026\">first-time home buyer guide</a> and check your range with the <a href=\"/calculators/affordability\">affordability calculator</a>.</p>",
+    "faqs": [
+      {
+        "q": "What tax deductions can homeowners claim for 2026?",
+        "a": "If you itemize, you can claim state and local taxes including property tax up to $40,400, mortgage interest on up to $750,000 of debt, and mortgage insurance if your income is under the limit."
+      },
+      {
+        "q": "What is the property tax deduction limit for 2026?",
+        "a": "Property tax shares the $40,400 SALT cap with state income or sales tax. The cap is $20,200 if you are married filing separately, and it shrinks above $505,000 of income."
+      },
+      {
+        "q": "Is PMI tax deductible in 2026?",
+        "a": "Yes, if you itemize and your adjusted gross income is low enough. The deduction shrinks above $100,000 and is gone once income passes $109,000."
+      },
+      {
+        "q": "Are HOA fees tax deductible?",
+        "a": "Not for the home you live in. Landlords can usually deduct them as a rental expense."
+      },
+      {
+        "q": "Can I deduct property tax if I take the standard deduction?",
+        "a": "No. Property tax is an itemized deduction on the federal return, so you have to choose one route or the other."
+      },
+      {
+        "q": "Can I still claim a credit for solar panels or a heat pump?",
+        "a": "Not on the federal return for items installed after December 31, 2025. Check for state and utility rebates."
+      }
+    ]
+  },
+  {
+    "slug": "us-housing-market-outlook-2026",
+    "category": "property-market",
+    "title": "Housing Market Predictions 2027, Home Prices, Rates and Sales",
+    "excerpt": "What NAR, Realtor.com, Fannie Mae, Goldman Sachs and others expect for home prices, mortgage rates and sales in 2027, where the market stands now and what to do.",
+    "metaTitle": "Housing Market Predictions 2027 for Prices, Rates, Sales",
+    "metaDescription": "What will the US housing market do in 2027? Compare forecasts for home prices, mortgage rates and sales, and see what they mean for buyers and sellers.",
+    "author": "HomiqueGuide Editorial Team",
+    "date": "2025-10-15",
+    "updated": "2027-01-01",
+    "content": "<p>Most forecasters expect a flat US housing market in 2027. National home prices are seen rising by about 0% to 1.2%, mortgage rates staying close to 7%, and sales remaining near their lowest level in about 30 years. None of the forecasts we found predicts a national crash, though some cities are expected to fall.</p>\n<h2>2027 housing market predictions compared</h2>\n<table><thead><tr><th>Forecaster</th><th>Home prices</th><th>Existing-home sales</th><th>30-year mortgage rate</th></tr></thead><tbody><tr><td>National Association of Realtors, December 16</td><td>Flat</td><td>Flat</td><td>6.8% average</td></tr><tr><td>Realtor.com, December 2</td><td>Up 1.2%</td><td>3.89 million, down 2.9%</td><td>6.9% average</td></tr><tr><td>Fannie Mae, November 12</td><td>Up 0.6%</td><td>3.989 million, down 0.4%</td><td>7.2% average</td></tr><tr><td>Goldman Sachs, October 30</td><td>Up 0.8%</td><td>3.9 million</td><td>6.4%</td></tr><tr><td>Zillow, December</td><td>Up 0.5% by November 2027</td><td>Not listed here</td><td>Not listed here</td></tr><tr><td>Mortgage Bankers Association, October</td><td>Not listed here</td><td>Not listed here</td><td>7.1% to 7.2%</td></tr></tbody></table>\n<p>We checked these on January 2, 2027. Each group measures prices its own way, so small differences mean little. Forecasts also miss. In early 2026 the Realtors' group expected sales to jump 14%, and sales ended up near a 30-year low.</p>\n<h2>Where does the market stand now?</h2>\n<table><thead><tr><th>Measure</th><th>Latest figure</th><th>Change in a year</th></tr></thead><tbody><tr><td>Existing-home sales, November 2026</td><td>3.49 million a year</td><td>Down 14.7%</td></tr><tr><td>Median existing-home price</td><td>$409,400</td><td>Down 0.1%</td></tr><tr><td>Homes for sale</td><td>1.50 million, or 5.2 months of supply</td><td></td></tr><tr><td>30-year fixed rate, December 31</td><td>7.25%</td><td>Up from 6.15%</td></tr><tr><td>Federal Reserve target rate</td><td>4.00% to 4.25%</td><td></td></tr></tbody></table>\n<p>Sales, prices and supply are from the National Association of Realtors. The mortgage rate is from Freddie Mac.</p>\n<h3>Prices by region</h3>\n<table><thead><tr><th>Region</th><th>Median price, November 2026</th><th>Change in a year</th></tr></thead><tbody><tr><td>Northeast</td><td>$521,000</td><td>Up 4.2%</td></tr><tr><td>Midwest</td><td>$318,200</td><td>Up 0.3%</td></tr><tr><td>South</td><td>$355,400</td><td>Down 1.2%</td></tr><tr><td>West</td><td>$607,600</td><td>Down 1.2%</td></tr></tbody></table>\n<h2>Will home prices drop in 2027?</h2>\n<p>Nationally, a small move either way is the most likely result. Realtor.com expects inflation of 2.9%, so a 1.2% rise would still be a fall in real terms.</p>\n<p>Cities will differ far more than the average. Zillow expects some of the largest declines in Austin and some of the largest gains in Syracuse. If you are weighing up Texas, our <a href=\"/blog/cost-of-living/cost-of-living-austin-vs-dallas\">Austin and Dallas comparison</a> shows how far Austin prices have already come down.</p>\n<h2>Will mortgage rates go down in 2027?</h2>\n<p>A little, if most forecasters are right. This is what each rate costs on a $400,000 loan over 30 years.</p>\n<table><thead><tr><th>Rate</th><th>Principal and interest a month</th></tr></thead><tbody><tr><td>7.25%, the average on December 31</td><td>$2,729</td></tr><tr><td>6.9%, Realtor.com's 2027 average</td><td>$2,634</td></tr><tr><td>6.4%, Goldman Sachs</td><td>$2,502</td></tr></tbody></table>\n<p>The Federal Reserve raised its rate in December 2026 and pointed to further increases, so a quick drop is not something to plan around. Our guide to <a href=\"/blog/mortgages/mortgage-rates-explained\">what moves mortgage rates</a> explains why they do not simply follow the Fed.</p>\n<h2>Will the housing market crash?</h2>\n<p>None of the forecasts above expects it. Many owners have low fixed rates and little reason to sell cheaply, which keeps supply down. Realtor.com sees supply reaching 4.8 months in 2027, which it calls balanced. Six months or more usually marks a buyer's market.</p>\n<p>A local fall is still possible, mainly where many homes were built in recent years. A job loss or a forced sale would hurt far more than a flat national average, so keep a repair and emergency fund.</p>\n<h2>What it means for you</h2>\n<h3>If you are buying</h3>\n<ul><li>Ask for repairs, a credit toward <a href=\"/blog/mortgages/closing-costs-for-buyers\">closing costs</a> or a rate buydown. Sellers have more reason to agree.</li><li>Budget at today's rate and treat a refinance as a bonus.</li><li>Compare at least three lenders, because a small rate gap is worth thousands.</li></ul>\n<p>New to this? Start with the loan types and 2027 limits in the <a href=\"/blog/home-buying/first-time-homebuyer-guide-2026\">first-time home buyer guide</a>.</p>\n<h3>If you are selling</h3>\n<ul><li>Price from sales in the last 60 to 90 days.</li><li>Make the home look its best, because buyers have choice. Our tips on <a href=\"/blog/home-selling/how-to-stage-home-for-sale\">staging a home</a> start with the cheap fixes.</li><li>Decide in advance how much you would give toward the buyer's costs.</li></ul>\n<h3>If you are investing</h3>\n<p>Few deals make money each month at 7% with a small down payment. Run the numbers at today's rate and read our <a href=\"/blog/property-investing/real-estate-roi-strategies\">real estate ROI strategies</a> for ways to improve the return.</p>\n<h2>Should you buy now or wait?</h2>\n<p>Buy if the payment fits, your job is steady and you plan to stay at least five years. Wait if you would have to empty your savings. Since prices are expected to stay flat, there is little reason to rush. You can check your range with the <a href=\"/calculators/affordability\">affordability calculator</a>.</p>\n<h2>Dates to watch</h2>\n<table><thead><tr><th>Date</th><th>What happens</th></tr></thead><tbody><tr><td>Every Thursday</td><td>Freddie Mac's weekly mortgage rate</td></tr><tr><td>January 12, 2027</td><td>Existing-home sales for December</td></tr><tr><td>January 26 and 27, 2027</td><td>Federal Reserve meeting</td></tr></tbody></table>",
+    "faqs": [
+      {
+        "q": "Will house prices go down in 2027?",
+        "a": "Most forecasters expect national prices to stay flat or rise by up to 1.2%. Some cities, especially in the South and West, may see falls."
+      },
+      {
+        "q": "What will mortgage rates be in 2027?",
+        "a": "Forecasts range from 6.4% to 7.2%, and most are close to 7%. The average was 7.25% on December 31, 2026."
+      },
+      {
+        "q": "Is the housing market going to crash in 2027?",
+        "a": "None of the major forecasts we checked expects a national crash. Limited supply and owners with low fixed rates make a sharp fall less likely."
+      },
+      {
+        "q": "Is 2027 a good time to buy a house?",
+        "a": "It can be if the payment works at today's rate and you plan to stay for several years. Buyers have more homes to choose from and more room to negotiate."
+      },
+      {
+        "q": "How many homes will sell in 2027?",
+        "a": "Realtor.com expects 3.89 million existing homes and Fannie Mae about 3.99 million. Both are close to the lowest levels since 1995."
+      },
+      {
+        "q": "Are US home prices falling now?",
+        "a": "Slightly. The national median was $409,400 in November 2026, down 0.1% from a year earlier, while the Northeast rose 4.2%."
+      }
+    ]
+  }
 ];

@@ -1,457 +1,297 @@
-// US blog posts, part A. Rewritten December 2026 against current rules and data.
+// US blog posts, part A. A spare copy of the live posts, taken on 2 January 2027 and
+// shown only when the API has never answered. Edit posts in the admin panel, not here.
 
 export const usPostsA = [
   {
-    slug: "first-time-homebuyer-guide-2026",
-    category: "home-buying",
-    title: "The Complete First-Time Homebuyer Guide: Loans, Costs and Steps",
-    excerpt:
-      "How much you need for a down payment, which loan fits you (conventional, FHA, VA or USDA), what closing really costs, and each step from pre-approval to closing day.",
-    metaTitle: "First-Time Homebuyer Guide (2026): Loans, Down Payment & Steps",
-    metaDescription:
-      "US first-time homebuyer guide: down payments from 0% to 20%, FHA vs conventional, PMI, closing costs, buyer agent agreements and current mortgage rates.",
-    author: "HomiqueGuide Editorial Team",
-    date: "2026-03-15",
-    updated: "2026-12-15",
-    content: `
-<p>You do not need 20% down to buy your first home in the US. Conventional loans start at 3% down, FHA loans at 3.5% with a credit score of 580 or higher, and VA and USDA loans can require nothing down for eligible buyers. What you do need is a budget that covers the monthly payment at today's rates, plus cash for closing costs and reserves.</p>
-<p>Rates matter more than usual right now. Freddie Mac's survey put the average 30-year fixed rate at 7.23% in the week of December 10, 2026, up from 6.22% a year earlier, after the Federal Reserve raised its policy rate to 4.00%–4.25%. This guide shows how to plan around that.</p>
-
-<h2>Step 1: Work out what you can afford</h2>
-<p>Lenders look at your debt-to-income ratio (DTI): your monthly debt payments, including the new mortgage, divided by your gross monthly income. Many conventional loans allow a DTI up to about 45%, and some programs go higher with strong compensating factors. A comfortable budget is usually lower than the maximum a lender approves.</p>
-<p>Your monthly housing cost is more than principal and interest. It also includes:</p>
-<ul>
-  <li><strong>Property taxes</strong>, which vary enormously by state and county.</li>
-  <li><strong>Homeowners insurance</strong>, which has risen sharply in some states.</li>
-  <li><strong>Mortgage insurance</strong> if you put down less than 20%.</li>
-  <li><strong>HOA dues</strong> for condos and many newer communities.</li>
-</ul>
-<p>At 7.23%, a $400,000 loan over 30 years costs about $2,723 a month in principal and interest alone. Use our <a href="/calculators/affordability">affordability calculator</a> to find a price range, then the <a href="/calculators/mortgage">mortgage calculator</a> and <a href="/calculators/property-tax">property tax calculator</a> to check the full payment.</p>
-
-<h2>Step 2: Choose the right loan type</h2>
-<table>
-  <thead><tr><th>Loan</th><th>Minimum down</th><th>Best for</th><th>Watch out for</th></tr></thead>
-  <tbody>
-    <tr><td>Conventional</td><td>3% (first-time programs)</td><td>Good credit, steady income</td><td>PMI below 20% down</td></tr>
-    <tr><td>FHA</td><td>3.5% with 580+ score</td><td>Lower scores or higher DTI</td><td>Upfront and annual mortgage insurance</td></tr>
-    <tr><td>VA</td><td>0%</td><td>Eligible veterans and service members</td><td>Funding fee unless exempt</td></tr>
-    <tr><td>USDA</td><td>0%</td><td>Eligible rural and suburban areas, income limits</td><td>Location and income rules</td></tr>
-  </tbody>
-</table>
-<p>For 2027, the conforming loan limit for a one-unit home rises to $855,400 in most of the country, and up to $1,283,100 in high-cost areas. Loans above those limits are jumbo loans with stricter requirements.</p>
-
-<h3>Mortgage insurance explained</h3>
-<p>On a conventional loan with less than 20% down, you pay private mortgage insurance (PMI). You can ask to cancel it when your balance reaches 80% of the home's original value, and it ends automatically at 78% if you are current on payments. FHA mortgage insurance works differently and often lasts for the life of the loan unless you put down at least 10%.</p>
-<p>From tax year 2026, mortgage insurance premiums are deductible again for homeowners who itemize. Our <a href="/blog/property-laws-taxes/property-tax-deductions-guide">homeowner tax deductions guide</a> explains the rules.</p>
-
-<h2>Step 3: Save for more than the down payment</h2>
-<p>Plan for three separate pots:</p>
-<ul>
-  <li><strong>Down payment</strong>, from 0% to 20% depending on the loan.</li>
-  <li><strong>Closing costs</strong>, commonly estimated at 2% to 5% of the purchase price: lender fees, title insurance, appraisal, prepaid taxes and insurance. See the full list of <a href="/blog/mortgages/closing-costs-for-buyers">closing costs for buyers</a>.</li>
-  <li><strong>Reserves</strong> for repairs and emergencies after you move in.</li>
-</ul>
-<p>Ask your state housing finance agency about down payment assistance. Many programs offer grants or forgivable loans to first-time buyers, often defined as anyone who has not owned a home in the past three years. Gifts from family are usually allowed with a signed gift letter.</p>
-
-<h2>Step 4: Get pre-approved and compare lenders</h2>
-<p>A pre-approval involves a credit check and verification of income and assets, which makes your offer credible. Get Loan Estimates from at least three lenders on the same day so you can compare rates, points and fees on a standard form. Small differences in rate add up to thousands of dollars over the life of a loan. Our <a href="/blog/mortgages/mortgage-rates-explained">guide to mortgage rates</a> explains fixed rates, ARMs and points.</p>
-
-<h2>Step 5: Sign a buyer agreement and start touring</h2>
-<p>Since August 2024, agents working with buyers must have a written agreement with you before touring a home. It sets out what the agent will be paid and how. Read it carefully: compensation is negotiable, and you can ask whether the seller will contribute toward it as part of your offer. Read more about <a href="/blog/home-buying/who-pays-buyer-agent-commission">who pays the buyer's agent commission</a>.</p>
-
-<h2>Step 6: Make an offer and protect yourself</h2>
-<p>A typical offer includes the price, earnest money deposit, closing date and contingencies. The three most important contingencies are:</p>
-<ul>
-  <li><strong>Inspection</strong>, so you can negotiate repairs or walk away if serious problems are found.</li>
-  <li><strong>Appraisal</strong>, in case the home values below the price.</li>
-  <li><strong>Financing</strong>, in case your loan falls through.</li>
-</ul>
-<p>Waiving contingencies can make an offer stronger, but it puts your <a href="/blog/home-buying/what-is-earnest-money">earnest money</a> at risk. In a slower market, sellers are often more willing to accept them.</p>
-
-<h2>Step 7: From contract to closing</h2>
-<ol>
-  <li>Book a home inspection quickly; specialist checks (roof, sewer line, radon) as needed. Take our <a href="/blog/home-buying/home-inspection-checklist">home inspection checklist</a> with you.</li>
-  <li>Lock your rate once you are under contract, if you have not already.</li>
-  <li>Avoid new credit, job changes or large unexplained deposits until closing.</li>
-  <li>Review your Closing Disclosure, which you must receive at least three business days before closing.</li>
-  <li>Do a final walkthrough, then sign and collect the keys.</li>
-</ol>
-
-<h2>Common first-time buyer mistakes</h2>
-<ul>
-  <li>Budgeting for principal and interest but not taxes, insurance and HOA dues.</li>
-  <li>Using all savings for the down payment and leaving no repair fund.</li>
-  <li>Getting only one lender quote.</li>
-  <li>Skipping the inspection to win a bidding war.</li>
-</ul>
-
-<h2>Should you wait for rates to fall?</h2>
-<p>Nobody can reliably predict mortgage rates, and the Fed's December 2026 projections pointed to further increases rather than cuts. Waiting has costs too: rent continues, and prices or competition may rise if rates fall and more buyers return. A practical approach is to buy only when the payment works at today's rate, with a cushion. If rates later fall significantly, refinancing may lower your payment, but never plan a purchase around a refinance you cannot guarantee.</p>
-
-<h2>Where to go next</h2>
-<p>Compare where your budget goes furthest in our <a href="/top-usa-cities">top US cities</a> guides, and follow the full process in our <a href="/advisor/buying">home buying advisor</a>. If you are weighing a move between metros, see <a href="/blog/cost-of-living/cost-of-living-austin-vs-dallas">Austin vs Dallas cost of living</a> for a practical comparison method.</p>
-`,
-    faqs: [
-      { q: "How much do I need for a down payment on my first home?", a: "As little as 3% on a conventional first-time buyer program, 3.5% on an FHA loan with a 580+ credit score, or 0% on VA and USDA loans for eligible buyers." },
-      { q: "What credit score do I need to buy a house?", a: "FHA loans allow 3.5% down with a score of 580 or higher. Conventional loans typically need at least 620, and better scores get better rates." },
-      { q: "How much are closing costs for a first-time buyer?", a: "Commonly 2% to 5% of the purchase price, covering lender fees, title insurance, appraisal and prepaid taxes and insurance. Your Loan Estimate shows the details." },
-      { q: "When can I stop paying PMI?", a: "On a conventional loan you can request cancellation at 80% of the home's original value, and it ends automatically at 78% if your payments are current." },
-      { q: "Do I have to sign an agreement with a buyer's agent?", a: "Yes. Since August 2024, agents must have a written agreement with you before touring homes. Compensation is negotiable." },
-      { q: "What are mortgage rates for first-time buyers right now?", a: "Freddie Mac's 30-year fixed average was 7.23% in the week of December 10, 2026. Your rate depends on credit, down payment and loan type, so compare several lenders." },
-    ],
+    "slug": "closing-costs-for-buyers",
+    "category": "mortgages",
+    "title": "Closing Costs for Buyers, How Much You Pay and How to Save",
+    "excerpt": "How much closing costs are for buyers, what each fee is for, which ones can rise before closing, and practical ways to bring less cash to the table.",
+    "metaTitle": "Closing Costs for Buyers, Average Amounts and How to Save",
+    "metaDescription": "How much are closing costs for buyers? See the usual 2% to 5% range, every fee on the list, which ones can change, and practical ways to pay less at closing.",
+    "author": "HomiqueGuide",
+    "date": "2027-01-01",
+    "updated": "2027-01-01",
+    "content": "<p>Closing costs for buyers are usually 2% to 5% of the purchase price, according to Freddie Mac, on top of your down payment. On a $400,000 home that is $8,000 to $20,000. Your state, your lender and how much tax and insurance you prepay decide where you land in that range.</p>\n<h2>How much are closing costs on your price?</h2>\n<table><thead><tr><th>Home price</th><th>At 2%</th><th>At 3%</th><th>At 5%</th></tr></thead><tbody><tr><td>$250,000</td><td>$5,000</td><td>$7,500</td><td>$12,500</td></tr><tr><td>$400,000</td><td>$8,000</td><td>$12,000</td><td>$20,000</td></tr><tr><td>$600,000</td><td>$12,000</td><td>$18,000</td><td>$30,000</td></tr></tbody></table>\n<p>These are examples worked out from the range, not quotes. Your Loan Estimate gives the real figure for your loan and location.</p>\n<p>Say you buy at $400,000 with 10% down and your costs come to 3%. You need $40,000 plus $12,000, or $52,000. If you already paid $6,000 in <a href=\"/blog/home-buying/what-is-earnest-money\">earnest money</a>, you bring about $46,000 to closing.</p>\n<h2>What is included in closing costs?</h2>\n<table><thead><tr><th>Group</th><th>Typical items</th><th>Can you shop for it?</th></tr></thead><tbody><tr><td>Lender charges</td><td>Origination, underwriting, points</td><td>Yes, by comparing lenders</td></tr><tr><td>Third-party services</td><td>Appraisal, credit report, title search, lender's title insurance, settlement fee</td><td>Some of them</td></tr><tr><td>Government charges</td><td>Recording fees, transfer taxes</td><td>No</td></tr><tr><td>Prepaid costs</td><td>Interest to month end, first year of homeowners insurance</td><td>Insurance, yes</td></tr><tr><td>Escrow deposit</td><td>Starting balance for tax and insurance bills</td><td>No</td></tr><tr><td>Optional items</td><td>Home inspection, owner's title insurance</td><td>Yes</td></tr></tbody></table>\n<p>Prepaid costs and the escrow deposit are bills you would owe anyway. Keep them apart when you compare lenders, or the cheapest quote may just be the one with a low insurance guess.</p>\n<p>Your agent's fee can also land on your side of the table, depending on your contract. It is worth knowing <a href=\"/blog/home-buying/who-pays-buyer-agent-commission\">who pays the buyer's agent</a> before you write an offer.</p>\n<h2>Where do you find your real number?</h2>\n<ul><li><strong>Loan Estimate.</strong> A three-page form with the rate, payment and expected costs. Ask several lenders for one on the same day, for the same loan type and amount.</li><li><strong>Closing Disclosure.</strong> A five-page form with the final figures. You must get it at least three business days before closing.</li></ul>\n<p>Put page 2 of both forms side by side. Check the lender charges first, then look at cash to close, which is the amount you need to bring.</p>\n<h2>Which closing costs can go up?</h2>\n<table><thead><tr><th>Limit</th><th>Examples</th></tr></thead><tbody><tr><td>Cannot go up</td><td>Lender and broker fees, transfer taxes, services you were not allowed to shop for</td></tr><tr><td>Up to 10% in total</td><td>Recording fees, services from the lender's written list</td></tr><tr><td>No limit</td><td>Prepaid interest, insurance, first escrow deposit, providers you found yourself</td></tr></tbody></table>\n<p>A new down payment, a different loan type or an appraisal surprise can reset these limits. If a fee went past its limit without such a change, you are due a refund of the extra amount. Ask the lender to explain it in writing before you sign.</p>\n<h2>Who pays closing costs, the buyer or the seller?</h2>\n<p>Buyers usually pay the costs tied to their purchase and loan. You can ask the seller for a credit, and in a slow market more sellers say yes. Your loan program limits how much they can give, so check with the lender first.</p>\n<p>A credit has a price. Sellers often want a higher offer in return, which means you pay the cost through the loan over many years.</p>\n<h2>How can you lower your closing costs?</h2>\n<ul><li>Collect at least three Loan Estimates and ask your favorite lender to match the best one.</li><li>Shop for title and settlement services. The Loan Estimate lists what you may shop for.</li><li>Get homeowners insurance quotes early, since they vary a lot for the same house.</li><li>Ask what each small fee is for and whether it can be removed.</li><li>Look at state and city assistance. Some programs cover closing costs as well as the down payment.</li></ul>\n<p>First-time buyers have the most options here, and our <a href=\"/blog/home-buying/first-time-homebuyer-guide-2026\">first-time home buyer guide</a> explains where to find them.</p>\n<h2>Are points or a no closing cost loan worth it?</h2>\n<p>Points are cash you pay now for a lower rate. A lender credit does the opposite, with lower costs today and a higher rate for as long as you keep the loan.</p>\n<p>Divide the upfront cost by the monthly saving. If points cost $3,000 and save $60 a month, you break even after 50 months. They only make sense if you expect to keep the loan longer than that. The guide to <a href=\"/blog/mortgages/mortgage-rates-explained\">how mortgage rates work</a> goes further into points, and the <a href=\"/calculators/mortgage\">mortgage calculator</a> shows the payment at each rate.</p>\n<h2>What to do in the last week</h2>\n<ol><li>Read the Closing Disclosure the day it arrives. Check your name, loan amount, rate and cash to close.</li><li>Do not open new credit or change jobs without calling your lender.</li><li>Confirm wire instructions by phone, using a number you already had. Scammers send emails with changed bank details.</li><li>Walk through the home before you sign.</li></ol>",
+    "faqs": [
+      {
+        "q": "How much are closing costs on a $300,000 house?",
+        "a": "About $6,000 to $15,000, using the usual 2% to 5% range. Your Loan Estimate gives a figure for your own loan."
+      },
+      {
+        "q": "How much are closing costs on a $400,000 house?",
+        "a": "About $8,000 to $20,000 for the buyer, plus the down payment."
+      },
+      {
+        "q": "Are closing costs the same as cash to close?",
+        "a": "No. Cash to close is the full amount you bring. It adds your down payment and takes off your earnest money and any credits."
+      },
+      {
+        "q": "Can closing costs be added to the mortgage?",
+        "a": "In effect, sometimes. You can take a lender credit with a higher rate, or a seller credit with a higher price. You then pay over time with interest."
+      },
+      {
+        "q": "Do you need owner's title insurance?",
+        "a": "It is optional. The lender's policy protects only the lender. An owner's policy protects you if someone claims an earlier right to the home."
+      },
+      {
+        "q": "When do you pay closing costs?",
+        "a": "Most are due at closing. The appraisal, credit report and home inspection are often paid earlier."
+      }
+    ]
   },
-
   {
-    slug: "how-to-stage-home-for-sale",
-    category: "home-selling",
-    title: "How to Stage Your Home for a Faster Sale: Room-by-Room Guide",
-    excerpt:
-      "Practical staging steps that help buyers picture themselves in your home: decluttering, lighting, the rooms that matter most, curb appeal, listing photos and when to hire a pro.",
-    metaTitle: "How to Stage a Home to Sell: Room-by-Room Checklist",
-    metaDescription:
-      "Stage your home for a faster sale: declutter, focus on the living room, primary bedroom and kitchen, boost curb appeal, and prepare for listing photos.",
-    author: "HomiqueGuide Editorial Team",
-    date: "2026-02-28",
-    updated: "2026-12-15",
-    content: `
-<p>Home staging means preparing and arranging your home so buyers can easily picture living there. The basics cost little: clear clutter, remove personal items, clean thoroughly, brighten every room, and arrange furniture to show off space. Focus first on the living room, primary bedroom and kitchen, and on the front of the house, because those shape both the listing photos and first impressions.</p>
-<p>Staging matters more when buyers have choices. With existing-home sales at a 3.49 million annual pace in November 2026, according to the National Association of Realtors, and inventory at about 5.2 months of supply, many buyers can afford to be selective.</p>
-
-<h2>Why staging works</h2>
-<p>Most buyers first see your home online. The photos decide whether they book a showing, and the showing decides whether they make an offer. Staging helps on both fronts: it makes rooms photograph well and lets buyers focus on the space instead of your belongings.</p>
-<p>NAR's surveys of agents have consistently found that staging makes it easier for buyers to visualize a property as their future home, and that the living room, primary bedroom and kitchen are the most important rooms to stage. Staging does not fix a price that is too high, but it helps a well-priced home stand out.</p>
-
-<h2>Start with the basics in every room</h2>
-<ul>
-  <li><strong>Declutter:</strong> aim to remove about a third of what is on shelves, counters and closets. Rent a storage unit if needed.</li>
-  <li><strong>Depersonalize:</strong> take down family photos, collections and anything with strong personal or political themes.</li>
-  <li><strong>Deep clean:</strong> windows, grout, baseboards, light fixtures and appliances. Clean smells better than any air freshener.</li>
-  <li><strong>Fix the small things:</strong> loose handles, dripping taps, scuffed walls and burnt-out bulbs.</li>
-  <li><strong>Neutralize:</strong> repaint bold walls in light, neutral colors so rooms look larger and brighter.</li>
-</ul>
-
-<h2>Room by room</h2>
-<h3>Living room</h3>
-<p>Pull furniture away from the walls to create a conversation area and clear walkways. Remove extra chairs and side tables. Add a rug to anchor the space, a couple of cushions, and a plant. Open curtains fully and use warm, consistent bulbs.</p>
-<h3>Kitchen</h3>
-<p>Clear counters except for one or two items, such as a bowl of fruit. Empty and tidy the inside of cabinets and the pantry, because buyers open them. Consider updating cabinet hardware or a dated light fixture; small changes here are noticed.</p>
-<h3>Primary bedroom</h3>
-<p>Make it calm: crisp neutral bedding, matching bedside lamps, and nothing stored under the bed or on top of dressers. Half-empty closets look larger and suggest plenty of storage.</p>
-<h3>Bathrooms</h3>
-<p>Use fresh white towels, replace worn shower curtains and bath mats, clean or re-caulk around the tub, and put away all toiletries.</p>
-<h3>Spare rooms</h3>
-<p>Give every room a clear purpose. A cluttered spare room should become a simple bedroom or home office, since remote work keeps a dedicated workspace high on many buyers' lists.</p>
-
-<h2>Curb appeal</h2>
-<p>The front of the house is the first listing photo and the first thing buyers see in person. Mow and edge the lawn, trim shrubs, add fresh mulch, power-wash paths and siding, and clean or repaint the front door. New house numbers, a mailbox or a pair of planters can make a big difference for very little money.</p>
-
-<h2>Prepare for listing photos</h2>
-<ul>
-  <li>Hire a professional real estate photographer if your agent does not include one.</li>
-  <li>Turn on every light and open all blinds before the shoot.</li>
-  <li>Hide cars, bins, cables, pet bowls and toiletries.</li>
-  <li>Ask about a floor plan and video tour, which help buyers shortlist homes online.</li>
-</ul>
-
-<h2>Professional staging, DIY or virtual?</h2>
-<table>
-  <thead><tr><th>Option</th><th>Best for</th><th>Keep in mind</th></tr></thead>
-  <tbody>
-    <tr><td>DIY staging</td><td>Occupied homes in good condition</td><td>Be ruthless about decluttering</td></tr>
-    <tr><td>Consultation only</td><td>Sellers wanting expert advice</td><td>You do the work, a stager directs it</td></tr>
-    <tr><td>Full professional staging</td><td>Vacant or higher-priced homes</td><td>Furniture rental is usually monthly</td></tr>
-    <tr><td>Virtual staging</td><td>Vacant homes on a budget</td><td>Must be clearly labeled; buyers see empty rooms in person</td></tr>
-  </tbody>
-</table>
-<p>Many MLSs require virtually staged photos to be disclosed, and you should never use editing to hide defects. Include an unstaged photo of each staged room if your MLS or agent recommends it.</p>
-
-<h2>Keeping the home show-ready</h2>
-<p>Agree on a daily routine: beds made, counters clear, laundry away, trash out. Keep a box to sweep last-minute clutter into before showings, and plan where pets will go. Leave the house during showings so buyers can talk freely.</p>
-
-<h2>Staging and pricing go together</h2>
-<p>Staging helps buyers see value, but the price still has to match the market. Look at recent sales nearby, and read our <a href="/blog/property-market/us-housing-market-outlook-2026">US housing market outlook</a> for current conditions. If you are buying your next home at the same time, check your new payment with the <a href="/calculators/mortgage">mortgage calculator</a>.</p>
-
-<h2>Repairs worth making before you list</h2>
-<p>Buyers notice condition issues and often overestimate what they will cost to fix. Before listing, consider:</p>
-<ul>
-  <li>Fixing leaks, cracked tiles, broken screens and sticking doors.</li>
-  <li>Servicing the HVAC system and replacing filters.</li>
-  <li>Replacing dated light fixtures and mismatched switch plates.</li>
-  <li>Refreshing worn carpet or refinishing hardwood floors where needed.</li>
-</ul>
-<p>A pre-listing inspection can reveal problems early, so you can fix them or price them in rather than renegotiate after a buyer's inspection. Large renovations, such as a full kitchen remodel, rarely pay for themselves right before a sale.</p>
-
-<h2>Staging a home you still live in</h2>
-<p>Living in a staged home is a balancing act. Pack early: anything you will not need in the next two months can go into boxes and storage. Give each family member a basket for daily items that can be tucked away before showings, and agree a simple routine for the morning of each showing.</p>
-
-<h2>Next steps</h2>
-<p>Walk through your home with a notepad as if you were a buyer, and list everything you would notice. Then follow our <a href="/advisor/selling">home selling advisor</a> for pricing, choosing an agent and preparing for offers. Moving out of state afterward? See our <a href="/blog/moving-house/moving-checklist-interstate">interstate moving checklist</a>.</p>
-`,
-    faqs: [
-      { q: "Is home staging worth it?", a: "Usually, especially the low-cost steps of decluttering, cleaning and lighting. Staging helps listing photos and showings, but it cannot make up for a price that is too high." },
-      { q: "Which rooms are most important to stage?", a: "NAR's agent surveys consistently rank the living room first, followed by the primary bedroom and kitchen. The front exterior also matters for the main listing photo." },
-      { q: "Can I stage my home myself?", a: "Yes. Most occupied homes can be staged by decluttering, depersonalizing, deep cleaning, repainting bold walls and rearranging furniture. A one-time consultation can help." },
-      { q: "Is virtual staging allowed?", a: "Yes, but it should be clearly disclosed, and many MLSs require that. It must never hide defects, because buyers will see the real rooms when they visit." },
-      { q: "Should I stage a vacant home?", a: "Empty rooms can look smaller and are hard to judge in photos, so staging at least the main rooms, or using clearly labeled virtual staging, usually helps." },
-      { q: "How do I keep my house ready for showings?", a: "Set a daily routine: beds made, counters clear, laundry and toiletries away, trash out. Keep a box for last-minute clutter and leave during showings." },
-    ],
+    "slug": "home-inspection-checklist",
+    "category": "home-buying",
+    "title": "Home Inspection Checklist for Buyers, Room by Room",
+    "excerpt": "Bring this checklist to your inspection. See what a standard inspection covers, what it skips, the extra tests worth adding and how to act on the report.",
+    "metaTitle": "Home Inspection Checklist for Buyers, Room by Room",
+    "metaDescription": "Use this home inspection checklist room by room, see what inspectors skip, which extra tests are worth paying for, and how to use the report to negotiate.",
+    "author": "HomiqueGuide Editorial",
+    "date": "2026-12-31",
+    "updated": "2027-01-01",
+    "content": "<p>A home inspection checks the visible condition of the structure, roof, plumbing, electrical, heating and cooling, insulation and interior. It usually lasts at least two to three hours, and you should be there. Use the checklist below to follow along, ask better questions and leave with a short list of what matters.</p>\n<h2>Home inspection checklist</h2>\n<h3>Outside and roof</h3>\n<ul><li>Missing, curled or patched shingles, and rust or gaps around chimneys and vents</li><li>Gutters and downspouts that send water away from the house</li><li>Ground that slopes away from the foundation, not toward it</li><li>Wide, stepped or growing cracks in the foundation or brickwork</li><li>Soft or rotted trim, decks and stair rails</li></ul>\n<h3>Basement, crawl space and attic</h3>\n<ul><li>Water stains, white powder on walls, a musty smell or a new dehumidifier</li><li>Sagging beams, added posts or cut joists</li><li>Insulation depth, ventilation and daylight where there should be none</li></ul>\n<h3>Electrical, plumbing and HVAC</h3>\n<ul><li>Age and capacity of the electrical panel, and any double-tapped or scorched breakers</li><li>Shock-protected outlets near sinks and outdoors</li><li>Water pressure with two taps running, slow drains, and the type of supply pipe</li><li>Age of the water heater, furnace and air conditioner, plus service records</li></ul>\n<h3>Kitchen, baths and living areas</h3>\n<ul><li>Stains under sinks, loose toilets and soft floor near tubs</li><li>Doors that stick and floors that slope, which can point to movement</li><li>Windows that open, lock and have clear glass between the panes</li><li>Working smoke and carbon monoxide alarms</li></ul>\n<h2>What does a home inspector not check?</h2>\n<p>A standard inspection is visual. Under the American Society of Home Inspectors standard, inspectors do not have to report hidden defects, move into unsafe areas, look at buried items such as underground tanks, or identify mold and wood-destroying insects. They also are not required to tell you what a repair will cost.</p>\n<p>A clean report means nothing serious was visible that day. It is not a warranty.</p>\n<p>If the inspector could not reach an area, such as a locked room or a snow-covered roof, ask for it to be noted. Then arrange a second look before your deadline.</p>\n<h2>Which extra inspections are worth paying for?</h2>\n<table><thead><tr><th>Test</th><th>Consider it when</th></tr></thead><tbody><tr><td>Radon</td><td>Anywhere. High levels have no smell or color. The EPA recommends fixing a home at 4 pCi/L or higher, and considering it from 2 pCi/L</td></tr><tr><td>Sewer camera</td><td>The home is older or has large trees near the line</td></tr><tr><td>Termites and wood pests</td><td>They are common in your area, or your lender asks</td></tr><tr><td>Lead paint</td><td>The home was built before 1978, especially with young children</td></tr><tr><td>Well and septic</td><td>The home is not on city water or sewer</td></tr><tr><td>Structural engineer</td><td>The inspector flags movement or large cracks</td></tr></tbody></table>\n<p>For most homes built before 1978, sellers must also tell you about known lead-based paint hazards before you sign the contract.</p>\n<h2>How do you choose a home inspector?</h2>\n<p>Pick your own, soon after your offer is accepted. Look for membership in ASHI or InterNACHI, and check whether your state licenses inspectors. Then ask these questions.</p>\n<ol><li>Can I walk through with you?</li><li>Will you go on the roof and into the crawl space?</li><li>May I see a sample report with photos?</li><li>Which tests cost extra?</li><li>How soon will I get the report?</li></ol>\n<p>The price depends on the size of the home and the tests you add, so compare quotes for the same scope. Buyers usually pay.</p>\n<h2>What should you ask during the inspection?</h2>\n<ul><li>\"Is this urgent, or normal for a home this age?\"</li><li>\"What happens if I leave it for a year?\"</li><li>\"Who should I call to look at this?\"</li><li>\"Where is the main water shutoff?\"</li></ul>\n<p>Take your own photos. You will remember the problem behind the water heater better than line 47 of the report.</p>\n<h2>How do you use the inspection report?</h2>\n<p>Sort findings into three piles. They are safety and structure, expensive systems near the end of their life, and routine upkeep. Negotiate the first two and accept the third.</p>\n<ol><li><strong>Get quotes</strong> from licensed contractors for the big items.</li><li><strong>Choose your request.</strong> A repair before closing, a lower price or a credit toward costs. A credit often works better, because you control who does the work.</li><li><strong>Watch the deadline.</strong> If your contract has an inspection contingency, you must respond within the time it allows.</li><li><strong>Walk away if needed.</strong> With a valid contingency, you can normally cancel and keep your <a href=\"/blog/home-buying/what-is-earnest-money\">earnest money</a>.</li></ol>\n<h2>Should you ever skip the inspection?</h2>\n<p>Inspections are not required by law, and some buyers waive them to compete. That is a big gamble on the largest purchase you may ever make. A middle option is to keep the inspection but agree to ask only for major repairs. An \"as-is\" listing does not stop you from inspecting either. It means the seller does not plan to fix what you find.</p>\n<p>For the steps before and after this one, read the <a href=\"/advisor/buying\">home buying guide</a> and our breakdown of <a href=\"/blog/mortgages/closing-costs-for-buyers\">closing costs for buyers</a>.</p>",
+    "faqs": [
+      {
+        "q": "How long does a home inspection take?",
+        "a": "Usually at least two to three hours. Large, old or neglected homes take longer, and add-on tests can need a separate visit."
+      },
+      {
+        "q": "Who pays for the home inspection?",
+        "a": "The buyer usually does. You can ask the seller to cover it as part of the purchase agreement."
+      },
+      {
+        "q": "Can a house fail a home inspection?",
+        "a": "No. An inspection describes condition and does not give a pass or fail. Your lender or insurer may still require certain repairs."
+      },
+      {
+        "q": "Is a home inspection the same as an appraisal?",
+        "a": "No. An inspection looks at condition for you. An appraisal estimates value for the lender."
+      },
+      {
+        "q": "Should a new house be inspected?",
+        "a": "Yes. New homes can have missed or unfinished work. Inspect before closing, and again before the builder's warranty runs out."
+      }
+    ]
   },
-
   {
-    slug: "renters-rights-by-state",
-    category: "renting",
-    title: "Renters' Rights by State: Deposits, Rent Increases, Repairs and Evictions",
-    excerpt:
-      "The federal protections every US tenant has, plus how key state rules differ on security deposits, rent caps, notice periods, repairs and evictions, with a comparison table.",
-    metaTitle: "Renters' Rights by State: Deposits, Rent Caps & Evictions",
-    metaDescription:
-      "US renters' rights by state: fair housing, habitability, security deposit limits and return deadlines, statewide rent caps, and eviction protections.",
-    author: "HomiqueGuide Editorial Team",
-    date: "2026-02-10",
-    updated: "2026-12-15",
-    content: `
-<p>Renters in every US state are protected by federal fair housing law, and almost every state requires landlords to keep rentals habitable. Beyond that, the rules depend heavily on where you live. Security deposit limits, return deadlines, rent increase caps and eviction protections differ from state to state, and many cities add their own rules on top.</p>
-<p>This guide explains the rights that apply nationwide, compares key rules in several large states, and shows where to check the law that applies to your lease. It is general information, not legal advice.</p>
-
-<h2>Rights every tenant has</h2>
-<h3>Fair housing</h3>
-<p>The federal Fair Housing Act bans discrimination in renting based on race, color, religion, sex, national origin, familial status and disability. Landlords must make reasonable accommodations for tenants with disabilities, such as allowing an assistance animal despite a no-pets policy. Many states and cities add further protected classes, such as source of income. You can file a complaint with HUD or your state fair housing agency.</p>
-<h3>A habitable home</h3>
-<p>Nearly all states recognize a warranty of habitability: the landlord must provide safe, livable housing with working plumbing, heat, hot water and electricity, and must comply with building and health codes. How you can enforce it, for example through repair-and-deduct or rent withholding, varies by state and often has strict procedures. Always put repair requests in writing.</p>
-<h3>Protection from retaliation and self-help eviction</h3>
-<p>Most states prohibit landlords from retaliating, such as raising rent or starting an eviction because you complained about conditions. Landlords generally cannot change locks, remove your belongings or shut off utilities to force you out; only a court can order an eviction.</p>
-
-<h2>How key states compare</h2>
-<table>
-  <thead><tr><th>State</th><th>Deposit cap</th><th>Deposit return</th><th>Statewide rent cap</th></tr></thead>
-  <tbody>
-    <tr><td>California</td><td>Generally 1 month's rent (2 months for some small landlords)</td><td>21 days</td><td>Yes: 5% + CPI, max 10% a year, for covered units</td></tr>
-    <tr><td>New York</td><td>1 month's rent</td><td>14 days, with itemized statement</td><td>No statewide cap; rent stabilization in NYC and some areas</td></tr>
-    <tr><td>Texas</td><td>No statutory cap</td><td>30 days after move-out</td><td>No; state law preempts local rent control</td></tr>
-    <tr><td>Florida</td><td>No statutory cap</td><td>15 days, or 30 days' notice if claiming deductions</td><td>No; state law preempts local rent control</td></tr>
-    <tr><td>Oregon</td><td>No statutory cap</td><td>31 days</td><td>Yes: 7% + CPI, max 10% a year, for covered units</td></tr>
-    <tr><td>Washington</td><td>No fixed cap; must be in written lease</td><td>30 days</td><td>Yes: 7% + CPI, max 10% a year, for covered units (from 2025)</td></tr>
-  </tbody>
-</table>
-<p>Rent caps usually exempt newer buildings and some single-family homes. Check your state's housing or attorney general website for current exemptions and the exact annual limit.</p>
-
-<h2>Security deposits: protect yours</h2>
-<ul>
-  <li>Get a move-in checklist and record the condition of every room with dated photos and video.</li>
-  <li>Pay by a traceable method and keep receipts.</li>
-  <li>Give your forwarding address in writing when you leave; in some states the return clock depends on it.</li>
-  <li>Normal wear and tear, such as minor scuffs and faded paint, generally cannot be deducted.</li>
-</ul>
-<p>If a landlord wrongly keeps your deposit, many states allow you to recover a penalty on top of the amount, often through small claims court.</p>
-
-<h2>Rent increases and notice</h2>
-<p>Outside rent-capped areas, landlords can usually raise rent by any amount at renewal, but must give proper notice. Notice periods vary by state and sometimes by the size of the increase: Oregon and Washington, for example, require 90 days' written notice. During a fixed-term lease, rent generally cannot rise unless the lease allows it.</p>
-<p>To see how much rent you can sustain, run your income through our <a href="/calculators/affordability">affordability calculator</a>, which also shows what buying might cost instead.</p>
-
-<h2>Evictions and just-cause rules</h2>
-<p>Every eviction requires a court process. Landlords must give written notice with the reason and period required by state law, then file in court if you do not leave. Some states and cities also require just cause to end a tenancy, so a landlord cannot simply decline to renew without a legal reason. California, Oregon and Washington have statewide just-cause rules for many tenancies, and New York has a Good Cause Eviction law that applies in New York City and in localities that opt in.</p>
-<p>If you receive an eviction notice, do not ignore it. Contact local legal aid quickly; many areas have right-to-counsel or tenant help programs.</p>
-
-<h2>Entry, privacy and repairs</h2>
-<p>Many states require reasonable notice, often 24 hours, before a landlord enters except in emergencies. California requires 24 hours' written notice in most cases. Some states, including Texas, have no specific statute, so the lease terms govern. Check your lease and state law.</p>
-
-<h2>Where to check your state's rules</h2>
-<ul>
-  <li>Your state attorney general's consumer or tenant guide.</li>
-  <li>State or city housing departments, which often publish landlord-tenant handbooks.</li>
-  <li>HUD's state-by-state tenant rights resources.</li>
-  <li>Local legal aid organizations for advice on a specific dispute.</li>
-</ul>
-
-<h2>Lease clauses to read carefully</h2>
-<ul>
-  <li><strong>Renewal and notice terms:</strong> how much notice you must give and whether the lease renews automatically.</li>
-  <li><strong>Fees:</strong> late fees, pet fees and any charges for amenities or utilities.</li>
-  <li><strong>Maintenance responsibilities:</strong> who handles lawn care, filters and minor repairs.</li>
-  <li><strong>Early termination:</strong> what happens if you need to leave early. Many states give special rights to service members and to survivors of domestic violence.</li>
-  <li><strong>Subletting and guests:</strong> whether you can sublet and how long guests may stay.</li>
-</ul>
-<p>A clause that conflicts with state law is generally unenforceable, but it is easier to resolve before you sign than after a dispute starts.</p>
-
-<h2>Next steps</h2>
-<p>Read your lease closely before signing, and keep copies of every notice and repair request. If you are comparing places to rent, our <a href="/top-usa-cities">US city guides</a> cover costs and neighborhoods, and the <a href="/advisor/renting">renting advisor</a> walks through applications and leases. Thinking about buying instead? Start with the <a href="/blog/home-buying/first-time-homebuyer-guide-2026">first-time homebuyer guide</a>.</p>
-`,
-    faqs: [
-      { q: "What rights do all US renters have?", a: "Protection from discrimination under the Fair Housing Act, a habitable home in nearly every state, protection from retaliation, and the right to a court process before any eviction." },
-      { q: "How much can a landlord charge for a security deposit?", a: "It depends on the state. California generally caps it at one month's rent and New York at one month, while Texas and Florida set no statutory cap." },
-      { q: "How long does a landlord have to return my deposit?", a: "Deadlines vary: 14 days in New York, 21 in California, 30 in Texas and Washington, and 15 or 30 days in Florida depending on whether deductions are claimed." },
-      { q: "Which states have rent control?", a: "California, Oregon and Washington have statewide caps on annual increases for covered units. New York has rent stabilization in New York City and some other areas. Texas and Florida preempt local rent control." },
-      { q: "Can my landlord evict me without going to court?", a: "No. Landlords cannot change locks, remove belongings or cut utilities to force you out. Eviction requires a court order." },
-      { q: "How much notice must a landlord give before entering?", a: "Often 24 hours except in emergencies, as in California. Some states, such as Texas, have no specific statute, so your lease governs." },
-    ],
+    "slug": "how-to-get-rid-of-pmi",
+    "category": "mortgages",
+    "title": "How to Get Rid of PMI, the 80% Rule, Home Value and FHA Loans",
+    "excerpt": "See when you can cancel PMI, how a higher home value can help, what it costs, and a short request letter to copy. Includes a worked example and the FHA rules.",
+    "metaTitle": "4 Ways to Get Rid of PMI With or Without Refinancing",
+    "metaDescription": "Learn when PMI ends, how to ask for removal at 80%, when a higher home value helps, and how FHA mortgage insurance differs, with steps and example numbers.",
+    "author": "HomiqueGuide Editorial",
+    "date": "2026-12-30",
+    "updated": "2027-01-01",
+    "content": "<p>To get rid of PMI on a conventional loan, write to your mortgage servicer once your balance reaches 80% of the home's original value. If you never ask, PMI normally ends by itself when the balance is scheduled to reach 78%. If your home has gone up in value, you may be able to cancel sooner without refinancing.</p>\n<p>That word \"scheduled\" costs people money. Extra payments bring the 80% date closer, but they do not move the automatic 78% date on a fixed-rate loan. If you have been paying extra, you have to ask.</p>\n<h2>When does PMI go away? The four routes compared</h2>\n<table><thead><tr><th>Route</th><th>When it applies</th><th>Do you have to ask?</th></tr></thead><tbody><tr><td>Cancel at 80% of original value</td><td>Balance reaches 80%, by schedule or through extra payments</td><td>Yes, in writing</td></tr><tr><td>Automatic end at 78%</td><td>The date in your original payment schedule, if you are current</td><td>No</td></tr><tr><td>Cancel on current value</td><td>Usually after two years, at 75% or 80% of today's value</td><td>Yes, and you pay for a valuation</td></tr><tr><td>Midpoint of the loan</td><td>The month after the halfway point, such as 15 years into a 30-year loan, if you are current</td><td>No</td></tr></tbody></table>\n<p>The first, second and fourth come from the federal Homeowners Protection Act. It covers a single-family main home with a loan closed on or after July 29, 1999. The third comes from the rules of whoever owns your loan, often Fannie Mae or Freddie Mac. Loans marked high risk at closing are an exception to the 80% and 78% rules, and your closing papers should say if yours is one.</p>\n<p><strong>Original value</strong> has a legal meaning. It is the lower of the purchase price and the appraised value when you bought. If you refinanced, it is the appraised value used for the refinance.</p>\n<h2>How do you ask for PMI removal at 80%?</h2>\n<p>Your servicer must agree if you meet the conditions listed by the CFPB.</p>\n<ul><li>You ask in writing.</li><li>You are current, with a good payment history. The law looks for no payment 30 or more days late in the past 12 months, and none 60 or more days late in the 12 months before that.</li><li>You can certify that there is no second mortgage or other junior lien, if asked. A home equity line can count.</li><li>You can show that the home is not worth less than its original value, if asked.</li></ul>\n<p>Your first possible date should be on the PMI disclosure form in your closing papers. Your servicer must also send a yearly statement of your PMI rights with a phone number and address to use.</p>\n<h2>Why extra payments do not trigger automatic removal</h2>\n<p>Here is an example with made-up numbers. The home cost $400,000, the buyer put 10% down, and the $360,000 loan runs for 30 years at a fixed 7%. PMI is $153 a month, using the 0.51% yearly rate in Freddie Mac's own example. Freddie Mac says to expect roughly $30 to $70 a month for each $100,000 borrowed.</p>\n<table><thead><tr><th>Point</th><th>Regular payments only</th><th>$200 extra each month</th></tr></thead><tbody><tr><td>Balance reaches 80% ($320,000)</td><td>8 years 5 months</td><td>5 years 7 months</td></tr><tr><td>Automatic 78% date</td><td>9 years 7 months</td><td>Still 9 years 7 months</td></tr><tr><td>Extra PMI paid if you never ask</td><td>14 months, or $2,142</td><td>48 months, or $7,344</td></tr></tbody></table>\n<p>The borrower who pays extra gains the most from sending one letter. Put your own loan into our <a href=\"/calculators/mortgage\">mortgage calculator</a> to see your payment, then use your servicer's payment schedule to find your 80% date.</p>\n<h2>Can you remove PMI early because your home's value went up?</h2>\n<p>Often, yes. This is a loan-owner rule and not a right under the federal act. Fannie Mae and Freddie Mac use the same limits for a one-unit main home.</p>\n<table><thead><tr><th>Age of your loan</th><th>Your balance must be</th><th>Home value needed on the example loan</th></tr></thead><tbody><tr><td>Under 2 years</td><td>80% or less, only if substantial improvements raised the value</td><td>Depends on the balance</td></tr><tr><td>2 to 5 years</td><td>75% or less of current value</td><td>About $464,300 after 3 years, up 16%</td></tr><tr><td>Over 5 years</td><td>80% or less of current value</td><td>About $423,100 just after 5 years, up 6%</td></tr></tbody></table>\n<p>The last column uses the same $360,000 loan with no extra payments. A new kitchen, a new bathroom or added square footage can count as an improvement at Fannie Mae. Routine repairs do not.</p>\n<p>To run your own number, divide your balance by 0.75 or 0.80. If similar homes nearby sell for clearly less than the answer, wait before paying for a valuation.</p>\n<h2>What does it cost to cancel PMI?</h2>\n<p>Automatic removal is free at Fannie Mae. For a request that needs a valuation, you pay first. Fannie Mae's servicing guide, checked on December 30, 2026, sets these prices for a one-unit home.</p>\n<ul><li><strong>Broker price opinion.</strong> $190</li><li><strong>Restricted appraisal.</strong> $450</li></ul>\n<p>At $153 a month, a $190 opinion pays for itself in two months and a $450 appraisal in three, provided the request succeeds. The fee buys the valuation and not an approval. Do not order your own appraisal first. For Fannie Mae loans, the servicer has to order the valuation through Fannie Mae's system.</p>\n<h2>How to cancel PMI step by step</h2>\n<ol><li>Check that your loan is conventional. Look for \"PMI\" on your statement, not \"MIP\".</li><li>Find out who owns the loan. Your servicer can tell you.</li><li>Divide your balance by the original value. If the answer is 0.80 or less, use the original-value route. If not, try the current-value test above.</li><li>Ask the servicer which evidence it needs, what it costs and where to send the request.</li><li>Send the letter, keep a copy and keep paying the full amount until you get confirmation.</li><li>Check your next statements. PMI charges must stop within 30 days of your request, or of the date you met the evidence rules if that is later. Any unearned premium is due back to you within 45 days of cancellation.</li></ol>\n<h3>A short PMI removal letter you can copy</h3>\n<p>\"I am requesting cancellation of private mortgage insurance on loan number ____, for the property at ____. My principal balance is $____, which is ____% of the original value of $____. My payments are current and there are no junior liens on the property. Please tell me in writing what evidence of value you need, the cost, and the date PMI will end. If you deny this request, please send me the reasons.\"</p>\n<p>For a current-value request, replace \"original value\" with \"estimated current value\" and list any improvements.</p>\n<h2>How to get rid of mortgage insurance on an FHA loan</h2>\n<p>FHA loans charge MIP, and the rules above do not apply. For loans with case numbers assigned on or after June 3, 2013, HUD's answer, dated May 15, 2026, depends on how much you borrowed at the start.</p>\n<ul><li><strong>Over 90% loan-to-value at the start.</strong> MIP lasts for the loan term or 30 years, whichever ends first.</li><li><strong>90% or less at the start.</strong> MIP ends after 11 years, or at the end of the term if sooner.</li></ul>\n<p>Paying the loan down early does not let you cancel. The usual way out is to refinance into a conventional loan once you have about 20% equity. Weigh the monthly saving against the <a href=\"/blog/mortgages/closing-costs-for-buyers\">closing costs</a> and the new rate. Our guide to <a href=\"/blog/mortgages/mortgage-rates-explained\">how mortgage rates work</a> can help with that comparison. Giving up a low rate to remove insurance can leave you paying more.</p>\n<h2>What if your servicer says no?</h2>\n<p>Ask for the reason and the valuation used. These are the common ones.</p>\n<ul><li><strong>The value came in low.</strong> You can pay the balance down to the limit, or wait and try again.</li><li><strong>A recent late payment.</strong> Work out when it drops outside the 12-month or 24-month window.</li><li><strong>Two to four units, or a rental.</strong> Fannie Mae asks for 70% or less on these.</li><li><strong>Lender-paid insurance.</strong> It is built into your rate, and you cannot cancel it the way you can cancel monthly PMI.</li></ul>\n<p>If you meet the 80% conditions and the servicer still refuses, you can submit a complaint to the CFPB. Until PMI ends, check whether the premiums help at tax time in our <a href=\"/blog/property-laws-taxes/property-tax-deductions-guide\">homeowner tax deductions guide</a>. This page is general information, so confirm the details of your own loan with your servicer.</p>",
+    "faqs": [
+      {
+        "q": "Can I get rid of PMI without refinancing?",
+        "a": "Yes, on most conventional loans. You can ask to cancel at 80% of the original value, or use a higher current value if your loan's owner allows it. You keep your existing loan and rate."
+      },
+      {
+        "q": "Does PMI automatically go away at 80%?",
+        "a": "No. At 80% you have to ask in writing. Automatic removal happens on the date your balance is scheduled to reach 78% of the original value, as long as your payments are current."
+      },
+      {
+        "q": "How long do I have to wait to remove PMI based on home value?",
+        "a": "Fannie Mae and Freddie Mac generally want the loan to be at least two years old. From two to five years your balance must be 75% or less of current value, and after five years 80% or less. Substantial improvements can waive the two-year wait."
+      },
+      {
+        "q": "Do I need an appraisal to remove PMI?",
+        "a": "Not always. For an original-value request, Fannie Mae's servicers first check an automated value. A current-value request needs an inspection inside and out, through a broker price opinion or an appraisal that you pay for."
+      },
+      {
+        "q": "Can PMI be removed from an FHA loan?",
+        "a": "FHA loans have MIP instead of PMI. On case numbers assigned since June 3, 2013, it lasts 11 years if you started at 90% loan-to-value or less. Above that it lasts for the loan term, up to 30 years, unless you refinance or pay off the loan."
+      },
+      {
+        "q": "Will I get a PMI refund after cancellation?",
+        "a": "You get back any unearned premium, meaning money paid for cover after the end date. The servicer must return it within 45 days of cancellation. Premiums for earlier months are not refunded."
+      }
+    ]
   },
-
   {
-    slug: "real-estate-roi-strategies",
-    category: "property-investing",
-    title: "Real Estate ROI: 5 Strategies for US Investors and How to Measure Returns",
-    excerpt:
-      "How cap rate, cash-on-cash return and cash flow really work, a worked example at today's rates, and five strategies from buy-and-hold to house hacking and 1031 exchanges.",
-    metaTitle: "Real Estate ROI Strategies: Cap Rate, Cash-on-Cash & More",
-    metaDescription:
-      "Measure rental ROI with cap rate, cash-on-cash return and cash flow, see a worked example at today's rates, and compare five US investing strategies.",
-    author: "HomiqueGuide Editorial Team",
-    date: "2026-01-22",
-    updated: "2026-12-15",
-    content: `
-<p>Return on investment in real estate comes from four sources: rental cash flow, loan paydown, appreciation and tax benefits. The most useful measures for comparing deals are cap rate, which shows a property's income relative to its price, and cash-on-cash return, which shows the yearly cash you earn on the money you actually put in. Run both before buying, using realistic expenses and today's financing costs.</p>
-<p>That last point matters. With 30-year mortgage rates above 7% in December 2026 and investor loans typically priced higher still, many properties that once produced positive cash flow no longer do with a standard down payment.</p>
-
-<h2>The key ROI measures</h2>
-<table>
-  <thead><tr><th>Measure</th><th>Formula</th><th>What it tells you</th></tr></thead>
-  <tbody>
-    <tr><td>Cap rate</td><td>Net operating income ÷ purchase price</td><td>Income return ignoring financing; useful for comparing properties</td></tr>
-    <tr><td>Cash-on-cash return</td><td>Annual pre-tax cash flow ÷ cash invested</td><td>Return on your own money after the mortgage</td></tr>
-    <tr><td>Cash flow</td><td>Rent − operating expenses − debt payments</td><td>Whether the property pays for itself monthly</td></tr>
-    <tr><td>Gross rent multiplier</td><td>Price ÷ annual gross rent</td><td>A quick screening ratio only</td></tr>
-  </tbody>
-</table>
-<p>Net operating income (NOI) is rent minus operating costs: property taxes, insurance, maintenance, property management, vacancy and HOA dues. It excludes mortgage payments.</p>
-
-<h2>A worked example at today's rates</h2>
-<p>Take a $300,000 single-family rental renting for $2,400 a month, or $28,800 a year. Assume operating costs of 40% of rent for taxes, insurance, repairs, management and vacancy.</p>
-<ul>
-  <li><strong>NOI:</strong> $28,800 − $11,520 = $17,280</li>
-  <li><strong>Cap rate:</strong> $17,280 ÷ $300,000 = 5.76%</li>
-  <li><strong>Financing:</strong> 25% down ($75,000) plus about $9,000 closing costs = $84,000 invested. A $225,000 loan at 7.5% over 30 years costs about $1,573 a month, or $18,879 a year.</li>
-  <li><strong>Cash flow:</strong> $17,280 − $18,879 = about −$1,600 a year</li>
-</ul>
-<p>On these assumptions, the property loses about $133 a month before tax. You would still build equity through loan paydown and might gain from appreciation, but you need cash to cover the shortfall. That is why investors now look for lower prices, higher rents, larger down payments or different strategies. Try your own numbers in our <a href="/calculators/roi">ROI calculator</a>, and check local taxes with the <a href="/calculators/property-tax">property tax calculator</a>.</p>
-
-<h2>Strategy 1: Long-term buy and hold</h2>
-<p>Buy a rental in an area with job and population growth, keep it for many years, and let rent increases and loan paydown build returns. It is the most passive approach once a good tenant is in place, but it depends on getting the purchase price and expenses right from the start. Markets with relatively affordable prices and steady demand often fit; see our guides to <a href="/top-usa-cities/charlotte">Charlotte</a>, <a href="/top-usa-cities/atlanta">Atlanta</a> and <a href="/top-usa-cities/phoenix">Phoenix</a>.</p>
-
-<h2>Strategy 2: House hacking</h2>
-<p>Buy a two- to four-unit property, live in one unit and rent the others. Because you occupy it, you can use owner-occupant financing: FHA loans allow 3.5% down on up to four units, VA loans can require nothing down for eligible borrowers, and conventional loans allow as little as 5% on two- to four-unit homes. Rent from the other units offsets your housing cost. It is one of the most accessible ways to start, as long as you are comfortable being a resident landlord.</p>
-
-<h2>Strategy 3: Value-add and BRRRR</h2>
-<p>Buy a property that needs work, renovate it, rent it out, refinance based on the higher value, and repeat (BRRRR). The aim is to recover much of your cash through the refinance. It can work well, but it relies on accurate renovation budgets, a strong appraisal and refinance rates that make sense. Higher rates have made the refinance step harder than it was a few years ago.</p>
-
-<h2>Strategy 4: Short-term rentals</h2>
-<p>Vacation and short-stay rentals can earn more per night but come with higher costs: furnishing, cleaning, platform fees, higher insurance and more management time. Many cities restrict or license short-term rentals, and HOAs may ban them. Check local rules before buying, and model a realistic occupancy rate rather than peak-season figures.</p>
-
-<h2>Strategy 5: REITs and passive real estate</h2>
-<p>Real estate investment trusts let you invest in property through the stock market, with diversification and liquidity and no tenants to manage. Returns come mainly from dividends, which are generally taxed as ordinary income, and share prices can be volatile. They suit investors who want exposure to real estate without direct ownership.</p>
-
-<h2>Tax rules that affect your return</h2>
-<ul>
-  <li><strong>Depreciation:</strong> residential rental buildings (not land) are depreciated over 27.5 years, reducing taxable rental income.</li>
-  <li><strong>Depreciation recapture:</strong> when you sell, depreciation taken is taxed at up to 25%.</li>
-  <li><strong>Passive loss rules:</strong> rental losses are generally passive. Active participants may deduct up to $25,000 against other income, phased out between $100,000 and $150,000 of modified AGI.</li>
-  <li><strong>1031 exchange:</strong> defer capital gains by reinvesting in like-kind investment property. You must identify replacement property within 45 days and close within 180 days, using a qualified intermediary.</li>
-</ul>
-<p>Tax rules interact in complex ways, so work with a CPA who handles rental property.</p>
-
-<h2>Common investor mistakes</h2>
-<ul>
-  <li>Underestimating repairs, capital expenses and vacancy.</li>
-  <li>Assuming appreciation will rescue a deal with negative cash flow.</li>
-  <li>Ignoring insurance costs, which have risen sharply in some states.</li>
-  <li>Skipping a check of local landlord-tenant law; see our <a href="/blog/renting/renters-rights-by-state">renters' rights by state</a> guide.</li>
-</ul>
-
-<h2>How to stress-test a deal</h2>
-<p>Before buying, rerun your numbers under tougher conditions: rent 5% lower, one extra month of vacancy, a major repair such as a roof or HVAC system, and higher insurance. If the deal only works in the best case, it is fragile. Keep reserves of several months of expenses per property, and remember that insurance and property taxes can rise faster than rents in some markets.</p>
-
-<h2>Next steps</h2>
-<p>Pick a real listing, collect actual rent comparables and tax figures, and run it through the <a href="/calculators/roi">ROI calculator</a> with a stressed interest rate. Then read the <a href="/advisor/investing">investing advisor</a> for a structured plan and the <a href="/blog/mortgages/mortgage-rates-explained">mortgage rates guide</a> to understand your financing options.</p>
-`,
-    faqs: [
-      { q: "What is a good ROI on a rental property?", a: "There is no single number. Compare cap rates within the same market and aim for positive cash flow with a cash-on-cash return that beats your alternatives after realistic expenses." },
-      { q: "What is the difference between cap rate and cash-on-cash return?", a: "Cap rate measures net operating income against the price and ignores financing. Cash-on-cash return measures annual cash flow after the mortgage against the cash you invested." },
-      { q: "Do rental properties still cash flow with mortgage rates over 7%?", a: "Many do not at a 25% down payment. Investors are using larger down payments, house hacking, value-add projects or lower-priced markets to make numbers work." },
-      { q: "What is house hacking?", a: "Buying a two- to four-unit property, living in one unit and renting the rest. Owner-occupied loans such as FHA allow low down payments on these properties." },
-      { q: "How does a 1031 exchange work?", a: "You sell an investment property and reinvest the proceeds in like-kind property to defer capital gains tax. You must identify a replacement within 45 days and close within 180 days." },
-      { q: "How long are rental properties depreciated?", a: "Residential rental buildings are depreciated over 27.5 years. Land is not depreciable, and depreciation taken is recaptured at up to 25% when you sell." },
-    ],
+    "slug": "what-is-earnest-money",
+    "category": "home-buying",
+    "title": "What Is Earnest Money? Amounts, Refunds and How It Works",
+    "excerpt": "How much to put down with an offer, who holds the money, when you get it back, when you lose it, and how Texas and North Carolina do things differently.",
+    "metaTitle": "What Is Earnest Money? How Much to Pay and Refund Rules",
+    "metaDescription": "Earnest money is a deposit that shows a seller you are serious. See how much is typical, when you get it back, when you lose it, and how to protect it.",
+    "author": "HomiqueGuide Editorial",
+    "date": "2026-12-30",
+    "updated": "2027-01-01",
+    "content": "<p>Earnest money is a deposit you make when a seller accepts your offer, to show that you intend to buy the home. A neutral third party holds it, and at closing it goes toward your down payment or closing costs. If you cancel for a reason your contract allows, you normally get it back. If you simply change your mind, the seller may keep it.</p>\n<h2>How much earnest money should you offer?</h2>\n<p>There is no legal minimum. Freddie Mac describes 1% to 5% of the price as typical, while the National Association of Realtors gives a wider range of 1% to 10%. In some areas a flat dollar amount is more common.</p>\n<table><thead><tr><th>Home price</th><th>1%</th><th>3%</th><th>5%</th></tr></thead><tbody><tr><td>$250,000</td><td>$2,500</td><td>$7,500</td><td>$12,500</td></tr><tr><td>$400,000</td><td>$4,000</td><td>$12,000</td><td>$20,000</td></tr><tr><td>$600,000</td><td>$6,000</td><td>$18,000</td><td>$30,000</td></tr></tbody></table>\n<p>Ask your agent what is normal in that neighborhood right now. A larger deposit can make an offer look stronger, but never put down more than you could stand to have tied up in a dispute. If you have not set a price range yet, start with the <a href=\"/calculators/affordability\">affordability calculator</a>.</p>\n<h2>How does earnest money work, step by step?</h2>\n<ol><li>Your offer states the amount and the deadline for paying it.</li><li>The seller accepts, and you send the money to the escrow holder named in the contract, usually a title company, attorney or broker.</li><li>The money stays there while you complete the inspection, appraisal and loan approval.</li><li>At closing it is credited to you and appears on your Closing Disclosure.</li><li>If the deal ends early, the contract decides who gets it.</li></ol>\n<p>Pay the escrow holder, not the seller, and keep the receipt. Before sending a wire, call the company on a number you looked up yourself. Emailed changes to bank details are a well-known scam.</p>\n<h2>Is earnest money refundable?</h2>\n<p>Usually, if you cancel under a contingency and before its deadline. A contingency is a condition that must be met for the sale to go ahead.</p>\n<table><thead><tr><th>What happened</th><th>Likely result</th></tr></thead><tbody><tr><td>Serious defects found, inspection contingency still open</td><td>Refunded</td></tr><tr><td>Appraisal is low, appraisal contingency in place</td><td>Refunded if you cannot agree a new price</td></tr><tr><td>Loan denied, financing contingency in place</td><td>Refunded if you applied on time and in good faith</td></tr><tr><td>The seller backs out</td><td>Refunded</td></tr><tr><td>You found a home you like better</td><td>At risk</td></tr><tr><td>You missed a deadline or waived the contingency</td><td>At risk</td></tr></tbody></table>\n<p>Your contract and state law have the final word. If the two sides disagree, the escrow holder may keep the money until both sign a release or a court decides.</p>\n<h2>When do you lose your earnest money?</h2>\n<ul><li>You change your mind for a reason the contract does not cover.</li><li>You cancel after a contingency deadline has passed.</li><li>You waived the inspection, appraisal or financing contingency and then need it.</li><li>Your loan is refused because you took on new debt or applied late.</li><li>You do not turn up to close.</li></ul>\n<p>Some contracts let the seller ask for more than the deposit, so read that clause before you sign.</p>\n<h2>When do you pay it, and how?</h2>\n<p>The contract sets the date, and it often falls within a few days of the seller accepting. Payment is usually by check or wire. Have the money in an account you can reach quickly before you start making offers, because a late deposit can put you in breach of the contract from day one.</p>\n<p>Lenders also look at where the deposit came from. If a relative gave you the money, keep the transfer record and expect to be asked for a gift letter.</p>\n<h2>What is different in Texas and North Carolina?</h2>\n<p><strong>Texas</strong> contracts often include an option period. You pay the seller a separate option fee for the right to cancel for any reason within an agreed number of days. Cancel in time and your earnest money comes back, but the option fee does not.</p>\n<p><strong>North Carolina</strong> uses a due diligence fee, paid directly to the seller for the right to cancel during the due diligence period. The state's Real Estate Commission says this fee is nonrefundable except in rare circumstances, even though earnest money can still be returned if you cancel in time.</p>\n<p>Moving from another state? Ask a local agent or attorney which payments you can get back before you sign.</p>\n<h2>Is earnest money the same as a down payment?</h2>\n<p>No. Earnest money comes first and shows commitment. The down payment is your share of the price, paid at closing. The two connect because the deposit usually counts toward what you owe. If you need $30,000 at closing and have already deposited $6,000, you bring the remaining $24,000. Our guide to <a href=\"/blog/mortgages/closing-costs-for-buyers\">closing costs for buyers</a> lists what else is due that day.</p>\n<h2>How do you avoid losing your earnest money?</h2>\n<ul><li>Get pre-approved before you make an offer, so a loan denial is less likely.</li><li>Keep the inspection, appraisal and financing contingencies unless you fully understand the risk. Take a <a href=\"/blog/home-buying/home-inspection-checklist\">home inspection checklist</a> with you, so you find problems before the deadline.</li><li>Put every deadline in your phone with a reminder two days earlier.</li><li>Cancel in writing, using the form your contract calls for.</li><li>Avoid new debts and big purchases before closing.</li></ul>\n<p>If a dispute starts, do not sign a release just to end the calls. Read it first, and ask a real estate attorney if the amount matters to you.</p>",
+    "faqs": [
+      {
+        "q": "How much earnest money is typical?",
+        "a": "Often 1% to 5% of the purchase price, though local custom varies and some areas use a flat amount."
+      },
+      {
+        "q": "Do you get earnest money back at closing?",
+        "a": "Not as cash in most cases. It is credited toward your down payment or closing costs, which lowers what you bring."
+      },
+      {
+        "q": "Can you buy a house without earnest money?",
+        "a": "Yes. No law requires it. A seller may prefer an offer that includes a deposit, so skipping it can weaken yours."
+      },
+      {
+        "q": "Who holds the earnest money?",
+        "a": "Usually a title or escrow company, an attorney or a real estate broker, as named in the contract."
+      },
+      {
+        "q": "What happens to earnest money if the loan is denied?",
+        "a": "With a financing contingency that has not expired, you can usually cancel and get it back. Without one, the deposit is at risk."
+      }
+    ]
   },
-
   {
-    slug: "cost-of-living-austin-vs-dallas",
-    category: "cost-of-living",
-    title: "Cost of Living: Austin vs Dallas Compared for Renters and Buyers",
-    excerpt:
-      "How housing, property taxes, utilities, transportation and jobs compare in Austin and Dallas, what Texas's tax system means for your budget, and how to compare your own costs.",
-    metaTitle: "Austin vs Dallas Cost of Living: Housing, Taxes & Jobs",
-    metaDescription:
-      "Austin vs Dallas cost of living: housing, Texas property taxes and homestead exemptions, electricity, commuting, sales tax and jobs compared.",
-    author: "HomiqueGuide Editorial Team",
-    date: "2026-01-15",
-    updated: "2026-12-15",
-    content: `
-<p>Austin and Dallas share the same big advantage: Texas has no state income tax. The differences come down to housing prices, property taxes, how you get around, and which job market suits you. Austin is a smaller, tech-heavy metro centered on the state capital and the University of Texas, while Dallas is part of the much larger Dallas–Fort Worth region with a broad corporate base.</p>
-<p>Because prices and rents move quickly in both metros, this guide focuses on the structural differences that affect your budget and shows how to compare them with current figures.</p>
-
-<h2>Taxes: what is the same and what differs</h2>
-<h3>No state income tax</h3>
-<p>Neither city has a state or local income tax, so your take-home pay depends only on federal tax and payroll deductions. That is a real advantage over moving from states such as California or New York.</p>
-<h3>Sales tax</h3>
-<p>Texas charges a 6.25% state sales tax, and local governments can add up to 2%. Both Austin and Dallas are at the 8.25% maximum combined rate.</p>
-<h3>Property tax: the big one</h3>
-<p>Texas funds much of its local government through property tax, so rates are relatively high compared with many states. Your bill depends on the combined rates of your city, county, school district and any special districts, so two homes at the same price can have quite different bills. Check the appraisal district for Travis County (Austin) or Dallas County, and the tax rates for the specific address.</p>
-<p>Homeowners can reduce the bill with a homestead exemption. Texas voters approved raising the school district homestead exemption to $140,000 in November 2025, and taxable value increases on a homestead are capped at 10% a year. Our <a href="/calculators/property-tax">property tax calculator</a> helps estimate your annual bill.</p>
-
-<h2>Housing</h2>
-<p>Austin home prices rose very fast in the early 2020s and then fell back as rates climbed and many new homes and apartments were completed. Dallas prices also rose but tend to cover a wider range thanks to the size of the metro. In both, the suburbs offer more space per dollar than the urban core: Round Rock, Pflugerville and Cedar Park around Austin; Plano, Frisco, McKinney, Garland and Mesquite around Dallas.</p>
-<p>Large apartment pipelines in both metros have given renters more choice, and concessions such as free weeks are common on new buildings. Compare current asking rents on several listing sites for the specific neighborhoods you are considering.</p>
-<p>Nationally, NAR reported a median existing-home price of $409,400 in November 2026, with the South at $355,400. Use local MLS data for the real picture in each city, and test monthly costs with the <a href="/calculators/mortgage">mortgage calculator</a>.</p>
-
-<h2>Utilities: a real difference</h2>
-<table>
-  <thead><tr><th></th><th>Austin</th><th>Dallas</th></tr></thead>
-  <tbody>
-    <tr><td>Electricity</td><td>Austin Energy, a city-owned utility, in most of the city</td><td>Deregulated market: you choose a retail electricity provider; Oncor delivers the power</td></tr>
-    <tr><td>What it means</td><td>Set rates; no shopping around</td><td>You can compare plans on Power to Choose, but must watch contract terms</td></tr>
-  </tbody>
-</table>
-<p>Summers are long and hot in both cities, so air conditioning dominates bills. A home's insulation, windows and AC system matter as much as the rate you pay.</p>
-
-<h2>Getting around</h2>
-<p>Both metros are car-dependent outside their centers. Dallas has the DART system, one of the largest light rail networks in the country, plus commuter rail links to Fort Worth. Austin relies mainly on CapMetro buses, MetroRapid lines and a single commuter rail line, with a light rail system planned under Project Connect. Expect to budget for at least one car in most Austin and Dallas suburbs, plus tolls on some routes.</p>
-
-<h2>Jobs and income</h2>
-<p>Austin's economy leans heavily on technology, state government, the university and healthcare, with major tech employers across the metro. Dallas–Fort Worth has a broader base: finance, corporate headquarters, logistics, healthcare, energy and aviation, anchored by DFW International Airport. A larger job market can mean more options if you change roles, while Austin's tech concentration can mean higher pay in that field.</p>
-
-<h2>Other costs to compare</h2>
-<ul>
-  <li><strong>Home insurance:</strong> North Texas is prone to hail, which affects roof claims and premiums. Get quotes for the specific address.</li>
-  <li><strong>HOA fees:</strong> common in newer suburban communities in both metros.</li>
-  <li><strong>Childcare and schools:</strong> vary widely by district; check the Texas Education Agency ratings for specific schools.</li>
-</ul>
-
-<h2>How to compare your own budget</h2>
-<ol>
-  <li>Take-home pay for your job in each metro.</li>
-  <li>Rent, or mortgage plus property tax and insurance, for the home you would choose.</li>
-  <li>Electricity based on home size, using Austin Energy rates or a Dallas retail plan.</li>
-  <li>Car costs, fuel and tolls for your commute.</li>
-  <li>HOA, childcare and other regular costs.</li>
-</ol>
-<p>Whichever city leaves more money after these costs is cheaper for you.</p>
-
-<h2>Neighborhood examples to research</h2>
-<p>In Austin, popular areas include Mueller and Hyde Park close to the center, South Congress and Zilker for walkable lifestyle areas, and suburbs such as Round Rock, Cedar Park and Pflugerville for more space. In Dallas, buyers often look at Uptown and Bishop Arts for city living, Lake Highlands and East Dallas for established neighborhoods, and suburbs such as Plano, Frisco and Richardson for schools and newer homes.</p>
-<p>Prices, tax rates and commute times vary greatly between these areas, so compare specific addresses rather than citywide averages.</p>
-
-<h2>Weather and resilience</h2>
-<p>Both metros face long, hot summers and occasional severe winter storms. After the February 2021 freeze, many buyers ask about backup power, insulated pipes and the condition of the electrical system. North Texas also has frequent hail, so a roof's age and material can affect insurance quotes.</p>
-
-<h2>Next steps</h2>
-<p>Read our full guides to <a href="/top-usa-cities/austin">Austin</a> and <a href="/top-usa-cities/dallas">Dallas</a>, and compare with other fast-growing metros such as <a href="/top-usa-cities/nashville">Nashville</a> and <a href="/top-usa-cities/charlotte">Charlotte</a>. When you are ready to move, follow our <a href="/blog/moving-house/moving-checklist-interstate">interstate moving checklist</a>.</p>
-`,
-    faqs: [
-      { q: "Is Austin or Dallas cheaper to live in?", a: "It depends on the neighborhood and your needs. Both have no state income tax and the same 8.25% sales tax, so the difference comes mainly from housing, property tax and commuting costs." },
-      { q: "Do Austin and Dallas have state income tax?", a: "No. Texas has no state income tax, and neither city levies a local income tax." },
-      { q: "Why are property taxes high in Texas?", a: "Texas relies heavily on property tax to fund local government and schools. Your bill depends on the combined rates of your city, county, school district and special districts." },
-      { q: "What is the Texas homestead exemption?", a: "It reduces your home's taxable value. Voters raised the school district homestead exemption to $140,000 in November 2025, and taxable value increases on a homestead are capped at 10% a year." },
-      { q: "Can I choose my electricity provider in Austin or Dallas?", a: "In Dallas, yes, because it is in Texas's deregulated market. Most of Austin is served by the city-owned Austin Energy, so you cannot shop around." },
-      { q: "Do I need a car in Austin or Dallas?", a: "In most areas, yes. Dallas has a large light rail network, and Austin has buses and a commuter line, but both metros are largely car-dependent." },
-    ],
+    "slug": "who-pays-buyer-agent-commission",
+    "category": "home-buying",
+    "title": "Who Pays the Buyer's Agent Commission? The Rules Explained",
+    "excerpt": "What changed in August 2024, what the average fee is, how to ask the seller to cover it, and the special rule for VA loans.",
+    "metaTitle": "Who Pays the Buyer's Agent Commission? 2027 Rules Explained",
+    "metaDescription": "Sellers still often pay the buyer's agent, but it is now negotiated. See the rules since August 2024, what your agreement should say, and how to ask.",
+    "author": "HomiqueGuide",
+    "date": "2026-12-29",
+    "updated": "2027-01-01",
+    "content": "<p>You are responsible for paying your buyer's agent the amount in your written agreement, but the seller can still agree to cover some or all of it. There is no fixed rate and no law that sets one. The fee, and who pays it, are both open to negotiation.</p>\n<h2>What changed in August 2024?</h2>\n<p>Two rules took effect on August 17, 2024, as part of a legal settlement by the National Association of Realtors (NAR).</p>\n<ul><li><strong>Offers to pay a buyer's agent left the MLS.</strong> The listing databases agents use can no longer show them. A seller may still offer to pay, and can share that by phone, email, flyer or on a brokerage website.</li><li><strong>Written agreements come first.</strong> Agents who use these MLS databases must have a signed agreement with you before they tour a home with you, in person or by live video.</li></ul>\n<p>You do not need to sign anything to visit an open house by yourself or to ask an agent about their services.</p>\n<h2>Who actually pays, in practice?</h2>\n<table><thead><tr><th>Arrangement</th><th>How it works</th><th>What it means for you</th></tr></thead><tbody><tr><td>Seller pays in full</td><td>Agreed in the purchase contract or offered up front</td><td>No separate bill, though the seller may weigh it against your price</td></tr><tr><td>Split</td><td>The seller covers part and you cover the rest</td><td>You need cash for the gap at closing</td></tr><tr><td>You pay in full</td><td>The fee is due at closing under your agreement</td><td>Plan for it alongside your down payment</td></tr></tbody></table>\n<p>Here is an example with a made-up fee. You agree to 2.5% on a $400,000 home, which is $10,000. The seller agrees to contribute $6,000. You owe the remaining $4,000 at closing.</p>\n<h2>How much is the average buyer's agent commission?</h2>\n<p>Redfin put the national average at 2.42% for homes sold in July to September 2025, up from 2.36% a year earlier. We did not find a newer Redfin figure at the start of January 2027. On a $400,000 home, 2.42% is $9,680.</p>\n<p>Cheaper homes tend to carry a slightly higher percentage. The average was 2.52% for homes under $500,000. Use these figures as a reference point when you negotiate, because no rate is standard.</p>\n<h2>Do sellers still pay the buyer's agent?</h2>\n<p>Often, yes. What changed is that it is no longer assumed. The seller can offer to pay, agree after you ask, or refuse. In a slow market sellers have more reason to say yes, since a buyer who is short of cash may otherwise walk away.</p>\n<h2>What should the buyer agreement say?</h2>\n<p>The fee must be clear. NAR's guide lists $0, a flat amount, a percentage or an hourly rate as options. It cannot be open-ended, such as \"whatever the seller offers,\" or a range. Before you sign, check these points.</p>\n<ol><li><strong>The amount</strong>, and whether any minimum or extra fee applies.</li><li><strong>The length.</strong> Ask for a short trial or a single-home agreement if you have only just met.</li><li><strong>The area</strong> it covers. A narrow one keeps your options open.</li><li><strong>The services</strong> you will get, from tours to negotiation and closing support.</li><li><strong>The exit terms</strong>, including what you owe if you buy after the agreement ends.</li><li><strong>What happens if the seller pays less</strong> than the agreed fee.</li></ol>\n<h2>Can you negotiate a buyer's agent commission?</h2>\n<p>Yes. Speak to two or three agents and ask each one to explain the fee and the service behind it. You can propose a lower percentage, a flat fee, or a smaller fee if you have already found the home. You do not have to sign terms you dislike, and both sides can agree to change them later.</p>\n<p>Price is not the only test. An agent who spots a bad roof or wins you a repair credit can be worth more than one who charges a little less.</p>\n<h2>How do you ask the seller to pay?</h2>\n<p>Have your agent find out before you write the offer whether the seller is open to it. Then put the request in the purchase contract as a specific amount. Look at the whole deal. A full-price offer with an $8,000 request leaves the seller with the same money as an offer $8,000 lower without one.</p>\n<p>Ask your lender how the payment will be treated under your loan. Seller contributions toward your closing costs are capped, and a payment for your agent's fee may be handled differently.</p>\n<p>If the seller says no, you still have choices. You can pay the fee yourself, ask your agent to accept less on this home, or move on. Decide your limit before you fall for the kitchen.</p>\n<h2>What are the rules for VA loans?</h2>\n<p>For years, veterans using a VA loan could not pay their own buyer's agent. In June 2024 the VA announced a temporary change, Circular 26-24-14, covering certain buyer-broker charges. The VA lists it as valid until rescinded. Some older VA web pages still show the previous ban, so ask a VA lender to confirm the current conditions in writing before you sign with an agent.</p>\n<h2>Do you need a buyer's agent at all?</h2>\n<p>No. You can buy without one, and it may save a fee. The trade-off is that you handle pricing, contract terms, deadlines and negotiations yourself. The listing agent's job is to represent the seller. That agent can answer your questions, but should not be your only source of advice on price or terms. If you go alone, consider paying a real estate attorney to review the contract.</p>\n<p>Whichever route you choose, add the fee to your budget early, next to your other <a href=\"/blog/mortgages/closing-costs-for-buyers\">closing costs</a>. If this is your first purchase, the <a href=\"/blog/home-buying/first-time-homebuyer-guide-2026\">first-time home buyer guide</a> shows when each step happens.</p>\n<p>If you are selling as well, our <a href=\"/advisor/selling\">home selling guide</a> looks at the decision from the other side.</p>",
+    "faqs": [
+      {
+        "q": "Do buyers have to pay their own agent now?",
+        "a": "You are responsible for the fee in your agreement, but you can ask the seller to pay all or part of it as a term of your offer."
+      },
+      {
+        "q": "What is a typical buyer's agent fee?",
+        "a": "There is no standard or legal rate. Fees vary by market, agent and service, so compare written quotes from a few local agents."
+      },
+      {
+        "q": "Can a seller refuse to pay the buyer's agent?",
+        "a": "Yes. Offering compensation is the seller's choice. You can still negotiate it, pay the fee yourself or look at other homes."
+      },
+      {
+        "q": "Do I have to sign an agreement to see a house?",
+        "a": "Agents who use a Realtor association's MLS must have one before touring a home with you. You do not need one to attend an open house on your own."
+      },
+      {
+        "q": "Can my agent collect more than we agreed?",
+        "a": "No. Under the 2024 rules an agent cannot receive more than the amount in your agreement, from any source. If a seller offers more, the extra does not go to your agent."
+      }
+    ]
   },
+  {
+    "slug": "first-time-homebuyer-guide-2026",
+    "category": "home-buying",
+    "title": "First-Time Home Buyer Guide 2027, Loans, Costs and Steps",
+    "excerpt": "How to buy your first home in the US in 2027, with down payments by loan type, credit scores, 2027 loan limits, help for first-time buyers and each step to closing.",
+    "metaTitle": "First-Time Home Buyer Guide 2027 with Loans and Costs",
+    "metaDescription": "Buying your first home in the US? Follow clear steps from budget, credit and loan choice to inspection and closing, with 2027 loan limits and typical costs.",
+    "author": "HomiqueGuide Editorial Team",
+    "date": "2026-03-15",
+    "updated": "2027-01-01",
+    "content": "<p>You do not need 20% down to buy your first home. Conventional loans start at 3% down and FHA loans at 3.5% with a credit score of 580 or higher. VA and USDA loans can need nothing down if you qualify. You do need a payment you can afford at today's rates, plus cash for closing costs and repairs.</p>\n<p>Rates are the hard part right now. Freddie Mac put the average 30-year fixed rate at 7.25% on December 31, 2026, up from 6.15% a year earlier.</p>\n<h2>Step 1, work out what you can afford</h2>\n<p>Lenders compare your monthly debts, including the new mortgage, with your gross income. Many conventional loans allow up to about 45%. A comfortable budget is usually lower than the most a lender will approve.</p>\n<table><thead><tr><th>Loan amount at 7.25% over 30 years</th><th>Principal and interest a month</th></tr></thead><tbody><tr><td>$250,000</td><td>$1,705</td></tr><tr><td>$300,000</td><td>$2,047</td></tr><tr><td>$350,000</td><td>$2,388</td></tr><tr><td>$400,000</td><td>$2,729</td></tr></tbody></table>\n<p>Property tax, homeowners insurance, mortgage insurance and HOA dues come on top. The <a href=\"/calculators/affordability\">affordability calculator</a> gives you a price range, and the <a href=\"/calculators/property-tax\">property tax calculator</a> adds the cost that varies most between states.</p>\n<h2>Step 2, choose the right loan</h2>\n<table><thead><tr><th>Loan</th><th>Minimum down</th><th>Often suits</th><th>Watch out for</th></tr></thead><tbody><tr><td>Conventional</td><td>3% on first-time programs</td><td>Good credit and steady income</td><td>PMI below 20% down</td></tr><tr><td>FHA</td><td>3.5% with a 580 score</td><td>Lower scores</td><td>Mortgage insurance that can last the whole loan</td></tr><tr><td>VA</td><td>0%</td><td>Veterans and service members</td><td>Funding fee, unless exempt</td></tr><tr><td>USDA</td><td>0%</td><td>Eligible rural and suburban areas</td><td>Income and location rules</td></tr></tbody></table>\n<h3>Loan limits for 2027</h3>\n<table><thead><tr><th>Loan</th><th>Most areas</th><th>High-cost areas</th></tr></thead><tbody><tr><td>Conventional, one-unit home</td><td>$855,400</td><td>Up to $1,283,100</td></tr><tr><td>FHA, one-unit home</td><td>$556,010</td><td>Up to $1,283,100</td></tr></tbody></table>\n<p>Your county may sit between the two. Above the conventional limit you need a jumbo loan, which has stricter rules.</p>\n<h3>Mortgage insurance</h3>\n<p>With less than 20% down on a conventional loan you pay PMI. It is not permanent, and there are four ways to <a href=\"/blog/mortgages/how-to-get-rid-of-pmi\">get rid of PMI</a> later. FHA insurance often stays for the life of the loan unless you put at least 10% down.</p>\n<h2>Step 3, save for three things</h2>\n<ul><li><strong>Down payment.</strong> First-time buyers put down a median of 9% in the 2026 survey by the National Association of Realtors, so 20% is not the norm.</li><li><strong>Closing costs.</strong> Plan for 2% to 5% of the price. Here is <a href=\"/blog/mortgages/closing-costs-for-buyers\">what closing costs include</a> and which fees you can shop for.</li><li><strong>Repair fund.</strong> Something will break in the first year. Keep it separate from the other two.</li></ul>\n<h2>Step 4, look for first-time buyer help</h2>\n<p>Every state has a housing finance agency, and it is the best first call. The names differ, such as CalHFA in California, TSAHC in Texas and SONYMA in New York. These are the usual kinds of help.</p>\n<table><thead><tr><th>Type</th><th>How it works</th></tr></thead><tbody><tr><td>Grant</td><td>You do not pay it back</td></tr><tr><td>Forgivable loan</td><td>The balance drops to zero if you stay for a set number of years</td></tr><tr><td>Deferred loan</td><td>You repay when you sell, move or refinance</td></tr><tr><td>Lower-rate mortgage</td><td>The agency works with approved lenders</td></tr></tbody></table>\n<p>Most programs have income and price limits, and many ask for a homebuyer class. First-time often means you have not owned a home in the last three years. Check the agency's own website, because funds run out during the year.</p>\n<p>Gifts from family are usually allowed with a signed gift letter.</p>\n<h2>Step 5, get pre-approved and compare lenders</h2>\n<p>Ask at least three lenders for a Loan Estimate on the same day. You can then compare rates, points and fees on the same form. Multiple mortgage checks within a short window normally count as one on your credit score. If the terms are new to you, read <a href=\"/blog/mortgages/mortgage-rates-explained\">how mortgage rates are set</a> before you lock.</p>\n<h2>Step 6, choose an agent and tour homes</h2>\n<p>Agents must have a written agreement with you before they show you a home. It says what they will be paid. The fee is negotiable, and you can ask the seller to cover it, as we explain in <a href=\"/blog/home-buying/who-pays-buyer-agent-commission\">who pays the buyer's agent</a>.</p>\n<h2>Step 7, make an offer and protect it</h2>\n<p>Your offer includes the price, a deposit called <a href=\"/blog/home-buying/what-is-earnest-money\">earnest money</a>, a closing date and conditions. Three conditions protect you.</p>\n<ul><li><strong>Inspection.</strong> You can negotiate or leave if serious problems turn up.</li><li><strong>Appraisal.</strong> You have a way out if the home is valued below the price.</li><li><strong>Financing.</strong> You are covered if the loan falls through.</li></ul>\n<p>Giving these up can win a bidding war and can also cost you the deposit. In a slow market you should rarely need to.</p>\n<h2>Step 8, from contract to closing</h2>\n<ol><li>Book the inspection in the first few days and take a <a href=\"/blog/home-buying/home-inspection-checklist\">room-by-room checklist</a> with you.</li><li>Lock your rate if you have not already.</li><li>Avoid new credit, job changes and large unexplained deposits.</li><li>Read the Closing Disclosure, which must reach you three business days before closing.</li><li>Walk through the home, sign and collect the keys.</li></ol>\n<h2>Should you wait for lower rates?</h2>\n<p>Nobody can time this well. Most <a href=\"/blog/property-market/us-housing-market-outlook-2026\">2027 housing forecasts</a> expect rates of around 7% and little change in prices, so waiting may not save you much. Buy when the payment works at today's rate with a cushion. If rates fall later you may be able to refinance, but do not count on it.</p>\n<h2>Common first-time buyer mistakes</h2>\n<ul><li>Budgeting for the loan and forgetting tax, insurance and HOA dues</li><li>Spending every dollar on the down payment</li><li>Getting only one lender quote</li><li>Skipping the inspection to win the house</li></ul>",
+    "faqs": [
+      {
+        "q": "How much do I need for a down payment on my first home?",
+        "a": "As little as 3% on a conventional first-time program, 3.5% on an FHA loan with a 580 score, or nothing on VA and USDA loans if you qualify."
+      },
+      {
+        "q": "What credit score do I need to buy a house?",
+        "a": "FHA allows 3.5% down from a score of 580. Conventional loans typically need about 620, and higher scores get better rates."
+      },
+      {
+        "q": "What is the FHA loan limit for 2027?",
+        "a": "$556,010 for a one-unit home in most areas and up to $1,283,100 in high-cost areas."
+      },
+      {
+        "q": "What help is there for first-time home buyers?",
+        "a": "State housing finance agencies offer grants, forgivable loans, deferred loans and lower-rate mortgages. Income and price limits usually apply."
+      },
+      {
+        "q": "How much are closing costs for a first-time buyer?",
+        "a": "Commonly 2% to 5% of the price, including lender fees, title costs, appraisal and prepaid tax and insurance."
+      },
+      {
+        "q": "What are mortgage rates right now?",
+        "a": "Freddie Mac's 30-year average was 7.25% on December 31, 2026. Your own rate depends on your credit, down payment and loan type."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-stage-home-for-sale",
+    "category": "home-selling",
+    "title": "How to Stage a Home for Sale, a Room-by-Room Checklist",
+    "excerpt": "A practical home staging checklist for every room, what professional staging costs, whether it pays off, photo tips, and the mistakes that put buyers off.",
+    "metaTitle": "How to Stage a Home for Sale, a Room-by-Room Checklist",
+    "metaDescription": "Stage your home to sell with a simple room-by-room checklist, low-cost fixes, photo tips and common mistakes, plus when a professional stager is worth it.",
+    "author": "HomiqueGuide Editorial Team",
+    "date": "2026-02-28",
+    "updated": "2027-01-01",
+    "content": "<p>To stage a home for sale, clear out about a third of your things, clean everything, fix small faults, brighten each room and arrange furniture so the space is easy to walk through. Start with the living room, main bedroom and kitchen. Buyers' agents rank those three as the most important.</p>\n<p>You can do most of this yourself in a couple of weekends. The checklist below goes room by room.</p>\n<h2>Is home staging worth it?</h2>\n<p>Often, yes, though it does not guarantee a higher price. In the National Association of Realtors 2025 staging survey, 83% of buyers' agents said staging made it easier for a buyer to picture the property as their future home. Nearly half of sellers' agents, 49%, said it cut the time on the market.</p>\n<p>On price, 29% of agents reported a rise of 1% to 10% in the amount offered. That also means most did not report one. These are agents' opinions, so treat them as a guide. Staging will not rescue a home that is priced too high.</p>\n<h2>How much does home staging cost?</h2>\n<table><thead><tr><th>Option</th><th>Typical cost</th><th>Good for</th></tr></thead><tbody>\n<tr><td>Do it yourself</td><td>Cleaning supplies, paint and storage</td><td>Lived-in homes in decent shape</td></tr>\n<tr><td>Staged by your agent</td><td>Median $500 in the NAR survey</td><td>Sellers who want light help</td></tr>\n<tr><td>Staging service</td><td>Median $1,500 in the NAR survey</td><td>Vacant or higher-priced homes</td></tr>\n<tr><td>Virtual staging</td><td>Priced per photo, ask for a quote</td><td>Empty homes on a small budget</td></tr></tbody></table>\n<p>A large empty house with rented furniture can cost far more than the median, because rental is often charged by the month. Ask who pays before you agree, since some agents include basic staging.</p>\n<h2>The home staging process in five steps</h2>\n<ol><li>Walk through as if you were a buyer and write down everything you notice</li><li>Pack away what you will not need before you move</li><li>Repair, paint and deep clean</li><li>Arrange furniture and lighting, starting with the three main rooms</li><li>Take photos, then keep the house ready for showings</li></ol>\n<h2>Room-by-room staging checklist</h2>\n<h3>Living room</h3>\n<ul><li>Remove extra chairs and side tables</li><li>Leave clear paths between doors and windows</li><li>Group seats so they face each other</li><li>Open curtains fully and match the light bulbs</li><li>Hide cables, remotes and pet beds</li></ul>\n<h3>Kitchen</h3>\n<ul><li>Clear the counters down to one or two items</li><li>Take magnets and notes off the fridge</li><li>Tidy inside cabinets, because buyers open them</li><li>Clean the oven, sink and grout</li><li>Empty the trash before every showing</li></ul>\n<h3>Main bedroom</h3>\n<ul><li>Use plain bedding and matching lamps</li><li>Empty half of the closet so it looks bigger</li><li>Clear dressers and the space under the bed</li></ul>\n<h3>Bathrooms</h3>\n<ul><li>Put out fresh towels and replace a worn shower curtain</li><li>Renew stained caulk around the tub</li><li>Store all toiletries out of sight</li></ul>\n<h3>Spare rooms</h3>\n<ul><li>Give each room one clear use, such as a bedroom or home office</li><li>Move storage boxes to the garage or a rented unit</li></ul>\n<h3>Outside</h3>\n<ul><li>Cut the grass, trim shrubs and add fresh mulch</li><li>Wash the path, siding and front door</li><li>Make sure the house number and porch light are easy to see</li></ul>\n<h2>Small repairs worth doing first</h2>\n<p>Buyers often assume a small fault hides a bigger one. Fix dripping taps, loose handles, sticking doors, cracked tiles and blown bulbs. Service the heating and cooling system and keep the receipt. Be careful with major remodels right before a sale, since you may not get the money back.</p>\n<h2>Getting the photos right</h2>\n<p>Most people will see the listing online before they see the house. Hire a real estate photographer if your agent does not provide one. Turn on every light, open the blinds and move cars off the driveway. Check the photos yourself and ask for another shot if something looks dark or cluttered.</p>\n<p>Virtual staging adds furniture to a photo of an empty room. Label those images clearly, as many listing services require it, and never edit out a defect.</p>\n<h2>Staging mistakes to avoid</h2>\n<ul><li>Using strong air fresheners, which make people wonder what you are covering up</li><li>Filling every shelf with decorations bought for the sale</li><li>Leaving one messy room with the door shut</li><li>Blocking windows or doors with furniture</li><li>Editing photos so much that the real house disappoints</li><li>Staying home during showings</li></ul>\n<h2>Staging a home you still live in</h2>\n<p>Give everyone a basket for daily things that can go in the car before a showing. Make beds, clear counters and run the dishwasher each morning. Arrange somewhere for pets to go. It is tiring, so ask your agent to group showings into set times.</p>\n<h2>Next steps</h2>\n<p>Once the house is ready, look at recent sales near you and read our <a href=\"/blog/property-market/us-housing-market-outlook-2026\">US housing market outlook</a> before you settle on a price. The <a href=\"/advisor/selling\">home selling advisor</a> covers choosing an agent and handling offers. Buying again? Check the new payment with the <a href=\"/calculators/mortgage\">mortgage calculator</a>. If you are leaving the state, our <a href=\"/blog/moving-house/moving-checklist-interstate\">interstate moving checklist</a> will help.</p>",
+    "faqs": [
+      {
+        "q": "How much does it cost to stage a home?",
+        "a": "In the NAR 2025 survey the median was $1,500 for a staging service and $500 when the seller's agent did it. Vacant and larger homes can cost much more."
+      },
+      {
+        "q": "Is home staging worth it?",
+        "a": "It often helps photos and showings, and 49% of sellers' agents in the NAR survey said it reduced time on the market. A higher price is possible but not certain."
+      },
+      {
+        "q": "Which rooms should I stage first?",
+        "a": "Start with the living room, main bedroom and kitchen. Buyers' agents ranked them as the most important in the NAR 2025 survey."
+      },
+      {
+        "q": "Can I stage my house myself?",
+        "a": "Yes. Decluttering, cleaning, painting and rearranging furniture cover most of the work. A single paid consultation can help if you are unsure."
+      },
+      {
+        "q": "Should I stage an empty house?",
+        "a": "It usually helps to furnish at least the main rooms, because empty rooms are hard to judge. Virtual staging is a cheaper choice if you label the photos."
+      },
+      {
+        "q": "What should I remove before selling?",
+        "a": "Family photos, collections, extra furniture, pet items, paperwork and anything stored on counters or floors. Pack it early, as you will be moving it anyway."
+      }
+    ]
+  },
+  {
+    "slug": "renters-rights-by-state",
+    "category": "renting",
+    "title": "Landlord Tenant Laws by State, a Guide to Renters' Rights",
+    "excerpt": "Security deposit caps and return deadlines for all 50 states and DC, plus how rent increases, rent control, evictions and landlord entry work across the US.",
+    "metaTitle": "Landlord Tenant Laws by State for Deposits and Evictions",
+    "metaDescription": "Look up renters' rights in your state, with security deposit limits, rent increase notice, rent control, eviction rules and the official source to check.",
+    "author": "HomiqueGuide Editorial Team",
+    "date": "2026-02-10",
+    "updated": "2027-01-01",
+    "content": "<p>Every renter in the US is protected from housing discrimination, and a landlord generally needs a court order to evict you. Most other rules depend on your state. The table below shows the security deposit cap and return deadline for all 50 states and Washington, DC. After it you will find rent increases, rent control, repairs and evictions.</p>\n<p>This is general information as of January 2027, not legal advice. States change these rules and cities can add their own, so confirm the current law with your state housing agency or attorney general before you act.</p>\n<h2>Security deposit laws by state</h2>\n<p>The cap is the most a landlord can usually ask for, measured in months of rent. Extra amounts may be allowed for pets, and special rules can apply to older tenants, small landlords or furnished homes.</p>\n<table><thead><tr><th>State</th><th>Deposit cap</th><th>Time to return it</th></tr></thead><tbody>\n<tr><td>Alabama</td><td>1 month</td><td>60 days</td></tr>\n<tr><td>Alaska</td><td>2 months</td><td>14 days, or 30 with deductions</td></tr>\n<tr><td>Arizona</td><td>1.5 months</td><td>14 business days</td></tr>\n<tr><td>Arkansas</td><td>2 months</td><td>60 days</td></tr>\n<tr><td>California</td><td>1 month for most landlords</td><td>21 days</td></tr>\n<tr><td>Colorado</td><td>2 months</td><td>1 month, or up to 60 days if the lease says so</td></tr>\n<tr><td>Connecticut</td><td>2 months, or 1 if the tenant is 62 or older</td><td>21 days</td></tr>\n<tr><td>Delaware</td><td>1 month for most leases</td><td>20 days</td></tr>\n<tr><td>District of Columbia</td><td>1 month</td><td>45 days</td></tr>\n<tr><td>Florida</td><td>No state cap</td><td>15 days, or 30 to send notice of a claim</td></tr>\n<tr><td>Georgia</td><td>2 months</td><td>30 days</td></tr>\n<tr><td>Hawaii</td><td>1 month</td><td>14 days</td></tr>\n<tr><td>Idaho</td><td>No state cap</td><td>21 days, or up to 30 if the lease says so</td></tr>\n<tr><td>Illinois</td><td>No state cap</td><td>45 days, with itemized deductions in 30</td></tr>\n<tr><td>Indiana</td><td>No state cap</td><td>45 days</td></tr>\n<tr><td>Iowa</td><td>2 months</td><td>30 days</td></tr>\n<tr><td>Kansas</td><td>1 month unfurnished</td><td>30 days</td></tr>\n<tr><td>Kentucky</td><td>No state cap</td><td>No single deadline</td></tr>\n<tr><td>Louisiana</td><td>No state cap</td><td>1 month</td></tr>\n<tr><td>Maine</td><td>2 months</td><td>30 days, or 21 for a tenancy at will</td></tr>\n<tr><td>Maryland</td><td>1 month</td><td>45 days</td></tr>\n<tr><td>Massachusetts</td><td>1 month</td><td>30 days</td></tr>\n<tr><td>Michigan</td><td>1.5 months</td><td>30 days</td></tr>\n<tr><td>Minnesota</td><td>No state cap</td><td>21 days</td></tr>\n<tr><td>Mississippi</td><td>No state cap</td><td>45 days</td></tr>\n<tr><td>Missouri</td><td>2 months</td><td>30 days</td></tr>\n<tr><td>Montana</td><td>No state cap</td><td>10 days, or 30 with deductions</td></tr>\n<tr><td>Nebraska</td><td>1 month</td><td>14 days</td></tr>\n<tr><td>Nevada</td><td>3 months</td><td>30 days</td></tr>\n<tr><td>New Hampshire</td><td>1 month or $100, whichever is more</td><td>30 days</td></tr>\n<tr><td>New Jersey</td><td>1.5 months</td><td>30 days</td></tr>\n<tr><td>New Mexico</td><td>1 month for leases under a year</td><td>30 days</td></tr>\n<tr><td>New York</td><td>1 month</td><td>14 days</td></tr>\n<tr><td>North Carolina</td><td>2 months for longer leases</td><td>30 days</td></tr>\n<tr><td>North Dakota</td><td>1 month</td><td>30 days</td></tr>\n<tr><td>Ohio</td><td>No state cap</td><td>30 days</td></tr>\n<tr><td>Oklahoma</td><td>No state cap</td><td>45 days after a written request</td></tr>\n<tr><td>Oregon</td><td>No state cap</td><td>31 days</td></tr>\n<tr><td>Pennsylvania</td><td>2 months in year one, then 1</td><td>30 days</td></tr>\n<tr><td>Rhode Island</td><td>1 month</td><td>20 days</td></tr>\n<tr><td>South Carolina</td><td>No state cap</td><td>30 days</td></tr>\n<tr><td>South Dakota</td><td>1 month</td><td>21 days</td></tr>\n<tr><td>Tennessee</td><td>No state cap</td><td>No single deadline</td></tr>\n<tr><td>Texas</td><td>No state cap</td><td>30 days</td></tr>\n<tr><td>Utah</td><td>No state cap</td><td>30 days</td></tr>\n<tr><td>Vermont</td><td>No state cap</td><td>14 days</td></tr>\n<tr><td>Virginia</td><td>2 months</td><td>45 days</td></tr>\n<tr><td>Washington</td><td>No state cap</td><td>30 days</td></tr>\n<tr><td>West Virginia</td><td>No state cap</td><td>60 days, or 45 if a new tenant moves in</td></tr>\n<tr><td>Wisconsin</td><td>No state cap</td><td>21 days</td></tr>\n<tr><td>Wyoming</td><td>No state cap</td><td>30 days</td></tr>\n</tbody></table>\n<p>\"No state cap\" does not mean no limit anywhere. Some cities set their own. In Kentucky and Tennessee, the timing depends on notices sent between you and the landlord, so read the statute or ask a legal aid office.</p>\n<h2>How to get your deposit back</h2>\n<ul><li>Take dated photos of every room when you move in and again when you leave</li><li>Give your new address in writing, because some deadlines start only when the landlord has it</li><li>Ask for an itemized list of any deductions</li><li>Push back on charges for normal wear, such as faded paint or light scuffs</li></ul>\n<p>If the deadline passes, send a short letter asking for the money by a set date. Small claims court is the usual next step, and many states let a judge add a penalty when a landlord keeps a deposit without good reason.</p>\n<h2>Rent increase laws by state</h2>\n<p>In most states a landlord can raise the rent by any amount when a lease ends, as long as you get proper notice. During a fixed lease the rent normally stays the same unless the lease says otherwise. Notice is often 30 days for a monthly tenancy, but some states ask for more.</p>\n<h3>Which states have rent control?</h3>\n<table><thead><tr><th>State</th><th>Yearly limit for covered homes</th></tr></thead><tbody>\n<tr><td>California</td><td>5% plus the change in the cost of living, and never more than 10%</td></tr>\n<tr><td>Oregon</td><td>7% plus inflation, and never more than 10%. The 2027 limit is 10%</td></tr>\n<tr><td>Washington</td><td>7% plus inflation, and never more than 10%</td></tr></tbody></table>\n<p>Newer buildings and some single-family homes are often exempt. Oregon and Washington also require 90 days' written notice. New York has no single statewide cap, but rent stabilization covers many apartments in New York City and some other areas. Parts of New Jersey, Maryland and a few other places have local rules. Texas and Florida do not allow ordinary local rent control.</p>\n<h2>Rights you have in every state</h2>\n<h3>Fair housing</h3>\n<p>Federal law bans discrimination based on race, color, religion, sex, national origin, disability and having children. Landlords must also make reasonable changes to their rules for a disability, such as allowing an assistance animal. You can file a complaint with HUD.</p>\n<h3>A court process before eviction</h3>\n<p>A landlord generally cannot change the locks, remove your things or shut off the power to make you leave. They have to give notice, file a case and win it.</p>\n<h2>Eviction rules that change by state</h2>\n<p>The notice period, the reasons allowed and the speed of the court all vary. California, Oregon and Washington require a stated reason to end many tenancies. New York's Good Cause law covers New York City and places that have opted in. Elsewhere a landlord can often decline to renew without giving one.</p>\n<p>If you receive court papers, answer them by the date shown. Missing it can mean losing the case automatically. Contact legal aid the same day if you can.</p>\n<h2>Repairs and safe housing</h2>\n<p>Nearly every state expects a rental to be fit to live in, with working plumbing, heat and electricity. What you can do about a problem differs. Some states let you pay for a repair and take it off the rent, while others do not. Withholding rent without following your state's steps can get you evicted, so report the issue in writing and get advice first.</p>\n<h2>When can a landlord enter?</h2>\n<p>Many states require reasonable notice, often 24 hours, except in an emergency. California normally requires 24 hours in writing. Texas has no specific statute, so the lease decides.</p>\n<h2>Where to check your state's law</h2>\n<ul><li>Your state attorney general's tenant guide</li><li>Your state or city housing department</li><li>HUD's tenant rights page for your state</li><li>A local legal aid office, which is often free for lower incomes</li></ul>\n<h2>Before you sign a lease</h2>\n<p>Check how much notice you must give, whether the lease renews by itself, what fees you could be charged, and what happens if you leave early. Get any promise about repairs in writing.</p>\n<p>The <a href=\"/advisor/renting\">renting advisor</a> takes you through applications and leases, and the <a href=\"/calculators/affordability\">affordability calculator</a> helps you set a budget. You can compare places in our <a href=\"/top-usa-cities\">US city guides</a>. If you are thinking about buying, start with the <a href=\"/blog/home-buying/first-time-homebuyer-guide-2026\">first-time home buyer guide</a>.</p>",
+    "faqs": [
+      {
+        "q": "How much can a landlord charge for a security deposit?",
+        "a": "It depends on the state. New York and Massachusetts allow one month's rent, Georgia and Virginia allow two, and Texas and Florida have no state cap."
+      },
+      {
+        "q": "How long does a landlord have to return a deposit?",
+        "a": "Most states set a deadline between 14 and 60 days after you move out. New York allows 14 days, California 21 and Texas 30."
+      },
+      {
+        "q": "Which states have rent control laws?",
+        "a": "California, Oregon and Washington limit yearly increases for covered homes across the state. New York, New Jersey and Maryland have rules in certain areas."
+      },
+      {
+        "q": "Can a landlord evict me without going to court?",
+        "a": "Generally no. Changing locks, removing belongings or cutting off utilities to force you out is illegal in most places. The landlord needs a court order."
+      },
+      {
+        "q": "How much notice does a landlord need to raise the rent?",
+        "a": "It varies. Around 30 days is common for a monthly tenancy, while Oregon and Washington require 90 days. Check your lease and state law."
+      },
+      {
+        "q": "Can I stop paying rent if repairs are not done?",
+        "a": "Only if your state allows it and you follow its exact steps. Otherwise you could face eviction. Report the problem in writing and speak to legal aid first."
+      }
+    ]
+  }
 ];

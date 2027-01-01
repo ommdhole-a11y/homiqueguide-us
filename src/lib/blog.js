@@ -31,15 +31,19 @@ function fromApi(p) {
   };
 }
 
-// Every post, newest first.
-export async function getPosts() {
-  let extra = [];
-  try {
-    extra = (await api.getPosts()).data || [];
-  } catch {
-    return blogSite.posts;
-  }
+// Every post, newest first. Fails when the API fails.
+export async function readPosts() {
+  const extra = (await api.getPosts()).data || [];
   return extra.filter((p) => known(p.category) && SLUG.test(p.slug)).map(fromApi).sort((a, b) => String(b.date).localeCompare(String(a.date)));
+}
+
+export const sparePosts = () => blogSite.posts;
+export async function getPosts() {
+  try {
+    return await readPosts();
+  } catch {
+    return sparePosts();
+  }
 }
 
 // Guides link to each other, but a guide can still be a draft (or be taken down).
@@ -52,15 +56,20 @@ export function liveLinks(html, posts) {
 // One post with its full text, or null when there is no such post. An API
 // failure throws instead, so a page that is already built stays up and is not
 // replaced by a "not found" page.
-export async function getPost(category, slug) {
+export async function readPost(category, slug) {
   if (!known(category) || !SLUG.test(slug)) return null;
   try {
     const { data } = await api.getPost(category, slug);
     return data ? fromApi(data) : null;
   } catch (e) {
     if (e.status === 404) return null;
-    const spare = blogSite.posts.find((p) => p.slug === slug && p.category === category);
-    if (spare) return spare;
     throw e;
   }
+}
+
+// The copy in the code, or the API error when there is none.
+export function sparePost(category, slug, error) {
+  const spare = blogSite.posts.find((p) => p.slug === slug && p.category === category);
+  if (spare) return spare;
+  throw error;
 }
