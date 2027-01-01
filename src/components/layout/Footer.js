@@ -3,6 +3,7 @@ import { ArrowRight, ArrowUpRight, BookOpen, Building2, Calculator, Compass, Mai
 import RegionLinks from "./RegionLinks";
 import SocialLinks from "./SocialLinks";
 import { CookieSettingsButton } from "@/components/consent/CookieConsent";
+import { getContact } from "@/lib/siteContent";
 import { footerNav } from "@/data/navigation";
 
 const LEGAL = ["/terms-of-service", "/privacy-policy"];
@@ -12,9 +13,8 @@ const COLUMNS = [
   { title: "Company", icon: Building2, links: footerNav.company.filter((l) => !LEGAL.includes(l.href)) },
 ];
 
-const EMAIL = "contact@homiqueguide.com";
-
-export default function Footer() {
+export default async function Footer() {
+  const { email } = await getContact();
   return (
     <footer className="relative isolate overflow-hidden bg-[#0b0820] text-slate-300">
       {/* soft glows and a faint grid behind everything */}
@@ -63,9 +63,9 @@ export default function Footer() {
             </p>
             <ul className="mt-6 space-y-3 text-sm">
               <li>
-                <a href={`mailto:${EMAIL}`} className="group inline-flex items-center gap-3 text-slate-300 transition hover:text-white">
+                <a href={`mailto:${email}`} className="group inline-flex items-center gap-3 text-slate-300 transition hover:text-white">
                   <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-white/5 ring-1 ring-white/10 transition group-hover:bg-primary group-hover:ring-primary"><Mail className="h-4 w-4" /></span>
-                  {EMAIL}
+                  {email}
                 </a>
               </li>
               <li>

@@ -7,12 +7,14 @@ import { ADVISOR_UPDATED, ADVISOR_UPDATED_LABEL, advisorPages } from "@/data/adv
 export const dynamicParams = false;
 export const generateStaticParams = () => Object.keys(advisorPages).filter((k) => k !== "index").map((slug) => ({ slug }));
 
-export function generateMetadata({ params }) {
+export async function generateMetadata({ params: paramsPromise }) {
+  const params = await paramsPromise;
   const page = advisorPages[params.slug];
   return pageMeta(`/advisor/${params.slug}`, { title: page.metaTitle, description: page.description });
 }
 
-export default function AdvisorDetailPage({ params }) {
+export default async function AdvisorDetailPage({ params: paramsPromise }) {
+  const params = await paramsPromise;
   const page = advisorPages[params.slug];
   if (!page || params.slug === "index") notFound();
   const path = `/advisor/${params.slug}`;

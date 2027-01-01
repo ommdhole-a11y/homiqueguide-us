@@ -12,13 +12,15 @@ import { getPost, getPosts } from "@/lib/blogCache";
 // generateStaticParams on purpose: with it, Next.js keeps answering 404 for a post
 // that was opened before it was published.
 
-export async function generateMetadata({ params }) {
+export async function generateMetadata({ params: paramsPromise }) {
+  const params = await paramsPromise;
   const post = await getPost(params.category, params.slug);
   if (!post) return {};
   return pageMeta(`/blog/${post.category}/${post.slug}`, { title: post.metaTitle || post.title, absoluteTitle: Boolean(post.metaTitle), description: post.metaDescription || post.excerpt, type: "article", ...(post.image ? { image: post.image } : {}), openGraph: { publishedTime: post.date, modifiedTime: post.updated || post.date, ...(post.author ? { authors: [post.author] } : {}) } });
 }
 
-export default async function BlogPostPage({ params }) {
+export default async function BlogPostPage({ params: paramsPromise }) {
+  const params = await paramsPromise;
   const post = await getPost(params.category, params.slug);
   if (!post) notFound();
   const all = await getPosts();

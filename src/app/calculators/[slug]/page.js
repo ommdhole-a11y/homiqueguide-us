@@ -13,7 +13,8 @@ export function generateStaticParams() {
   return getAllCalculatorSlugs();
 }
 
-export function generateMetadata({ params }) {
+export async function generateMetadata({ params: paramsPromise }) {
+  const params = await paramsPromise;
   const calc = getCalculatorBySlug(params.slug);
   if (!calc) return {};
   return pageMeta(`/calculators/${calc.slug}`, {
@@ -22,7 +23,8 @@ export function generateMetadata({ params }) {
   });
 }
 
-export default function CalculatorDetailPage({ params }) {
+export default async function CalculatorDetailPage({ params: paramsPromise }) {
+  const params = await paramsPromise;
   const calc = getCalculatorBySlug(params.slug);
   if (!calc) notFound();
 

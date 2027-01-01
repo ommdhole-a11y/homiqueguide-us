@@ -16,7 +16,8 @@ export function generateStaticParams() {
   return blogSite.categories.map((cat) => ({ category: cat.slug }));
 }
 
-export function generateMetadata({ params }) {
+export async function generateMetadata({ params: paramsPromise }) {
+  const params = await paramsPromise;
   const category = findCategory(params.category);
   if (!category) return {};
   return pageMeta(`/blog/${category.slug}`, {
@@ -25,7 +26,8 @@ export function generateMetadata({ params }) {
   });
 }
 
-export default async function BlogCategoryPage({ params }) {
+export default async function BlogCategoryPage({ params: paramsPromise }) {
+  const params = await paramsPromise;
   const category = findCategory(params.category);
   if (!category) notFound();
   const all = await getPosts();

@@ -3,6 +3,7 @@ import { JsonLd, breadcrumbLd, guideLd, pageMeta } from "@/lib/seo";
 import { GuideBody, GuideHero } from "@/components/guide/Guide";
 import FaqWithGuide from "@/components/faq/FaqWithGuide";
 import { cities, getCityBySlug } from "@/data/cities";
+import { citySeo } from "@/lib/siteContent";
 import { cityFaqs, citySections, citySources, cityStatsCards, UPDATED, UPDATED_LABEL } from "@/data/cityGuide";
 
 export const dynamicParams = false;
@@ -10,14 +11,18 @@ export const generateStaticParams = () => cities.map(({ slug }) => ({ slug }));
 
 const titleOf = (city) => `${city.name}, ${city.abbr} Home Prices, Rent and Property Tax (2026)`;
 
-export function generateMetadata({ params }) {
+export async function generateMetadata({ params: paramsPromise }) {
+  const params = await paramsPromise;
   const city = getCityBySlug(params.slug);
-  return pageMeta(`/top-usa-cities/${city.slug}`, { title: titleOf(city), description: city.description });
+  const seo = await citySeo(city.name);
+  return pageMeta(`/top-usa-cities/${city.slug}`, { title: seo.title || titleOf(city), description: seo.description || city.description });
 }
 
-export default function CityDetailPage({ params }) {
+export default async function CityDetailPage({ params: paramsPromise }) {
+  const params = await paramsPromise;
   const city = getCityBySlug(params.slug);
   if (!city) notFound();
+  const seo = await citySeo(city.name);
   const path = `/top-usa-cities/${city.slug}`;
   const sources = citySources(city);
   const i = cities.indexOf(city);
@@ -31,7 +36,7 @@ export default function CityDetailPage({ params }) {
         eyebrow={city.state}
         title={city.name}
         accent="housing guide"
-        lead={`${city.summary} See what homes are worth, what renters pay and what property tax costs.`}
+        lead={seo.lead || `${city.summary} See what homes are worth, what renters pay and what property tax costs.`}
         stats={cityStatsCards(city)}
         statsNote="Source: U.S. Census Bureau, 2025 American Community Survey."
         ctas={[["See home values", "#prices"], ["Work out a mortgage", "/calculators/mortgage"]]}
